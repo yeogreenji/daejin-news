@@ -638,7 +638,7 @@ class _OwnMatcher:
 _OWN_MENTION_RE = _OwnMatcher()
 
 # 종목 시세·순위 나열 기사 판별(제목)
-_RANK_TITLE_RE = re.compile(r"\[표\]|시세표|등락률\s*(상위|하위)|상승률\s*상위|하락률\s*상위|거래량\s*상위|브랜드\s*평판|평판\s*(순위|분석)")
+_RANK_TITLE_RE = re.compile(r"\[표\]|시세표|등락률\s*(상위|하위)|상승률\s*상위|하락률\s*상위|거래량\s*상위|브랜드\s*평판|평판\s*(순위|분석)|주요\s*공시|공시\s*모음")
 
 
 def _own_mention(it: dict) -> bool:
@@ -945,7 +945,8 @@ def to_record(it: dict) -> dict:
     return {
         "id": it["id"], "title": it["title"], "url": it["url"],
         # 언론사명: 도메인 매핑 → 네이버 표기 → AI 추정 순(AI가 IT동아를 동아일보로 쓰는 식의 오류 방지)
-        "press": (press_from_domain(it["url"]) or it.get("press") or r.get("press") or "").strip(),
+        "press": ((it.get("press") if "news.google.com" in it["url"] else None)   # 구글 중계 주소면 검색 결과의 매체명 사용
+                  or press_from_domain(it["url"]) or it.get("press") or r.get("press") or "").strip(),
         "pub_date": it["pub_date"], "date_label": date_label(pub),
         "section": r["section"], "subsection": sub,
         "importance": r.get("importance", 3), "kind": r.get("kind", "news"),

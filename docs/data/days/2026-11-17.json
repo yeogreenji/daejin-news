@@ -23,27 +23,6 @@
    "cluster_size": 1
   },
   {
-   "id": "8bb82cafc093",
-   "title": "11월 16일 주식시장 주요공시",
-   "url": "https://www.catchnews.kr/news/articleView.html?idxno=130589",
-   "press": "CatchNews",
-   "pub_date": "2026-11-17T08:55:00+09:00",
-   "date_label": "26.11.17",
-   "section": "own",
-   "subsection": "own",
-   "importance": 5,
-   "kind": "disclosure",
-   "must_include": false,
-   "summary": "케이이엠텍, 반기 또는 분기 매출액 미달 사실 발생 (분기 매출액 3억원 미만) 기타시장안내(상장적격성 실질심사 관련).",
-   "reason": "케이이엠텍 공시 포함",
-   "tags": [
-    "지난 기사 채움"
-   ],
-   "series": null,
-   "lang": "ko",
-   "cluster_size": 1
-  },
-  {
    "id": "e0d24676e98c",
    "title": "케이이엠텍, 상장적격성 실질심사 사유 발생…'상장 유지' 변곡점",
    "url": "https://www.bloter.net/news/articleView.html?idxno=678834",
@@ -65,8 +44,18 @@
    "cluster_size": 1
   }
  ],
- "excluded": [],
+ "excluded": [
+  {
+   "title": "11월 16일 주식시장 주요공시",
+   "url": "https://www.catchnews.kr/news/articleView.html?idxno=130589",
+   "press": "CatchNews",
+   "pub_date": "2026-11-17T08:55:00+09:00",
+   "section": "own",
+   "stage": "수동",
+   "reason": "공시 모음 기사에 이름만 나옴 (담당자 제외)"
+  }
+ ],
  "stats": {
-  "kept": 3
+  "kept": 2
  }
 }
