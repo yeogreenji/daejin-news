@@ -15,6 +15,7 @@ from .common import (DAYS_DIR, KST, SECTION_ORDER, STATE_FILE, date_label, load_
                      read_json, settings, update_index, url_id, write_json)
 from .fetch import fetch_article
 from .press import press_from_domain
+from .textutil import domain
 from .textutil import (_bigrams, _norm_title, _sim, cluster, detect_series, query_terms,
                        rule_excluded, snippet_has, snippet_has_all, topic_links, topic_tokens)
 
@@ -44,7 +45,8 @@ def collect(since: datetime, until: datetime, cfg: dict, qcfg: dict) -> tuple[li
         for qd in g["queries"]:
             q = qd["q"]
             try:
-                found = sources.naver_search(q, since, qd.get("limit") or g.get("limit") or cfg["per_query_limit"])
+                found = sources.naver_search(q, since - timedelta(hours=g.get("lookback_hours", 0)),
+                                             qd.get("limit") or g.get("limit") or cfg["per_query_limit"])
             except Exception as e:
                 log.error("검색 실패 %s: %s", q, e)
                 continue
@@ -70,7 +72,7 @@ def collect(since: datetime, until: datetime, cfg: dict, qcfg: dict) -> tuple[li
             continue
         for q in web.get("queries", []):
             try:
-                found = fn(q, since)
+                found = fn(q, since - timedelta(hours=web.get("lookback_hours", 0)))
             except Exception as e:
                 log.error("외부 검색 실패 %s %s: %s", eng, q, e)
                 continue
@@ -237,15 +239,50 @@ def recent_signatures(days: int = 4) -> list[set]:
 
 def drop_seen(items: list[dict], seen: dict) -> list[dict]:
     sigs = recent_signatures()
+    published = {x["url"] for x in recent_items(7)}
     out = []
     for it in items:
-        if it["url"] in seen:
+        if it["url"] in seen or it["url"] in published:
             continue
-        s = _bigrams(_norm_title(it["title"]))
-        if any(_sim(s, x) >= 0.45 for x in sigs):
-            continue
+        # 회사 기사는 제목이 비슷한 기사가 전에 실렸어도 버리지 않는다(매체가 다르면 각각 싣는다)
+        if not _own_title(it):
+            s = _bigrams(_norm_title(it["title"]))
+            if any(_sim(s, x) >= 0.45 for x in sigs):
+                continue
         out.append(it)
     return out
+
+
+def _own_title(it: dict) -> bool:
+    return bool(_OWN_MENTION_RE.search(it.get("title", "") + " " + (it.get("description") or "")))
+
+
+def cluster_keep_own(items: list[dict]) -> list[dict]:
+    """업계 기사는 비슷한 제목끼리 묶어 대표 1건만 남기고, 회사 기사는 묶지 않고 모두 남긴다.
+    회사 기사 중 같은 기사가 구글·빙 검색으로 한 번 더 잡힌 것(제목이 거의 같고 매체가 같거나 한쪽이 외부 검색)만 합친다."""
+    own = [it for it in items if _own_title(it)]
+    rest = cluster([it for it in items if not _own_title(it)])
+    own.sort(key=lambda it: (1 if it.get("engine") else 0, it["pub_date"]))   # 네이버 결과를 먼저
+    kept: list[dict] = []
+    for it in own:
+        sig = _bigrams(_norm_title(it["title"]))
+        dup = None
+        for k in kept:
+            if _sim(sig, _bigrams(_norm_title(k["title"]))) >= 0.85 and (
+                    it.get("engine") or k.get("engine") or (it.get("press") and it.get("press") == k.get("press"))
+                    or domain(it["url"]) == domain(k["url"])):
+                dup = k
+                break
+        if dup:
+            dup.setdefault("cluster_urls", []).append(it["url"])
+            for q in it.get("queries", []):
+                if q not in dup["queries"]:
+                    dup["queries"].append(q)
+            continue
+        it["cluster_size"] = 1
+        it.setdefault("cluster_urls", [])
+        kept.append(it)
+    return kept + rest
 
 
 # ── 3. AI 판정 ──────────────────────────────────
@@ -848,11 +885,11 @@ def trim_long_summaries(items: list[dict], cfg: dict) -> int:
     return trimmed
 
 
-def no_ai_review(it: dict) -> dict | None:
+def no_ai_review(it: dict, force: bool = False) -> dict | None:
     """AI 본문 판정을 못 받은 경우: 자사 기사만 네이버 요약문으로 게재(다른 기사는 품질 때문에 싣지 않음)."""
     t = it.get("triage", {})
     # 검색어로만 자사로 잡힌 기사는 싣지 않는다. 기사에 자사가 실제로 나와야 함
-    own = _is_own(it) and _own_mention(it)
+    own = force or (_is_own(it) and _own_mention(it))
     if not own:
         return None
     sec = "own" if own else t.get("section", it["section_hints"][0])
@@ -888,6 +925,8 @@ def plain_style(text: str) -> str:
 # ── 4. 결과 정리 ────────────────────────────────
 def to_record(it: dict) -> dict:
     r = it["review"]
+    if r.get("section") == "own":          # 회사 및 CEO 기사는 중요도 기준에 걸려 빠지지 않게 한다
+        r["importance"] = max(r.get("importance", 4) or 4, 4)
     pub = datetime.fromisoformat(it["pub_date"])
     tags = []
     if r["section"] == "own" and r.get("press_release_guess"):
@@ -981,7 +1020,7 @@ def main(argv=None):
     # 수동 실행(--hours)은 '다시 모으기'라 이전 처리 기록은 무시(이미 게재된 기사와의 중복만 제외)
     items = drop_seen(items, {} if args.hours else state["seen"])
     stats["new"] = len(items)
-    items = cluster(items)
+    items = cluster_keep_own(items)
     stats["clusters"] = len(items)
     for it in items:
         it["id"] = url_id(it["url"])
@@ -1128,6 +1167,12 @@ def main(argv=None):
     records = []
     for it in to_review:
         r = it.get("review")
+        if (r is None or not r.get("keep")) and _OWN_CORE_RE.search(it.get("title", "")) \
+                and not _RANK_TITLE_RE.search(it.get("title", "")):
+            forced = no_ai_review(it, force=True)
+            if forced:
+                log.info("회사 이름이 제목에 있어 판정과 관계없이 게재: %s", it.get("title", "")[:40])
+                it["review"] = r = forced
         if r is None:
             excluded.append(excluded_record(it, "2차", "AI 판정 못 함(한도·오류)"))
         elif r.get("keep"):

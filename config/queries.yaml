@@ -17,6 +17,7 @@ groups:
     section_hint: own
     snippet_check: false
     limit: 300
+    lookback_hours: 24      # 늦게 검색에 올라온 기사도 잡도록 하루 더 거슬러 검색(이미 처리한 기사는 다시 싣지 않음)
     display: [대진첨단소재, 유성준, 케이이엠텍, 하이소닉, 에스앤알, 오너리스크]
     queries:
       - q: 대진첨단소재
@@ -146,6 +147,7 @@ groups:
 web_search:
   engines: [google, bing]
   section_hint: own
+  lookback_hours: 24
   queries:
     - 대진첨단소재
     - 케이이엠텍
