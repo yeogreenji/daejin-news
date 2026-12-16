@@ -531,6 +531,11 @@ def promote_own(items: list[dict]) -> int:
     for it in items:
         r = it.get("review") or {}
         # 자사로 분류됐는데 제목·요약·본문 어디에도 자사 이름이 없으면 오분류
+        # 브랜드평판·시세표 기사: 제목에 회사 이름이 없으면 명단에 이름만 나온 것으로 보고 뺀다
+        if r.get("keep") and _RANK_TITLE_RE.search(it.get("title", "")) and not _OWN_MENTION_RE.search(it.get("title", "")):
+            r["keep"] = False
+            r["reason"] = "순위·명단 기사에 이름만 나옴"
+            continue
         if r.get("keep") and r.get("section") == "own":
             whole = it.get("title", "") + " " + (r.get("summary") or "") + " " + (it.get("body") or "")[:6000]
             if not (_OWN_MENTION_RE.search(whole) or any(t.lower() in whole.lower() for t in _OWN_RELATED_TERMS)):
@@ -573,7 +578,7 @@ class _OwnMatcher:
 _OWN_MENTION_RE = _OwnMatcher()
 
 # 종목 시세·순위 나열 기사 판별(제목)
-_RANK_TITLE_RE = re.compile(r"\[표\]|시세표|등락률\s*(상위|하위)|상승률\s*상위|하락률\s*상위|거래량\s*상위")
+_RANK_TITLE_RE = re.compile(r"\[표\]|시세표|등락률\s*(상위|하위)|상승률\s*상위|하락률\s*상위|거래량\s*상위|브랜드\s*평판|평판\s*(순위|분석)")
 
 
 def _own_mention(it: dict) -> bool:

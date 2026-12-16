@@ -48,7 +48,7 @@ triage_batch_size: 40
 #   회사 및 CEO는 전부, 나머지는 제목에 검색어가 들어간 기사·동일 보도가 많은 기사부터
 triage_caps:
   own: 0
-  industry: 240
+  industry: 160
 
 # 핵심 키워드: 제목·요약문에 있으면 위 상한과 관계없이 1차 선별에 넣고,
 # 본문 검토도 회사 및 CEO 다음 순서로 우선한다
@@ -78,11 +78,11 @@ min_importance: 3
 # 상한을 넘겨도 싣는 기사(꼭 실어야 할 기사 + 중요도 5) 최대 추가 건수
 must_include_overflow: 5
 # 검토 한도에 걸렸어도 1차 중요도 4 이상이면 본문 검토까지 보내는 최대 건수 (0 = 끄기)
-priority_review_max: 30
+priority_review_max: 15
 # 대표 기사가 검토되지 않은 '같은 사안' 기사를 대신 검토하는 최대 묶음 수
 orphan_review_max: 15
 # 1차에서 중요도 3 이상이었는데 검토 한도에 걸린 기사를 추가로 본문 검토하는 최대 건수
-overflow_review_max: 60
+overflow_review_max: 20
 # 섹션별 최소 본문 검토 건수(다른 섹션에 밀려 통째로 빠지지 않게)
 review_reserve: {}
 # 본문 검토(2차)는 상한의 몇 배까지 볼지
