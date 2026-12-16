@@ -88,10 +88,40 @@
   const fmtW = iso => { const d = iso.slice(0, 10); return `${+d.slice(5, 7)}.${+d.slice(8, 10)}(${shortDow(d)}) ${iso.slice(11, 16)}`; };
   const shortDow = d => "일월화수목금토"[new Date(d + "T00:00:00+09:00").getDay()];
 
+  // 섹션 안에서 키워드별로 나눠 보여 주기 위한 분류(제목 → 요약 순으로 키워드를 찾는다)
+  const KW_ORDER = {
+    own: ["대진첨단소재", "유성준", "케이이엠텍", "하이소닉", "에스앤알", "오너리스크"],
+    industry: ["기술유출", "상장폐지", "거래정지", "횡령", "배임", "지배구조", "오너리스크"],
+  };
+  const has = (t, re) => re.test(t || "");
+  function kwLabel(it) {
+    const t = it.title || "", all = t + " " + (it.summary || "");
+    if (it.section === "own") {
+      const pats = [["유성준", /유성준/], ["대진첨단소재", /대진첨단소재|Daejin/i], ["케이이엠텍", /케이이엠텍/], ["하이소닉", /하이소닉/], ["에스앤알", /에스앤알/], ["오너리스크", /오너\s*리스크/]];
+      for (const [k, re] of pats) if (has(t, re)) return k;
+      for (const k of ["대진첨단소재", "케이이엠텍", "하이소닉", "에스앤알", "유성준"]) if (all.includes(k)) return k;
+      return "대진첨단소재";
+    }
+    switch (it.subsection) {
+      case "tech_leak": return "기술유출";
+      case "listing":
+        if (has(t, /상장폐지|상폐|퇴출|정리매매/)) return "상장폐지";
+        if (has(t, /거래정지|거래\s*재개|매매거래/)) return "거래정지";
+        return has(all, /상장폐지|상폐/) ? "상장폐지" : "거래정지";
+      case "crime": {
+        const i = t.indexOf("횡령"), j = t.indexOf("배임");
+        if (i >= 0 && (j < 0 || i < j)) return "횡령";
+        if (j >= 0) return "배임";
+        return (it.summary || "").includes("횡령") ? "횡령" : "배임";
+      }
+      case "governance": return has(all, /오너\s*리스크|사법\s*리스크/) ? "오너리스크" : "지배구조";
+      default: return SUB_LABEL[it.subsection] || "";
+    }
+  }
   function sortItems(items) {
     return items.slice().sort((a, b) => {
-      const sa = SUB_ORDER[a.section] || [], sb = SUB_ORDER[b.section] || [];
-      return (sa.indexOf(a.subsection) - sb.indexOf(b.subsection))
+      const sa = KW_ORDER[a.section] || [], sb = KW_ORDER[b.section] || [];
+      return (sa.indexOf(kwLabel(a)) - sb.indexOf(kwLabel(b)))
         || ((b.importance || 3) - (a.importance || 3))
         || String(a.pub_date).localeCompare(String(b.pub_date));
     });
@@ -159,14 +189,14 @@
       if (!list.length) sec.insertAdjacentHTML("beforeend", `<p class="empty">해당 기간에 클리핑된 기사가 없습니다.</p>`);
       let curSub = null;
       for (const it of list) {
-        const label = SUB_LABEL[it.subsection];
-        if (label && it.subsection !== curSub) {
+        const label = kwLabel(it);
+        if (label && label !== curSub) {
           const h = document.createElement("h3");
           h.className = "subhead";
           h.textContent = label;
           sec.append(h);
         }
-        curSub = it.subsection;
+        curSub = label;
         sec.append(renderItem(it));
       }
       main.append(sec);
