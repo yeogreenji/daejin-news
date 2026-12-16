@@ -1,0 +1,102 @@
+# ───────────────────────────────────────────────
+#  네이버 뉴스 검색어 목록 — 대진첨단소재 데일리 모니터링
+#
+#  section_hint : 1차 분류 힌트. 최종 분류는 AI가 기사 내용 보고 결정
+#     own      = [회사 및 CEO]
+#     industry = [업계]
+#  snippet_check : true면 검색어(또는 must_any 단어)가 제목/요약문에 있어야 후보로 남김
+#                  회사 및 CEO는 본문 한두 문장 언급도 챙겨야 해서 false (AI가 본문 읽고 판단)
+#  must_any      : 제목/요약문에 이 중 하나라도 있어야 함 (범용어 노이즈 제거용)
+#  검색어를 더하거나 빼려면 아래 "- q: 검색어" 줄만 고치면 된다
+# ───────────────────────────────────────────────
+
+groups:
+
+  - name: 회사 및 CEO
+    section_hint: own
+    snippet_check: false
+    limit: 300
+    queries:
+      - q: 대진첨단소재
+      - q: 유성준 대진첨단소재
+      - q: 유성준 케이이엠텍
+      - q: 유성준 대표 기술유출
+      - q: 케이이엠텍
+      - q: 하이소닉
+      - q: 에스앤알
+
+  - name: 오너리스크
+    section_hint: industry
+    snippet_check: true
+    queries:
+      - q: 오너리스크
+      - q: 오너 리스크
+      - q: 사법 리스크 대표이사
+        must_any: [사법 리스크, 사법리스크, 오너]
+
+  - name: 상장폐지·거래정지
+    section_hint: industry
+    snippet_check: true
+    queries:
+      - q: 상장폐지
+      - q: 상장폐지 효력정지
+        must_any: [상장폐지, 상폐]
+      - q: 상장폐지 가처분
+        must_any: [상장폐지, 상폐]
+      - q: 상장적격성 실질심사
+        must_any: [실질심사, 상장적격성]
+      - q: 상장폐지 개선기간
+        must_any: [개선기간, 상장폐지]
+      - q: 정리매매
+      - q: 코스닥 퇴출
+        must_any: [퇴출, 상장폐지, 상폐]
+      - q: 거래정지
+      - q: 매매거래정지
+      - q: 거래재개 코스닥
+        must_any: [거래재개, 거래 재개]
+
+  - name: 기술유출
+    section_hint: industry
+    snippet_check: true
+    queries:
+      - q: 기술유출
+      - q: 기술 유출
+        must_any: [기술 유출, 기술유출]
+      - q: 국가핵심기술 유출
+        must_any: [국가핵심기술, 핵심기술]
+      - q: 영업비밀 유출
+        must_any: [영업비밀]
+      - q: 산업기술보호법
+      - q: 배터리 기술유출
+        must_any: [기술유출, 기술 유출]
+      - q: 이차전지 기술 유출
+        must_any: [기술유출, 기술 유출]
+
+  - name: 지배구조
+    section_hint: industry
+    snippet_check: true
+    queries:
+      - q: 지배구조
+      - q: 최대주주 변경
+        must_any: [최대주주]
+      - q: 경영권 분쟁
+      - q: 지배구조 상법 개정
+        must_any: [지배구조, 상법]
+
+  - name: 횡령·배임
+    section_hint: industry
+    snippet_check: true
+    queries:
+      - q: 횡령
+      - q: 배임
+      - q: 횡령 배임
+        must_any: [횡령, 배임]
+      - q: 횡령 상장사
+        must_any: [횡령]
+      - q: 배임 대표이사
+        must_any: [배임]
+      - q: 배임죄
+      - q: 횡령 배임 공시
+        must_any: [횡령, 배임]
+
+rss: []

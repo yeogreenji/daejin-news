@@ -1,0 +1,394 @@
+"""AI 판정·요약. 기본은 Gemini API 무료 등급, 설정에서 Claude(유료)로 바꿀 수 있음.
+
+호출 수를 최소화하려고 모두 '묶음' 단위로 보낸다.
+- 1차 선별: 기사 수십 건을 한 번에 (제목·요약문)
+- 2차 판정·요약: 본문 여러 건을 한 번에
+- 중복 점검: 하루 1번
+"""
+from __future__ import annotations
+
+import json
+import logging
+import os
+import re
+import threading
+import time
+
+import requests
+
+from .common import load_text, settings
+
+log = logging.getLogger(__name__)
+
+SECTION_ENUM = ["own", "industry"]
+
+# 섹션 안 정렬 순서
+SUBSECTIONS = {
+    "own": ["own"],
+    "industry": ["listing", "tech_leak", "crime", "governance"],
+}
+SUB_DESC = """subsection 값:
+- own: 회사 및 CEO(대진첨단소재·유성준 대표·케이이엠텍(하이소닉)·에스앤알이 기사에 실제로 나오는 기사)
+- listing: 상장폐지·거래정지(상장적격성 실질심사, 개선기간, 정리매매, 효력정지 가처분, 거래재개, 거래소 제도)
+- tech_leak: 기술유출(산업기술·국가핵심기술·영업비밀 유출 수사·재판·제도)
+- crime: 횡령·배임(상장사·기업 경영진의 횡령·배임 수사·재판·공시, 배임죄 제도)
+- governance: 지배구조·오너리스크(최대주주·경영권 변동, 지배구조 제도, 오너·대표의 사법 리스크)"""
+
+ALL_SUBS = [s for v in SUBSECTIONS.values() for s in v]
+
+
+class QuotaExceeded(RuntimeError):
+    """무료 한도 소진 — 남은 기사는 AI 없이 처리."""
+
+
+class ServerBusy(RuntimeError):
+    """모델 서버 과부하(5xx)가 계속됨 — 다른 모델로 넘겨서 시도."""
+
+
+# 실행 진단용 집계(결과 파일에 저장)
+STATS = {"calls": 0, "ok": 0, "parse_fail": 0, "rate_wait": 0, "quota_day": 0, "errors": []}
+
+
+# ── 공급자 공통 호출 ─────────────────────────────
+_lock = threading.Lock()
+_last_call = [0.0]
+
+
+def _pace(interval: float) -> None:
+    """분당 호출 제한을 넘지 않도록 호출 간격 유지."""
+    with _lock:
+        wait = _last_call[0] + interval - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _last_call[0] = time.time()
+
+
+def _criteria() -> str:
+    return ("당신은 PR 에이전시의 뉴스 모니터링 담당자입니다. 아래 기준을 엄격히 따릅니다.\n\n"
+            + load_text("criteria.md"))
+
+
+EXHAUSTED: set = set()   # 오늘 하루 한도가 바닥난 모델
+
+
+def call_json(task: str, guide: str, user: str, schema: dict, max_tokens: int) -> dict:
+    cfg = settings()
+    provider = cfg.get("ai_provider", "gemini")
+    if provider != "gemini":
+        _pace(cfg.get("call_interval_sec", 5))
+        models = cfg["models"][provider]
+        return _claude(models.get(task, models["review"]), _criteria(), guide, user, schema, max_tokens)
+    # 지정 모델 → 한도가 바닥나면 다른 무료 모델로 넘어가며 시도
+    gm = cfg["models"]["gemini"]
+    order = [gm.get(task, gm["review"])] + cfg.get("gemini_fallback_models",
+                                                      ["gemini-flash-lite-latest", "gemini-flash-latest"])
+    tried, busy = [], False
+    for model in order:
+        if model in EXHAUSTED or model in tried:
+            continue
+        tried.append(model)
+        _pace(cfg.get("call_interval_sec", 5))
+        try:
+            return _gemini(model, _criteria() + "\n\n" + guide, user, schema, max_tokens)
+        except QuotaExceeded as e:
+            if "시간 예산" in str(e):
+                raise
+            log.warning("모델 %s 오늘 한도 소진 → 다른 모델로 전환", model)
+            EXHAUSTED.add(model)
+            STATS.setdefault("exhausted", []).append(model)
+        except ServerBusy:
+            log.warning("모델 %s 서버 과부하 지속 → 다른 모델로 시도", model)
+            busy = True
+    if busy:
+        raise RuntimeError("모든 모델 서버 과부하(5xx) — 이 묶음은 나중에 다시 시도")
+    raise QuotaExceeded("모든 무료 모델 한도 소진")
+
+
+def _to_gemini_schema(s: dict) -> dict:
+    """JSON Schema → Gemini responseSchema(OpenAPI 부분집합)."""
+    out = {}
+    for k, v in s.items():
+        if k == "type":
+            out["type"] = v.upper()
+        elif k == "properties":
+            out["properties"] = {pk: _to_gemini_schema(pv) for pk, pv in v.items()}
+        elif k == "items":
+            out["items"] = _to_gemini_schema(v)
+        elif k in ("enum", "required", "description"):
+            out[k] = v
+    return out
+
+
+DEADLINE = [None]          # run_daily가 시작할 때 설정 — 이 시각이 지나면 AI 호출 중단
+_THINKING = {"mode": "low"}  # 'low' → 거부되면 'off'(설정 안 보냄)
+
+
+def _retry_delay(text: str, default: float) -> float:
+    m = re.search(r'"retryDelay":\s*"(\d+)(?:\.\d+)?s"', text)
+    return min(float(m.group(1)) + 1, 90) if m else default
+
+
+def _gemini(model: str, system: str, user: str, schema: dict, max_tokens: int) -> dict:
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY 환경변수가 없습니다.")
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    gen = {
+        "responseMimeType": "application/json",
+        "responseSchema": _to_gemini_schema(schema),
+        "maxOutputTokens": min(max(max_tokens * 3, 8192), 32768),
+        "temperature": 0.2,
+    }
+    server_err = 0
+    for attempt in range(4):
+        if DEADLINE[0] and time.time() > DEADLINE[0]:
+            raise QuotaExceeded("AI 처리 시간 예산 초과")
+        body = {"systemInstruction": {"parts": [{"text": system}]},
+                "contents": [{"role": "user", "parts": [{"text": user}]}],
+                "generationConfig": dict(gen)}
+        if _THINKING["mode"] == "low":
+            # 판정·요약에는 긴 '생각'이 필요 없어 속도를 위해 최소화(지원 안 하는 모델이면 자동 해제)
+            body["generationConfig"]["thinkingConfig"] = {"thinkingLevel": "low"}
+        STATS["calls"] += 1
+        t0 = time.time()
+        try:
+            r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=120)
+        except requests.RequestException as e:
+            log.warning("Gemini 연결 오류/시간 초과, 재시도 %d: %s", attempt + 1, e)
+            STATS["errors"].append(f"연결 오류: {str(e)[:80]}")
+            time.sleep(5)
+            continue
+        STATS.setdefault("seconds", 0)
+        STATS["seconds"] += round(time.time() - t0)
+        if r.status_code == 400 and "thinking" in r.text.lower() and _THINKING["mode"] == "low":
+            log.warning("thinkingConfig 미지원 → 해제 후 재시도")
+            _THINKING["mode"] = "off"
+            continue
+        if r.status_code == 429:
+            msg = r.text
+            if "PerDay" in msg or "per day" in msg.lower():
+                STATS["quota_day"] += 1
+                STATS["errors"].append("429 하루 한도: " + msg[:150])
+                raise QuotaExceeded("Gemini 하루 무료 한도 소진")
+            STATS["rate_wait"] += 1
+            wait = _retry_delay(msg, 20)
+            log.warning("Gemini 분당 한도, %ds 대기", wait)
+            time.sleep(wait)
+            continue
+        if r.status_code >= 500:
+            STATS["errors"].append(f"{r.status_code} 서버 오류")
+            server_err += 1
+            if server_err >= 3:          # 같은 모델이 계속 과부하면 기다리지 말고 다른 모델로
+                raise ServerBusy(f"{model} {r.status_code}")
+            time.sleep(10 * 2 ** (server_err - 1))   # 10초 → 20초
+            continue
+        if r.status_code == 404 and model != "gemini-flash-latest":
+            log.warning("모델 %s 없음 → gemini-flash-latest로 대체", model)
+            STATS["errors"].append(f"모델 없음: {model}")
+            return _gemini("gemini-flash-latest", system, user, schema, max_tokens)
+        if r.status_code != 200:
+            STATS["errors"].append(f"{r.status_code}: {r.text[:200]}")
+            raise RuntimeError(f"Gemini 오류 {r.status_code}: {r.text[:300]}")
+        data = r.json()
+        try:
+            text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+            out = json.loads(_strip_fence(text))
+            STATS["ok"] += 1
+            return out
+        except (KeyError, IndexError, json.JSONDecodeError) as e:
+            STATS["parse_fail"] += 1
+            fr = (data.get("candidates") or [{}])[0].get("finishReason", "?")
+            log.warning("Gemini 응답 해석 실패(finishReason=%s), 재시도 %d: %s", fr, attempt + 1, e)
+            if len(STATS["errors"]) < 30:
+                STATS["errors"].append(f"해석 실패 finishReason={fr}")
+            if attempt >= 1:   # 두 번 연속 실패면 묶음을 쪼개도록 넘김
+                break
+    if STATS["rate_wait"] >= 6 and STATS["ok"] == 0:
+        raise QuotaExceeded("Gemini 분당 한도가 풀리지 않음")
+    raise RuntimeError("Gemini 응답을 받지 못했습니다")
+
+
+def _strip_fence(t: str) -> str:
+    return re.sub(r"^```(?:json)?\s*|\s*```$", "", t.strip())
+
+
+def _claude(model: str, criteria: str, guide: str, user: str, schema: dict, max_tokens: int) -> dict:
+    import anthropic  # 유료 옵션을 쓸 때만 필요
+    client = anthropic.Anthropic(max_retries=4)
+    tool = {"name": "result", "description": "결과", "input_schema": schema}
+    system = [{"type": "text", "text": criteria, "cache_control": {"type": "ephemeral"}},
+              {"type": "text", "text": guide}]
+    for attempt in range(3):
+        try:
+            msg = client.messages.create(
+                model=model, max_tokens=max_tokens, system=system, tools=[tool],
+                tool_choice={"type": "tool", "name": "result"},
+                messages=[{"role": "user", "content": user}])
+            for b in msg.content:
+                if b.type == "tool_use":
+                    return b.input
+        except anthropic.APIError as e:
+            log.warning("Claude 오류, 재시도 %d: %s", attempt + 1, e)
+            time.sleep(5 * (attempt + 1))
+    raise RuntimeError("Claude 호출 실패")
+
+
+# ── 1차: 제목·요약문 일괄 선별 ───────────────────
+TRIAGE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "results": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {"type": "string"},
+                    "decision": {"type": "string", "enum": ["include", "maybe", "exclude"]},
+                    "section": {"type": "string", "enum": SECTION_ENUM},
+                    "importance": {"type": "integer", "description": "1~5"},
+                    "reason": {"type": "string", "description": "20자 이내"},
+                },
+                "required": ["id", "decision", "section", "importance", "reason"],
+            },
+        }
+    },
+    "required": ["results"],
+}
+
+TRIAGE_GUIDE = """[작업] 1차 선별. 제목과 요약문(본문 앞부분)만 보고 판단한다.
+- include: 기준상 포함이 확실
+- maybe: 본문을 봐야 판단 가능 (특히 회사 키워드로 검색됐는데 요약문에 회사 이름이 안 보이는 경우, 제도·기획 기사일 가능성이 있는 경우)
+- exclude: 기준상 제외가 확실 (기업·상장사와 무관한 횡령·배임 사건, 정치권 공방, 단순 주가 기사, 가상자산·ETF 상장폐지, 지자체·경찰 단순 사건 단신, 동명이인 등)
+  단, 대진첨단소재·유성준 대표·케이이엠텍(하이소닉)·에스앤알이 나오는 기사는 주가·증권·공시 기사나 부정적 논조의 기사라도
+  exclude하지 않고 include 또는 maybe로 두며 section은 own으로 한다.
+  이름만 같은 다른 인물·회사인지는 2차 본문 판정에서 가린다(제목·요약문만으로 명백한 동명이인일 때만 exclude).
+importance: 5=대진첨단소재·유성준·케이이엠텍을 직접 다룬 기사, 4=회사 상황과 직접 맞닿는 업계 기사(상장폐지 가처분 등 법원 판단, 거래소 상장폐지 제도 변경, 이차전지·배터리 기술유출 사건), 3=참고할 만한 상장사 사례·제도·기획 기사, 1~2=관련성이 약한 소식. 업계 섹션은 하루 게재 한도(약 20건)가 있으니 3점은 아껴서 준다.
+reason은 판단 근거를 20자 이내로. 입력된 모든 id에 대해 빠짐없이 답한다."""
+
+
+def triage(items: list[dict]) -> dict[str, dict]:
+    lines = [json.dumps({
+        "id": it["id"], "title": it["title"], "snippet": it["description"][:200],
+        "lang": it.get("lang", "ko"), "검색어": ",".join(it.get("queries", []))[:50],
+        "섹션힌트": ",".join(it.get("section_hints", [])), "동일보도수": it.get("cluster_size", 1),
+    }, ensure_ascii=False) for it in items]
+    out = call_json("triage", TRIAGE_GUIDE, "다음 기사들을 1차 선별하세요.\n" + "\n".join(lines),
+                    TRIAGE_SCHEMA, max_tokens=70 * len(items) + 800)
+    return {r["id"]: r for r in out.get("results", []) if "id" in r}
+
+
+# ── 2차: 본문 판정 + 요약 (여러 건 묶음) ───────────
+REVIEW_ITEM = {
+    "type": "object",
+    "properties": {
+        "id": {"type": "string"},
+        "keep": {"type": "boolean"},
+        "reason": {"type": "string", "description": "판정 근거 40자 이내"},
+        "section": {"type": "string", "enum": SECTION_ENUM},
+        "subsection": {"type": "string", "enum": ALL_SUBS},
+        "importance": {"type": "integer", "description": "1~5"},
+        "kind": {"type": "string", "enum": ["news", "trend", "interview", "column", "disclosure"]},
+        "press": {"type": "string", "description": "언론사명(한글 공식 표기, 영문 매체는 영문)"},
+        "press_release_guess": {"type": "boolean", "description": "자사가 낸 보도자료 기사로 보이면 true"},
+        "must_include": {"type": "boolean", "description": "반드시 실어야 할 핵심 기사면 true (드물게)"},
+        "summary": {"type": "string", "description": "keep=true일 때만. 일반 440~500자, 기획·칼럼·인터뷰 550~650자. 기사에 없는 평가·전망 금지. 기준 8번 준수"},
+    },
+    "required": ["id", "keep", "reason", "section", "subsection", "importance", "kind", "press"],
+}
+REVIEW_SCHEMA = {"type": "object", "properties": {"results": {"type": "array", "items": REVIEW_ITEM}},
+                 "required": ["results"]}
+
+REVIEW_GUIDE = """[작업] 2차 판정. 기사마다 본문을 읽고 클리핑 포함 여부(keep)를 최종 결정하고, 포함이면 요약을 쓴다.
+- 회사 및 CEO(own): 대진첨단소재·유성준 대표·케이이엠텍(하이소닉)·에스앤알이 본문에 실제로 나오면 keep=true, section=own으로 둔다. 주가·증권·공시 기사, 부정적 논조의 기사, 다른 주제 기사에서 사례로 언급된 경우도 포함한다. 이름만 같은 다른 인물·회사(대진첨단소재·케이이엠텍·이차전지·기술유출과 연결이 없는 ‘유성준’, 다른 ‘에스앤알’)이거나 문장 설명 없이 종목명·숫자만 나열된 시세표면 keep=false.
+- 업계(industry): 기준 4장 '업계' 기준으로 판단한다. 상장사·기업과 무관한 횡령·배임(공무원·지자체·정치인·학교·조합·개인), 정치권 공방, 단순 주가 기사, 가상자산·ETF 상장폐지는 keep=false.
+- 수사·재판 기사의 요약은 혐의·의혹·주장을 기사에 쓰인 수준 그대로 옮긴다. '혐의를 받는다'를 단정으로 바꾸지 않고, 누구의 주장인지(검찰·거래소·회사 측·투자자 등) 기사대로 밝힌다. 회사 측 입장·반론이 본문에 있으면 요약에 반드시 넣는다.
+- 여러 소식을 모은 기사는 제목 기사와 다른 꼭지의 내용을 요약에 섞지 않는다. 제목 꼭지가 기준 미달이면 keep=false.
+- 굵게 표시: 모든 기사(섹션 무관)의 요약에서 가장 중요한 핵심 사실 문장 딱 1개만 **굵게** 표시한다(0개·2개 이상 금지). 회사 및 CEO 기사는 대진첨단소재·유성준 대표·케이이엠텍에 관한 핵심 문장을 고른다.
+- '○일 밝혔다', '○일 발표했다', '○일 전했다'처럼 발표 시점·경로만 알리는 문장은 요약에 넣지 않는다. 그 안의 핵심 사실만 바로 쓰고, 날짜 자체가 의미 있는 정보(선고일·심리기일·거래재개일·시행일 등)일 때만 날짜를 남긴다.
+- 본문의 명백한 오탈자·띄어쓰기 오류를 그대로 옮기지 않는다. 다만 숫자·고유명사는 본문 그대로 쓴다.
+- 요약 안에서 연도·날짜가 서로 맞는지 확인한다.
+- 본문을 가져오지 못해 요약문만 있는 경우, 확인 가능한 범위에서만 요약하고 지어내지 않는다.
+- 요약은 기본 한 단락이고, 줄바꿈이 필요하면 한 번만 나눈다. 입력된 모든 id에 대해 답한다.
+- 요약 분량은 기준 8번을 반드시 지킨다: 일반 기사 440~500자(약 10줄), 기획·분석·칼럼·인터뷰 550~650자(약 12~14줄). 본문의 배경·수치·발언·향후 절차로 채우고, 기사에 없는 평가·전망·의미 부여 문장("~할 전망이다", "~로 평가할 수 있다", "~시사점을 제공한다" 등)으로 채우지 않는다.
+- 요약의 모든 문장은 기사 본문에 근거가 있어야 한다. 기준 문서의 회사 설명은 판단용 배경지식일 뿐이니 요약에 옮겨 쓰지 않는다. 회사 간 관계(자회사·계열사·관계사·최대주주)는 본문에 그 표현이 있을 때만 쓴다. 시스템이 요약을 본문과 대조해 근거 없는 문장은 자동으로 지운다.
+- 본문에 이 분량을 채울 사실이 없는 기사(내용이 빈약한 단신)는 keep=false, reason="내용 부족"으로 둔다. 단 회사 및 CEO 기사는 짧아도 포함한다.
+- 업계 섹션은 하루 게재 한도(약 20건)가 있다. 회사 및 CEO 기사는 빠뜨리지 않되, 업계 기사는 importance를 엄격하게 매긴다(3점은 아껴서). 중요도 3 미만은 싣지 않는다:
+  5 = 대진첨단소재·유성준 대표·케이이엠텍(하이소닉)·에스앤알을 직접 다룬 기사
+  4 = 회사 상황과 직접 맞닿는 업계 기사(상장폐지 효력정지 가처분 등 법원 판단, 거래소 상장폐지 제도 변경, 이차전지·배터리 분야 기술유출 수사·판결, 대표의 형사 재판이 상장 유지에 영향을 준 사례)
+  3 = 그 밖에 참고할 만한 상장사 사례·제도·기획 기사
+  2 이하 = 관련성 기준을 통과하지 못하거나 간접적인 기사 → keep=false
+  업계 기사의 대부분은 3이다. 관련성 기준이 애매하면 keep=false.
+- press_release_guess는 대진첨단소재·케이이엠텍이 낸 입장문·보도자료 기사로 보이면 true.
+- must_include=true는 아주 드물게만: 회사에 대한 법원·거래소·검찰의 결정, 상장폐지 제도 변경처럼 회사 상황을 직접 바꾸는 발표. 하루 0~2건이 정상.
+""" + SUB_DESC
+
+
+def review_batch(items: list[dict], max_chars: int, force: bool = False, note: str = "",
+                 task: str = "review") -> dict[str, dict]:
+    docs = []
+    for it in items:
+        docs.append({
+            "id": it["id"], "제목": it["title"], "언론사(추정)": it.get("press") or "",
+            "발행": it["pub_date"], "언어": it.get("lang", "ko"), "검색어": it.get("queries", []),
+            "동일보도수": it.get("cluster_size", 1), "1차판단": it.get("triage", {}).get("reason", ""),
+            "본문확보": it.get("body_ok", False),
+            "본문": (it.get("body") or it.get("description") or "")[:max_chars],
+        })
+    user = json.dumps(docs, ensure_ascii=False)
+    if force:
+        user += "\n※ 담당자가 직접 추가한 기사다. keep=true로 두고 요약을 작성한다."
+    if note:
+        user += "\n※ " + note
+    out = call_json(task, REVIEW_GUIDE, user, REVIEW_SCHEMA, max_tokens=1400 * len(items) + 500)
+    return {r["id"]: r for r in out.get("results", []) if "id" in r}
+
+
+# ── 3차: 전날·당일 게재분과 같은 사안인지 한 번에 점검 ──────
+DEDUPE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "drop": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {"type": "string", "description": "빼야 할 오늘 후보의 id"},
+                    "same_as": {"type": "string", "description": "겹치는 기사 제목"},
+                },
+                "required": ["id", "same_as"],
+            },
+        }
+    },
+    "required": ["drop"],
+}
+
+DEDUPE_GUIDE = """[작업] 중복 점검.
+'이미 게재'는 최근 며칠 동안 사이트에 올라간 기사다. '오늘 후보' 중
+1) 이미 게재된 기사와 같은 발표·같은 사건을 다루는 기사(매체·제목이 달라도 같은 사안이면 중복).
+   단, 이미 게재된 기사에 없던 새로운 사실(후속 절차, 판결·결정, 상대방 공식 입장·반론)이 핵심인 기사는 남긴다.
+2) 오늘 후보끼리 같은 발표·같은 사건을 다루는 기사는 1건만 남긴다. 단신과 해설·분석 기사가 같은 사건이면
+   정보가 더 많은 쪽(종합·분석) 1건만 남긴다.
+   같은 사건이라도 서로 다른 쟁점을 다루면 남긴다.
+'같은 사안 의심 쌍'은 시스템이 본문 단어가 많이 겹친다고 찾은 쌍이다. 쌍마다 같은 사건인지 반드시 판단한다.
+'전날 게재분과 같은 사안 의심'은 시스템이 최근 게재 기사와 겹친다고 찾은 오늘 후보다. 항목마다 기존 기사와
+같은 발표·같은 사건인지 반드시 판단한다. 같은 사안이면 오늘 후보를 뺀다.
+남기는 경우는 기존 기사에 없던 새로운 사실(후속 절차, 판결·결정, 공식 입장·반론, 새 당사자)이 기사의 중심이거나
+단신을 넘어선 기획·분석으로 확장된 경우뿐이다.
+회사 및 CEO 섹션(대진첨단소재·유성준·케이이엠텍·에스앤알) 기사는 이 점검 대상이 아니다. 같은 사안이어도 빼지 않는다.
+뺄 쪽은 중요도·정보량이 낮은 기사다. 해당이 없으면 빈 배열."""
+
+
+def dedupe(today: list[dict], recent: list[dict], pairs: list[tuple[str, str]] | None = None,
+           cross: list[dict] | None = None) -> list[dict]:
+    if not today:
+        return []
+    fmt = lambda r: {"title": r["title"], "press": r.get("press", ""), "lead": (r.get("summary") or "")[:160]}
+    user = json.dumps({
+        "이미 게재": [fmt(r) for r in recent],
+        "오늘 후보": [{"id": r["id"], **fmt(r), "importance": r.get("importance", 3)} for r in today],
+        "같은 사안 의심 쌍": [list(p) for p in (pairs or [])],
+        "전날 게재분과 같은 사안 의심": cross or [],
+    }, ensure_ascii=False)
+    out = call_json("review", DEDUPE_GUIDE, user, DEDUPE_SCHEMA, max_tokens=2000)
+    ids = {r["id"] for r in today}
+    return [d for d in out.get("drop", []) if d.get("id") in ids]
