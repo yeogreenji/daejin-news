@@ -1,5 +1,10 @@
 {
- "dates": [],
- "updated": "",
- "sections": {"own": "회사 및 CEO", "industry": "업계"}
+ "dates": [
+  "2026-12-16"
+ ],
+ "updated": "2026-12-16T13:55+09:00",
+ "sections": {
+  "own": "회사 및 CEO",
+  "industry": "업계"
+ }
 }
