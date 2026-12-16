@@ -54,6 +54,15 @@
     if (!r.ok) throw new Error("index.json을 불러오지 못했습니다");
     return r.json();
   }
+  function renderKeywords(idx) {
+    const groups = (idx && idx.keywords) || [];
+    const box = document.getElementById("kw");
+    if (!box || !groups.length) return;
+    document.getElementById("kwBody").innerHTML =
+      groups.map(g => `<div class="row"><span class="lab">${esc(g.section)}</span>${g.words.map(w => `<span class="chip">${esc(w)}</span>`).join("")}</div>`).join("") +
+      `<div class="row src">검색 범위: 네이버 뉴스(전체 키워드) · 구글 뉴스, 빙 뉴스(회사 및 CEO 키워드)</div>`;
+    box.hidden = false;
+  }
   async function loadDay(d) {
     if (state.cache[d]) return state.cache[d];
     let data;
@@ -501,7 +510,7 @@
 
   // ── 시작 ─────────────────────────────────────
   async function start() {
-    try { state.index = await loadIndex(); }
+    try { state.index = await loadIndex(); renderKeywords(state.index); }
     catch (e) { $("#main").innerHTML = `<p class="empty">${esc(e.message)}. 첫 수집이 끝난 뒤 다시 열어주세요.</p>`; return; }
     const ds = state.index.dates;
     if (!ds.length) { $("#main").innerHTML = `<p class="empty">아직 수집된 날짜가 없습니다.</p>`; return; }

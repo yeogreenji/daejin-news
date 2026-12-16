@@ -41,6 +41,7 @@ def fake_search(q, since, limit):
     return []
 S.naver_search = fake_search
 S.rss_fetch = lambda url, since: []
+S.WEB_ENGINES = {}
 
 def key(it): return it["url"].rsplit("/", 1)[-1]
 def fake_triage(items):

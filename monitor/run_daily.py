@@ -61,6 +61,29 @@ def collect(since: datetime, until: datetime, cfg: dict, qcfg: dict) -> tuple[li
                 add(it, q, g["section_hint"])
             log.info("  %-14s %4d건", q, len(found))
 
+    # 네이버 밖 검색(구글·빙): 회사 키워드만. 회사 이름이 제목·요약에 실제로 나오는 기사만 남긴다
+    web = qcfg.get("web_search") or {}
+    stats["web"] = 0
+    for eng in web.get("engines", []):
+        fn = sources.WEB_ENGINES.get(eng)
+        if not fn:
+            continue
+        for q in web.get("queries", []):
+            try:
+                found = fn(q, since)
+            except Exception as e:
+                log.error("외부 검색 실패 %s %s: %s", eng, q, e)
+                continue
+            stats["raw"] += len(found)
+            kept = 0
+            for it in found:
+                if not _OWN_MENTION_RE.search(it["title"] + " " + it.get("description", "")):
+                    continue
+                add(it, f"{it.get('engine', eng)}:{q}", web.get("section_hint", "own"))
+                kept += 1
+            stats["web"] += kept
+            log.info("  [%s] %-14s %4d건 (회사 언급 %d건)", eng, q, len(found), kept)
+
     for feed in qcfg.get("rss", []):
         found = sources.rss_fetch(feed["url"], since)
         stats["raw"] += len(found)

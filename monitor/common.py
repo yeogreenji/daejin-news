@@ -68,6 +68,21 @@ def date_label(dt: datetime) -> str:
     return dt.astimezone(KST).strftime("%y.%m.%d")
 
 
+def keyword_groups() -> list:
+    """사이트 위쪽에 보여 줄 모니터링 키워드(queries.yaml의 display)."""
+    try:
+        q = load_yaml("queries.yaml")
+    except Exception:
+        return []
+    out: dict = {}
+    for g in q.get("groups", []):
+        sec = SECTIONS.get(g.get("section_hint"), "")
+        for w in g.get("display") or []:
+            if w not in out.setdefault(sec, []):
+                out[sec].append(w)
+    return [{"section": k, "words": v} for k, v in out.items() if v]
+
+
 def update_index() -> None:
     # 날짜 형식(YYYY-MM-DD) 파일만 목록에 넣는다(다운로드 때 붙는 "(1)" 같은 사본 제외)
     dates = sorted((p.stem for p in DAYS_DIR.glob("*.json") if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.stem)), reverse=True)
@@ -75,4 +90,5 @@ def update_index() -> None:
         "dates": dates,
         "updated": now_kst().isoformat(timespec="minutes"),
         "sections": SECTIONS,
+        "keywords": keyword_groups(),
     })

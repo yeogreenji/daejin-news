@@ -107,3 +107,69 @@ def rss_fetch(url: str, since: datetime) -> list[dict]:
             "lang": "en",
         })
     return out
+
+
+# ── 네이버 밖 검색: 구글 뉴스 RSS · 빙 뉴스 RSS ─────────────
+from urllib.parse import quote, urlparse, parse_qs
+
+_UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"}
+
+
+def _resolve_google(link: str) -> str:
+    """구글 뉴스 중계 주소 → 언론사 원문 주소. 실패하면 중계 주소 그대로(브라우저에서는 열림)."""
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        res = gnewsdecoder(link, interval=1)
+        if res.get("status") and res.get("decoded_url"):
+            return res["decoded_url"]
+    except Exception as e:  # 해독 실패는 흔함 — 중계 주소로 계속
+        log.debug("구글 뉴스 주소 해독 실패: %s", e)
+    return link
+
+
+def _feed_items(url: str, since: datetime):
+    try:
+        r = requests.get(url, timeout=20, headers=_UA)
+        feed = feedparser.parse(r.content)
+    except Exception as e:
+        log.warning("외부 검색 실패 %s: %s", url[:80], e)
+        return []
+    out = []
+    for e in feed.entries:
+        t = e.get("published_parsed") or e.get("updated_parsed")
+        if not t:
+            continue
+        pub = datetime(*t[:6], tzinfo=timezone.utc).astimezone(KST)
+        if pub < since:
+            continue
+        out.append((e, pub))
+    return out
+
+
+def google_news(query: str, since: datetime, limit: int = 30) -> list[dict]:
+    url = f"https://news.google.com/rss/search?q={quote(query)}+when:3d&hl=ko&gl=KR&ceid=KR:ko"
+    out = []
+    for e, pub in _feed_items(url, since)[:limit]:
+        src = (e.get("source") or {}).get("title") or ""
+        title = clean(e.get("title"))
+        if src and title.endswith(" - " + src):      # 구글은 제목 끝에 ' - 매체명'을 붙임
+            title = title[: -len(src) - 3].strip()
+        out.append({"title": title, "description": "", "url": _resolve_google(e.get("link") or ""),
+                    "naver_url": None, "pub_date": pub.isoformat(), "lang": "ko", "press": src, "engine": "구글"})
+    return out
+
+
+def bing_news(query: str, since: datetime, limit: int = 30) -> list[dict]:
+    url = f"https://www.bing.com/news/search?q={quote(query)}&format=rss&setlang=ko&cc=KR&qft=sortbydate%3d%221%22"
+    out = []
+    for e, pub in _feed_items(url, since)[:limit]:
+        link = e.get("link") or ""
+        real = parse_qs(urlparse(link).query).get("url", [None])[0]   # 빙 중계 주소 안의 원문 주소
+        src = e.get("news_source") or (e.get("source") or {}).get("title") or ""
+        out.append({"title": clean(e.get("title")), "description": clean(e.get("summary"))[:300],
+                    "url": real or link, "naver_url": None, "pub_date": pub.isoformat(), "lang": "ko",
+                    "press": src, "engine": "빙"})
+    return out
+
+
+WEB_ENGINES = {"google": google_news, "bing": bing_news}
