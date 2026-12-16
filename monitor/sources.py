@@ -147,7 +147,8 @@ def _feed_items(url: str, since: datetime):
 
 
 def google_news(query: str, since: datetime, limit: int = 30) -> list[dict]:
-    url = f"https://news.google.com/rss/search?q={quote(query)}+when:3d&hl=ko&gl=KR&ceid=KR:ko"
+    days = max(2, (datetime.now(timezone.utc) - since.astimezone(timezone.utc)).days + 2)   # 수집 구간보다 하루 넉넉히
+    url = f"https://news.google.com/rss/search?q={quote(query)}+when:{days}d&hl=ko&gl=KR&ceid=KR:ko"
     out = []
     for e, pub in _feed_items(url, since)[:limit]:
         src = (e.get("source") or {}).get("title") or ""
