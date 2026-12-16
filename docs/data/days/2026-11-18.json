@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-18",
+ "items": [
+  {
+   "id": "62c8daa43218",
+   "title": "11월 17일 주식시장 주요공시",
+   "url": "https://www.catchnews.kr/news/articleView.html?idxno=130645",
+   "press": "CatchNews",
+   "pub_date": "2026-11-18T08:50:00+09:00",
+   "date_label": "26.11.18",
+   "section": "own",
+   "subsection": "own",
+   "importance": 5,
+   "kind": "disclosure",
+   "must_include": false,
+   "summary": "케이이엠텍, 상장적격성 실질심사 대상결정 기한 안내 공시.",
+   "reason": "케이이엠텍 공시 포함",
+   "tags": [
+    "지난 기사 채움"
+   ],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  }
+ ],
+ "excluded": [],
+ "stats": {
+  "kept": 1
+ }
+}
