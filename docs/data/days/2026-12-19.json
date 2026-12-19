@@ -1,0 +1,844 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T11:31+09:00",
+ "window": {
+  "from": "2026-12-18T08:30+09:00",
+  "to": "2026-12-19T08:30+09:00"
+ },
+ "cap": 25,
+ "stats": {
+  "raw": 645,
+  "rule_dropped": 11,
+  "snippet_dropped": 182,
+  "web": 0,
+  "collect_sec": 73,
+  "unique": 283,
+  "new": 279,
+  "clusters": 228,
+  "triage_candidates": 163,
+  "own_protected": 0,
+  "triage_sec": 23,
+  "backfill": 27,
+  "own_rescued": 0,
+  "watch_rescued": 0,
+  "own_promoted": 0,
+  "summary_fixed": 4,
+  "summary_trimmed": 1,
+  "unsupported_removed": 8,
+  "summary_thin_dropped": 0,
+  "ai_sec": 1052,
+  "repeat_suspects": 1,
+  "repeat_dropped": 0,
+  "same_day_dropped": 0,
+  "kept": 8
+ },
+ "ai": {
+  "calls": 30,
+  "ok": 24,
+  "parse_fail": 0,
+  "rate_wait": 0,
+  "quota_day": 1,
+  "errors": [
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "503 서버 오류",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "429 하루 한도: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on t"
+  ],
+  "seconds": 1049,
+  "exhausted": [
+   "gemini-flash-latest"
+  ]
+ },
+ "items": [
+  {
+   "id": "0c92eebd2d14",
+   "title": "[버킷스튜디오 변곡점]② 잔금 전 주식 양도…NMSI의 M&A 셈법",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681675",
+   "press": "블로터",
+   "pub_date": "2026-12-18T10:12:00+09:00",
+   "date_label": "26.12.18",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "trend",
+   "must_include": false,
+   "summary": "최대주주인 이니셜1호투자조합과 강지연 대표는 미국 NMSI와 1001억원 규모의 구주 양수도 계약을 체결했으며, 잔금 납입일인 내년 2월 10일보다 27일 앞선 1월 14일 주식을 조기 양도하기로 합의했다. **버킷스튜디오는 개선계획 이행내역서 제출 기한인 내년 1월 18일에 맞춰 최대주주 변경을 완료하고, 유상증자를 통해 거래재개 요건을 충족하기 위해 주식 종결일을 앞당겼다고 설명했다.** 이번 계약에서는 매각 대상 주식 전량에 NMSI 측 질권이 설정됐으며, NMSI를 대상으로 30억~50억원 규모의 제3자배정 유상증자도 결의했다. 다만 대출채권 중심인 미국 금융사의 실질 가용 현금과 자금 출처 증빙, 잔금 전 주식 조기 양도를 거래소가 실질적 지배구조 개선으로 인정할지가 심사의 핵심 변수로 꼽힌다.",
+   "reason": "상장폐지 심사 앞둔 코스닥 M&A 사례",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "fef778bd3ce1",
+   "title": "정리매매 직전 가격 회귀?…시총미달 상폐 기업 숨통 트이나",
+   "url": "https://www.newsis.com/view/NISX20261218_0003914478",
+   "press": "뉴시스",
+   "pub_date": "2026-12-18T13:46:00+09:00",
+   "date_label": "26.12.18",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**한국거래소는 내년 1월 4일 거래재개를 앞둔 코스피 상장사 SHD와 코스닥 상장사 세진티에스, 에이에프더블류 등 3개사의 평가가격 산정 과정에서 정리매매 직전 종가를 적용하는 방안을 검토하고 있다.** 이들 3개사는 시가총액 미달로 상장폐지가 결정돼 정리매매를 밟던 중, 법원이 시가총액 미달 상장폐지 결정 효력정지 가처분 신청을 인용하면서 절차가 중단됐다. 앞서 서울남부지법은 상장폐지 요건 강화 과정에서 기업에 충분한 의견진술과 이의신청 기회를 주지 않았다는 이유로 가처분을 인용했고, 거래소는 후속 절차를 유예했다. 정리매매 기간 동안 에이에프더블류 주가는 58.43% 급락하는 등 주가 하락이 심각해, 비정상적 하락을 기준가격에 반영할 경우 형평성 문제와 시가총액 회복 부담이 생긴다는 판단이다. 이번 방안은 2020년 감마누가 상장폐지 무효 소송에서 승소해 거래재개될 당시 정리매매 직전 종가를 적용했던 선례를 준용한 것으로 풀이된다.",
+   "reason": "상폐 가처분 인용 후 거래재개 평가가격",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "229c5870e1fc",
+   "title": "대동, 서울회생법원에 회생절차 신청…주식 거래 정지",
+   "url": "https://www.sisajournal.com/news/articleView.html?idxno=398101",
+   "press": "시사저널",
+   "pub_date": "2026-12-18T14:36:00+09:00",
+   "date_label": "26.12.18",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**국내 농기계 1위 기업 대동이 단기 유동성 부담을 해소하기 위해 서울회생법원에 회생절차 개시와 자율구조조정지원(ARS) 프로그램 적용을 신청하고 주식 매매거래가 정지됐다.** 대동은 재산 보전처분과 포괄금지명령도 함께 요청했으며, 추진 중이던 563억원 규모 유상증자는 철회했다. 법원이 ARS 적용을 받아들이면 최대 3개월간 회생절차 개시 결정이 보류되며 주요 채권자와 자율적인 채무조정을 협의하게 된다. 회사 측은 연체된 차입금은 없으나 차환 여건 악화 속에서 영업활동 위축을 막기 위해 선제적으로 신청했다고 설명했다. 대동의 총차입금은 올해 9월 말 1조660억원이며 이 중 1년 내 만기가 도래하는 단기 차입금이 8500억원에 달한다. 3분기 누적 영업이익은 79억원으로 전년 동기 대비 급감했고 당기순손실 580억원을 기록했다. 자회사 대동모빌리티의 상장 실패 시 재무적투자자의 풋옵션 규모도 약 1300억원으로 추산된다. 회사는 자산 매각과 희망퇴직 등 구조조정과 함께 M&A도 검토하고 있다.",
+   "reason": "상장사 회생신청 및 거래정지 사례",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "d3dec8972fdc",
+   "title": "[이 공시 왜 떴을까] '공시 번복' 휴림에이텍, 벌점은 피했다",
+   "url": "https://www.sisaweek.com/news/articleView.html?idxno=239623",
+   "press": "시사위크",
+   "pub_date": "2026-12-18T15:46:00+09:00",
+   "date_label": "26.12.18",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "trend",
+   "must_include": false,
+   "summary": "현대자동차·기아에 자동차 내·외장재를 공급하는 1차 협력사이자 코스닥상장사인 휴림에이텍은 난항 끝에 유상증자 결정을 철회하면서 공시 번복이 발생해 한국거래소 코스닥시장본부에 의해 불성실공시법인으로 지정됐다. 휴림에이텍은 당초 주주배정 유상증자를 결정하고 자금 조달에 나섰으나 무상 감자에 이은 유상증자로 주주들에게 부담을 안겨주고 전환사채 조기상환청구기간 도래에 따른 채무상환이 주된 목적인 데다 최대주주의 참여가 소극적이라는 지적을 받았다. 금융감독원의 잇단 요구로 증권신고서를 4차례나 정정했으나 문턱을 넘지 못해 결국 유상증자 계획을 전격 철회했고, 공시번복에 해당해 불성실공시법인 지정 예고와 코스닥시장공시위원회 심의를 거쳤다. **코스닥시장공시위원회 심의 결과 2.5점의 벌점 부과가 결정됐으나 제재금 대체 요건을 충족해 최종적으로 벌점 없이 1,000만원의 제재금이 부과됐다.** 불성실공시에 대한 제재가 강화되는 가운데 1년간 공시위반 누적 벌점이 10점 이상 쌓일 경우 상장적격성 실질심사 사유에 해당돼 퇴출 위기에 휩싸이게 되며, 기존 15점이었던 기준이 올해 10점으로 하향 조정된 바 있다.",
+   "reason": "불성실공시 벌점 및 실질심사 규정 해설",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "7cd09dd996c5",
+   "title": "[단독]LG엔솔에 유치권 걸었던 제일엠앤에스 캐나다법인, 회생절차",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04008166645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub_date": "2026-12-18T18:16:00+09:00",
+   "date_label": "26.12.18",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**LG에너지솔루션의 캐나다 배터리 공장과 장비 대금을 두고 다퉈 온 제일엠앤에스 캐나다 법인이 현지 회생절차를 밟고 있는 것으로 확인됐다.** 종속기업 캐나다 법인은 6월 30일 파산·도산법에 따라 제안의향서를 내고 회생절차를 시작했으나, 12월 15일 제출된 정정 사업보고서에서야 이 사실이 처음 공개됐다. 캐나다 법인은 2022년 넥스트스타에너지 공장에 이차전지 믹싱 장비를 공급하기 위해 설립됐으며, 공장 부지에 5269만 캐나다달러 규모의 유치권을 설정했다가 일부 대금을 수령하고 해제했다. 하지만 LG에너지솔루션이 신청한 채권조사확정재판 등 양사 간 채권 다툼은 여전히 법원에 계류 중이다. 캐나다 법인의 자본총계는 재감사를 거치며 마이너스 80억원으로 잠식 폭이 확대됐다. 제일엠앤에스는 9월 거래소의 상장폐지 결정에 대해 효력정지 가처분을 신청해 현재 정리매매가 보류된 상태다.",
+   "reason": "상폐 가처분 보류 기업의 배터리 공장 분쟁",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "401b5344fc7b",
+   "title": "[아듀2026] 기술 탈취부터 특허 역공…韓 산업 덮친 中 '편법 굴기'",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003573",
+   "press": "IT조선",
+   "pub_date": "2026-12-18T13:00:00+09:00",
+   "date_label": "26.12.18",
+   "section": "industry",
+   "subsection": "tech_leak",
+   "importance": 4,
+   "kind": "trend",
+   "must_include": false,
+   "summary": "**경찰 집계에 따르면 최근 10년간 검찰에 송치된 해외 유출 국가핵심기술의 83%가 중국으로 넘어갔으며, 산업기술 해외 유출 송치 건수는 2020년 6건에서 2025년 22건으로 증가했다.** 반도체 분야에서는 삼성전자가 1조6000억원을 들여 개발한 18나노 D램 기술이 중국 창신메모리(CXMT)로 유출됐으며, 서울중앙지방법원은 주범인 전직 삼성전자 직원에게 징역 5년을 확정하고 공범 6명에게 최장 징역 15년을 구형했다. 디스플레이 분야에서는 BOE, CSOT, 티엔마, 비전옥스 등이 삼성디스플레이를 상대로 특허 무효 심판을 제기했으나 미국 연방순회항소법원은 다이아몬드 픽셀 핵심 특허의 유효성을 인정했다. 배터리 업계에서도 LG에너지솔루션이 독일에서 신왕다를 상대로 3연속 승소한 뒤 특허 라이선스 계약을 체결했고, LG화학은 중국 롱바이의 한국 자회사 재세능원을 상대로 하이니켈 양극재 특허 침해금지 소송을 진행 중이다. 업계에서는 기술 유출 처벌을 대폭 강화하고 사업 매각 시 핵심 특허의 해외 이전을 점검하는 안보 심사를 보완해야 한다고 지적했다.",
+   "reason": "국가핵심기술 해외유출 통계·판결 기획",
+   "tags": [],
+   "series": {
+    "name": "아듀20",
+    "no": 26
+   },
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "b56968d19f04",
+   "title": "[스타트업 법처방전] 직원 다수가 볼 수 있는 자료도 영업비밀 될 수 있...",
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231288",
+   "press": "법률신문",
+   "pub_date": "2026-12-19T05:02:00+09:00",
+   "date_label": "26.12.19",
+   "section": "industry",
+   "subsection": "tech_leak",
+   "importance": 4,
+   "kind": "column",
+   "must_include": false,
+   "summary": "국내 반도체 부품 제조사에서 근무하던 직원이 퇴사 후 중국 경쟁사로 이직한 뒤 옛 동료로부터 일일생산현황 파일을 전송받은 사건의 항소심은 해당 파일이 영업비밀에 해당하지 않는다고 보았다. 단순 노무자를 제외한 임직원 상당수가 그룹웨어 게시판에서 열람·인쇄할 수 있었고 비밀 표시나 구체적인 비밀유지의무가 없었다는 이유에서다. **그러나 대법원은 완벽한 수준의 비밀관리가 이루어지지 않았다는 이유로 섣불리 영업비밀 해당성을 부정해서는 안 된다고 판시하며 원심판결을 파기했다.** 대법원은 비밀관리 여부가 회사의 사업규모와 경제적 능력, 업계의 일반적인 보안 수준까지 고려해 개별적·상대적으로 판단해야 한다고 밝혔다. 근거로 든 사정은 그룹웨어 열람·인쇄 기록이 전산에 남았고, 자료 반출 시 내부 승인과 워터마크가 적용됐으며, 비밀준수계약서에 유출 금지 대상이 구체적으로 적혀 있었다는 점이다. 업무상 여러 직원이 알아야 하는 정보라도 추적 가능성과 고지가 있었다면 비밀관리를 부정할 수 없다는 취지다. 스타트업은 협업 도구의 로그를 남기고, 비밀유지서약서의 보호 범위를 유형별로 적으며, 개인 메일로 업무 파일을 보내지 못하게 하는 규정을 두어야 한다. 또한 경쟁사 출신을 채용할 때는 전 직장 자료 반입을 관리해야 하며, 직원이 영업비밀을 침해하면 회사도 양벌규정에 따라 처벌받을 수 있다.",
+   "reason": "영업비밀 관리성 판단 기준 판결 다룬 칼럼",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "a3cf067640d6",
+   "title": "BBQ 윤홍근 회장 배임 항소심도 벌금 3000만원···'매각 계약 뒤 대여' 유죄 유지",
+   "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308406",
+   "press": "그린포스트코리아",
+   "pub_date": "2026-12-18T12:58:00+09:00",
+   "date_label": "26.12.18",
+   "section": "industry",
+   "subsection": "crime",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "가족회사에 지주사 자금을 빌려준 혐의로 기소된 윤홍근 제너시스BBQ그룹 회장이 항소심에서도 1심과 같은 벌금 3000만원을 선고받았다. 수원고법은 윤 회장 일가 지분 100% 회사인 GNS하이넷에 대여한 43억6500만원 가운데 41억5000만원을 무죄로, 매각 계약 체결 뒤 건넨 2억1500만원만 유죄로 인정했다. **재판부는 두 회사가 같은 기업집단에 속해 공동이익과 시너지를 추구하는 관계였던 대여 당시를 기준으로 보면 합리적 경영판단 범위 안으로 배임 고의를 단정하기 어렵다고 판시했다.** 그러나 제3자 매매계약을 체결한 뒤 이뤄진 2억1500만원 대여는 시너지 추구 관계가 사라져 손해 위험이 컸으므로 경영판단으로 보호받을 수 없다고 지적했다. 재판부는 유무죄 판단이 1심과 같아 형량을 유지했다고 밝혔다.",
+   "reason": "계열사 자금대여 배임죄 경영판단 기준 판결",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[stock-in] 에코글로우, 자본잠식·부채 6853% 기업에 30억 베팅…적절성 논란",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437064",
+   "press": "데일리한국",
+   "pub_date": "2026-12-18T16:32:00+09:00",
+   "stage": "2차",
+   "reason": "단순 개별 상장사 CB 투자 적절성 논란",
+   "section": "industry"
+  },
+  {
+   "title": "[속보] 대웅제약, 보툴리눔 균주 수입세 12억 취소소송 최종 승리",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81818",
+   "press": "히트뉴스",
+   "pub_date": "2026-12-18T10:32:00+09:00",
+   "stage": "2차",
+   "reason": "균주 수입 관세 취소 세금 소송 판결",
+   "section": "industry"
+  },
+  {
+   "title": "진원생명과학, 상폐 결정 효력정지 가처분 신청",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03909766645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub_date": "2026-12-18T17:49:00+09:00",
+   "stage": "2차",
+   "reason": "내용 부족",
+   "section": "industry"
+  },
+  {
+   "title": "147억원 투표지분류기 입찰비리…선관위 공무원 2명 구속영장",
+   "url": "https://www.yna.co.kr/view/AKR20261218157551004?input=1195m",
+   "press": "연합뉴스",
+   "pub_date": "2026-12-18T18:08:00+09:00",
+   "stage": "2차",
+   "reason": "공무원 비리 사건으로 기업 모니터링 무관",
+   "section": "industry"
+  },
+  {
+   "title": "위기의 대동, 결국 법원에 회생절차 신청…563억 유증 철회·주식거래 중단[종합]",
+   "url": "https://biz.heraldcorp.com/article/10974053?ref=naver",
+   "press": "헤럴드경제",
+   "pub_date": "2026-12-18T14:02:00+09:00",
+   "stage": "2차",
+   "reason": "단순 유동성 위기 회생 신청 및 거래정지",
+   "section": "industry"
+  },
+  {
+   "title": "영풍, 최윤범·지창배 카톡내용 증거 제출···고려아연의 '원아시아 투자관여' 공방",
+   "url": "http://www.koreastocknews.com/news/articleView.html?idxno=122955",
+   "press": "증권경제신문",
+   "pub_date": "2026-12-18T11:24:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 그룹 지배구조 분쟁",
+   "section": "industry"
+  },
+  {
+   "title": "대동, 회생절차·ARS 신청…채권단 협의로 경영 정상화 추진",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142642",
+   "press": "이코노미사이언스",
+   "pub_date": "2026-12-18T13:44:00+09:00",
+   "stage": "2차",
+   "reason": "단순 유동성 위기 회생 신청 및 거래정지",
+   "section": "industry"
+  },
+  {
+   "title": "서희건설, 지역주택조합의 역풍…실적 추락에 소송 리스크까지",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612181124291748b372994c95_18",
+   "press": "한국금융신문",
+   "pub_date": "2026-12-18T12:14:00+09:00",
+   "stage": "2차",
+   "reason": "건설사 실적·지주조합 리스크 중심",
+   "section": "industry"
+  },
+  {
+   "title": "흥국화재, 대주주 자격 위험 공시",
+   "url": "https://www.naeil.com/news/read/612932?ref=naver",
+   "press": "내일신문",
+   "pub_date": "2026-12-18T13:04:00+09:00",
+   "stage": "2차",
+   "reason": "금융회사 대주주 적격성 심사 사안",
+   "section": "industry"
+  },
+  {
+   "title": "[추후보도] 엘디카본 황용경 대표 횡령·국고보조금 유용·문서위조 혐의, 경찰 ‘혐의없음’ 불송치 종결",
+   "url": "https://www.nbntv.kr/news/articleView.html?idxno=341329",
+   "press": "NBN미디어",
+   "pub_date": "2026-12-18T17:12:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(288자)",
+   "section": "industry"
+  },
+  {
+   "title": "삼성전자 임원실서 기밀 빼낸 직원 등 12명 기소…내부통제 도마 위",
+   "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17836",
+   "press": "ESG경제",
+   "pub_date": "2026-12-18T16:56:00+09:00",
+   "stage": "2차",
+   "reason": "M&A 미공개정보 이용 불공정거래",
+   "section": "industry"
+  },
+  {
+   "title": "[핀포인트] [타임X AI] 현금유입 없는 유증에 대주주만 변경",
+   "url": "https://news.dealsitetv.com/articles/179797",
+   "press": "",
+   "pub_date": "2026-12-18T08:32:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(0자)",
+   "section": "industry"
+  },
+  {
+   "title": "KS인더스트리 \"경영 혼란, 이메디슨 증자 약속 미이행서 비롯\"",
+   "url": "https://dealsite.co.kr/articles/174952",
+   "press": "딜사이트",
+   "pub_date": "2026-12-18T14:56:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(0자)",
+   "section": "industry"
+  },
+  {
+   "title": "[셀바스AI 리스크] 종속회사 회계 위반… 특수관계기업 청산·투자손실",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087540",
+   "press": "뉴스클레임",
+   "pub_date": "2026-12-18T13:28:00+09:00",
+   "stage": "2차",
+   "reason": "과거 거래정지 사례 언급된 기업 분석",
+   "section": "industry"
+  },
+  {
+   "title": "100억 수혈에도 시총 고작 37억 증가…앤씨앤 생존 몸부림",
+   "url": "https://dealsite.co.kr/articles/174802",
+   "press": "딜사이트",
+   "pub_date": "2026-12-18T09:02:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(0자)",
+   "section": "industry"
+  },
+  {
+   "title": "[Invest]현대모비스, 1.6조 주매청 감수하고 램프 매각…투자비 절감 관...",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880042.html",
+   "press": "investchosun.com",
+   "pub_date": "2026-12-18T10:24:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 사업분할 및 노조 갈등",
+   "section": "industry"
+  },
+  {
+   "title": "[코난테크놀로지 리스크] 김영섬 담보대출 60억 이달 만기… 증자자금 집행계획 미달",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087539",
+   "press": "뉴스클레임",
+   "pub_date": "2026-12-18T12:00:00+09:00",
+   "stage": "2차",
+   "reason": "단순 주담대 만기 및 영업손실 이슈",
+   "section": "industry"
+  },
+  {
+   "title": "젠큐릭스, 폐암 정밀진단제품 국내 품목허가…수출용 허가 5년 만",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02368166645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub_date": "2026-12-18T09:57:00+09:00",
+   "stage": "2차",
+   "reason": "제품 품목허가 중심 기사",
+   "section": "industry"
+  },
+  {
+   "title": "스틱이 입증한 주주평등 M&A…유진은 왜 소액주주만 배제했나",
+   "url": "https://news.tf.co.kr/read/economy/2402815.htm",
+   "press": "더팩트",
+   "pub_date": "2026-12-18T11:23:00+09:00",
+   "stage": "2차",
+   "reason": "자진 상장폐지 및 M&A 공개매수 비교",
+   "section": "industry"
+  },
+  {
+   "title": "세화피앤씨, 유럽 화장품 매출 10.6배 급증…\"현금 193억 품고 저평가 리...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=759839",
+   "press": "",
+   "pub_date": "2026-12-18T13:40:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(0자)",
+   "section": "industry"
+  },
+  {
+   "title": "상장폐지 앞둔 한국철강…주식매수청구가 34% 높였다",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896134",
+   "press": "한스경제",
+   "pub_date": "2026-12-18T15:44:00+09:00",
+   "stage": "2차",
+   "reason": "자진 상장폐지 관련 기사",
+   "section": "industry"
+  },
+  {
+   "title": "주가가 낮다는 이유로 상속세를 더 내야 할까?",
+   "url": "https://www.taxwatch.co.kr/article/tax/2026/12/08/0002/naver",
+   "press": "택스워치",
+   "pub_date": "2026-12-18T10:06:00+09:00",
+   "stage": "2차",
+   "reason": "상속세법 개정안 기고문으로 직접 사례 무관",
+   "section": "industry"
+  },
+  {
+   "title": "포스코, 튀르키예 합작사 배임 수사 '악재'…이전가격 부풀리기 꼬리 잡혀",
+   "url": "https://www.theguru.co.kr/news/article.html?no=111277",
+   "press": "더구루",
+   "pub_date": "2026-12-18T14:42:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 해외 합작사 이전가격 분쟁으로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "한미 정상회담 앞두고 대미투자 10조 송금 확정, 총 13조…‘깜깜이’ 논란도",
+   "url": "https://biz.heraldcorp.com/article/10973802?ref=naver",
+   "press": "헤럴드경제",
+   "pub_date": "2026-12-18T11:07:00+09:00",
+   "stage": "2차",
+   "reason": "정부 대미 투자 정책 기사로 기업 분쟁 아님",
+   "section": "industry"
+  },
+  {
+   "title": "[시선집중] 포스코아산 감정서 \"2023년 원료값 1341만달러 과다\"…반덤핑 근거도 흔들",
+   "url": "https://www.the-today.com/news/articleView.html?idxno=95352",
+   "press": "더투데이",
+   "pub_date": "2026-12-18T11:36:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 해외 합작법인 분쟁 단신으로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "구주매출 45%에 해킹 악재까지…이나인페이 몸값 적정성 논란 고개",
+   "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261708",
+   "press": "인사이트코리아",
+   "pub_date": "2026-12-18T15:06:00+09:00",
+   "stage": "2차",
+   "reason": "신규 IPO 공모가 고평가 논란으로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "잇따르는 전량 공개매수···M&A 시장 위축 막을 해법은",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026121814260861675",
+   "press": "뉴스웨이",
+   "pub_date": "2026-12-18T16:04:00+09:00",
+   "stage": "2차",
+   "reason": "자진 상장폐지 및 M&A 공개매수 논의",
+   "section": "industry"
+  },
+  {
+   "title": "은행 금융사고는 30% 줄었는데…'해킹' 비상",
+   "url": "https://news.bizwatch.co.kr/article/finance/2026/12/18/0034",
+   "press": "비즈워치",
+   "pub_date": "2026-12-18T17:18:00+09:00",
+   "stage": "2차",
+   "reason": "해킹 및 시중은행 금융사고 기사로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "오지큐 투자 분쟁, 5년 만에 한고비 넘었다…창업자 개인책임의 사각지대는 여전히 남아",
+   "url": "https://www.venturesquare.net/1138533/",
+   "press": "벤처스퀘어",
+   "pub_date": "2026-12-18T17:33:00+09:00",
+   "stage": "2차",
+   "reason": "비상장 스타트업 투자 계약 분쟁으로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "샘표, 지주사 종료에 합병 일정 '연기'···박진선 대표 성장 전략 '변곡점'",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=270279",
+   "press": "현대경제신문",
+   "pub_date": "2026-12-18T11:10:00+09:00",
+   "stage": "2차",
+   "reason": "지주사 자산요건 미달에 따른 역합병 사례",
+   "section": "industry"
+  },
+  {
+   "title": "특검, '선거장비 남품 비리' 관련 선관위 직원 2명 구속영장 청구",
+   "url": "https://www.mt.co.kr/society/2026/12/18/2026121818074742299",
+   "press": "머니투데이",
+   "pub_date": "2026-12-18T19:44:00+09:00",
+   "stage": "2차",
+   "reason": "선관위 공무원 납품 비리 구속 건으로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "특검, '선거장비 납품 비리' 혐의 선관위 직원 2명 구속영장 청구",
+   "url": "https://www.newsis.com/view/NISX20261218_0003915647",
+   "press": "뉴시스",
+   "pub_date": "2026-12-18T18:29:00+09:00",
+   "stage": "2차",
+   "reason": "공공기관 공무원 비리 사건으로 상장사 무관",
+   "section": "industry"
+  },
+  {
+   "title": "선관위 공무원 2명 구속영장…‘147억’ 투표지분류기, 2.1%만 기준 충족",
+   "url": "https://biz.heraldcorp.com/article/10974465?ref=naver",
+   "press": "헤럴드경제",
+   "pub_date": "2026-12-18T21:26:00+09:00",
+   "stage": "2차",
+   "reason": "공공기관 공무원 비리 사건으로 상장사 무관",
+   "section": "industry"
+  },
+  {
+   "title": "대동, 회생절차 개시 및 ARS 신청···유상증자 철회하고 M&A 검토",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=646209",
+   "press": "서울파이낸스",
+   "pub_date": "2026-12-18T14:30:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 보도(대동 회생절차 신청 중복)",
+   "section": "industry"
+  },
+  {
+   "title": "국내 1위 농기계 기업 대동, 회생절차·ARS 신청···1조 원대 빚에 유동성 위기",
+   "url": "https://dgmbc.com/NewsArticle/879709",
+   "press": "대구MBC",
+   "pub_date": "2026-12-18T15:27:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 보도(대동 회생절차 신청 중복)",
+   "section": "industry"
+  },
+  {
+   "title": "[단독] ‘배임 혐의’ 윤홍근 BBQ 회장, 항소심서도 벌금 3000만 원",
+   "url": "https://www.mediawatch.kr/news/article.html?no=262181",
+   "press": "인싸잇",
+   "pub_date": "2026-12-18T12:38:00+09:00",
+   "stage": "2차",
+   "reason": "비상장 프랜차이즈 오너 개인 배임 판결",
+   "section": "industry"
+  },
+  {
+   "title": "'농기계 1위' 대동, 회생절차 개시 신청…563억 유상증자 철회",
+   "url": "http://www.inews24.com/view/2039147",
+   "press": "아이뉴스24",
+   "pub_date": "2026-12-18T15:43:00+09:00",
+   "stage": "2차",
+   "reason": "단순 차입금 부담 회생 신청으로 관련성 부족",
+   "section": "industry"
+  },
+  {
+   "title": "농기계 1위 대동, 회생 신청…연체 없이 ‘선제적 ARS’ 택했다",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612180116",
+   "press": "서울경제TV",
+   "pub_date": "2026-12-18T13:50:00+09:00",
+   "stage": "2차",
+   "reason": "단순 차입금 부담 회생 신청으로 관련성 부족",
+   "section": "industry"
+  },
+  {
+   "title": "대동, 회생절차 신청… \"M&A 국내외 다수 관심, 일부 논의 중\"",
+   "url": "https://www.ddaily.co.kr/page/view/2026121814044361831",
+   "press": "디지털데일리",
+   "pub_date": "2026-12-18T14:13:00+09:00",
+   "stage": "2차",
+   "reason": "단순 차입금 부담 회생 신청으로 관련성 부족",
+   "section": "industry"
+  },
+  {
+   "title": "삼성, 美 테일러에 130조 베팅…한미 분업으로 주문형 HBM 선점",
+   "url": "https://www.sedaily.com/article/20128306?ref=naver",
+   "press": "서울경제",
+   "pub_date": "2026-12-18T09:58:00+09:00",
+   "stage": "2차",
+   "reason": "증시 종합 브리핑 기사로 관련성 낮음",
+   "section": "industry"
+  },
+  {
+   "title": "'회생 신청' 대동 \"기업가치 훼손 최소화…국내외 다수 기업 M&A 관심\"",
+   "url": "https://www.newsis.com/view/NISX20261218_0003915103",
+   "press": "뉴시스",
+   "pub_date": "2026-12-18T14:26:00+09:00",
+   "stage": "2차",
+   "reason": "단순 회생신청 및 유동성 위기",
+   "section": "industry"
+  },
+  {
+   "title": "대동 “서울회생법원에 회생절차 개시 신청...M&A도 검토\"",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180086&t=NN",
+   "press": "한국경제TV",
+   "pub_date": "2026-12-18T14:16:00+09:00",
+   "stage": "2차",
+   "reason": "단순 회생신청 및 유동성 위기",
+   "section": "industry"
+  },
+  {
+   "title": "4005억 배상 소송 ‘분수령’…최윤범-지창배 카톡 공개에 원아시아 관여 여부 정조준",
+   "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411438",
+   "press": "테크월드",
+   "pub_date": "2026-12-18T09:16:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 경영권 분쟁 주주대표소송",
+   "section": "industry"
+  },
+  {
+   "title": "최윤범 고려아연 회장 - 지창배 원아시아 대표 카톡 대화 법정 공개 … 363억원 우회 지원 의혹 재점화",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94039",
+   "press": "워크투데이",
+   "pub_date": "2026-12-18T11:02:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 경영권 분쟁 주주대표소송",
+   "section": "industry"
+  },
+  {
+   "title": "최윤범·지창배 카톡 법정 제출…고려아연 4005억 손배소 ‘원아시아 투자 관여’ 쟁점",
+   "url": "https://www.socialvalue.kr/news/view/1065599088123623",
+   "press": "소셜밸류",
+   "pub_date": "2026-12-18T16:56:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 경영권 분쟁 주주대표소송",
+   "section": "industry"
+  },
+  {
+   "title": "영풍·MBK, 주주대표소송에 최윤범·지창배 카톡 제출…고려아연과 배임 공방",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590275579398",
+   "press": "메가경제",
+   "pub_date": "2026-12-18T14:30:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 경영권 분쟁 주주대표소송",
+   "section": "industry"
+  },
+  {
+   "title": "고려아연, 지창배 측 363억원 우회 지원 의혹···법정서 자금 흐름 공개",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=270439",
+   "press": "현대경제신문",
+   "pub_date": "2026-12-18T12:54:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 경영권 분쟁 주주대표소송",
+   "section": "industry"
+  },
+  {
+   "title": "최윤범 고려아연 회장, 원아시아파트너스에 363억 우회 지원 의혹...스모킹건 논란",
+   "url": "https://hbnpress.com/news/view/1065589912184709",
+   "press": "HBN뉴스",
+   "pub_date": "2026-12-18T14:30:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 경영권 분쟁 주주대표소송",
+   "section": "industry"
+  },
+  {
+   "title": "“하던 대로 해”…영풍, 주주대표소송서 ‘최윤범, 지창배 우회 지원’ 의혹 카톡 공개",
+   "url": "https://swtvnews.com/news/newsview.php?ncode=1065589495526154",
+   "press": "SWTV",
+   "pub_date": "2026-12-18T14:34:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 경영권 분쟁 주주대표소송",
+   "section": "industry"
+  },
+  {
+   "title": "﻿영풍·MBK, 고려아연의 자금 사적유용 \"최윤범-지창배 카톡이 증거\"",
+   "url": "https://www.mhj21.com/news/articleView.html?idxno=255383",
+   "press": "문화저널21",
+   "pub_date": "2026-12-18T16:32:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 경영권 분쟁 주주대표소송",
+   "section": "industry"
+  },
+  {
+   "title": "주주대표소송에 최윤범·지창배 카톡 증거…영풍 \"관여 정황\" vs 고려아연 \"단정 못해\"",
+   "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47293",
+   "press": "파이낸셜리뷰",
+   "pub_date": "2026-12-18T16:54:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 경영권 분쟁 주주대표소송",
+   "section": "industry"
+  },
+  {
+   "title": "대동, 563억 유증 철회하고 회생 신청…M&A 새 국면",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681820",
+   "press": "블로터",
+   "pub_date": "2026-12-18T14:46:00+09:00",
+   "stage": "2차",
+   "reason": "단순 유동성 위기 기업회생 신청 사례",
+   "section": "industry"
+  },
+  {
+   "title": "대동, 유동성 압박에 기업회생 신청…ARS로 채무조정 모색",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307696",
+   "press": "파이낸셜포스트",
+   "pub_date": "2026-12-18T16:16:00+09:00",
+   "stage": "2차",
+   "reason": "단순 유동성 위기 기업회생 신청 사례",
+   "section": "industry"
+  },
+  {
+   "title": "세화피앤씨, 시가총액 미달로 관리종목 지정",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304202",
+   "press": "톱스타뉴스",
+   "pub_date": "2026-12-18T17:58:00+09:00",
+   "stage": "2차",
+   "reason": "내용 부족",
+   "section": "industry"
+  },
+  {
+   "title": "조현범의 한국앤컴퍼니벤처스 본격 시동…형 조현식 투자사와 ‘공존’ 주목",
+   "url": "https://bizhankook.com/articles/cho-hyun-bum-hankook-venture-start.html",
+   "press": "비즈한국",
+   "pub_date": "2026-12-18T17:44:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 그룹 지배구조 및 CVC 투자",
+   "section": "industry"
+  },
+  {
+   "title": "[사설]중국서 중형 받은 '반도체 기술 유출 제보자', 정부 총력 대응했나",
+   "url": "https://view.asiae.co.kr/article/2026121810220109456",
+   "press": "아시아경제",
+   "pub_date": "2026-12-18T11:00:00+09:00",
+   "stage": "2차",
+   "reason": "외교·반간첩법 사안으로 업계 기준 미달",
+   "section": "industry"
+  },
+  {
+   "title": "반도체 기술 유출 국정원에 제보했다 中에 구금된 한국인 [김재창의 여운]",
+   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207099",
+   "press": "시사오늘(시사ON)",
+   "pub_date": "2026-12-19T07:30:00+09:00",
+   "stage": "2차",
+   "reason": "중국 반간첩법 구금 외교 사안 제외",
+   "section": "industry"
+  },
+  {
+   "title": "대만 공장 내부자까지 손댔다…폭스콘, 엔비디아 칩 빼돌린 직원들 해고",
+   "url": "https://www.ddaily.co.kr/page/view/2026121808454471164",
+   "press": "디지털데일리",
+   "pub_date": "2026-12-18T08:46:00+09:00",
+   "stage": "2차",
+   "reason": "해외 기업 실물 반도체 절도 밀반출 사안",
+   "section": "industry"
+  },
+  {
+   "title": "[단독] 미래에셋증권, PB 횡령 피해자에 111억 선지급",
+   "url": "https://www.tleaves.co.kr/news/articleView.html?idxno=10310",
+   "press": "더리브스",
+   "pub_date": "2026-12-18T09:06:00+09:00",
+   "stage": "2차",
+   "reason": "증권사 직원 개인 횡령 피해 배상 소송",
+   "section": "industry"
+  },
+  {
+   "title": "[개장 전 주요 공시] SK이노베이션·롯데칠성음료·HD현대마린솔루션·NC 등",
+   "url": "https://www.g-enews.com/view.php?ud=202612180822011655923c501012_1",
+   "press": "글로벌이코노믹",
+   "pub_date": "2026-12-18T08:46:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 및 여러 종목 단순 공시 모음",
+   "section": "industry"
+  },
+  {
+   "title": "시총 4.5% 자사주 태운다⋯ 현대모비스, 램프 분할 확정",
+   "url": "https://www.viva100.com/article/20261218500330",
+   "press": "브릿지경제",
+   "pub_date": "2026-12-18T11:20:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 물적분할 및 노조 고발 예고",
+   "section": "industry"
+  },
+  {
+   "title": "현대모비스, 1.6조 주주 청구 감수..램프사업 물적분할 강행",
+   "url": "https://kpenews.com/View.aspx?No=4364852",
+   "press": "한국정경신문",
+   "pub_date": "2026-12-18T11:14:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 물적분할 및 노조 분쟁",
+   "section": "industry"
+  },
+  {
+   "title": "[사모펀드 열전⑨] 스틱인베스트먼트는 어떻게 창업 27년 만에 주인이 바뀌었나",
+   "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38949",
+   "press": "중기이코노미",
+   "pub_date": "2026-12-18T10:58:00+09:00",
+   "stage": "2차",
+   "reason": "사모펀드 연혁 및 자진 상장폐지 공개매수",
+   "section": "industry"
+  },
+  {
+   "title": "정리매매 하락분 지우나 … 상폐 유예 3社, '정리매매 전 가격'으로 재개 유력",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850216.html",
+   "press": "뉴데일리",
+   "pub_date": "2026-12-18T15:06:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 정리매매 직전 가격 회귀?…시총미달 상폐 기업 숨통 트이나"
+  },
+  {
+   "title": "기업 살린 상폐 완화…개미 보호 놓친 금융위",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1324734&inflow=N",
+   "press": "뉴스토마토",
+   "pub_date": "2026-12-18T14:38:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 정리매매 직전 가격 회귀?…시총미달 상폐 기업 숨통 트이나"
+  },
+  {
+   "title": "김용빈의 무자본 M&A 잔혹사...1400억원 구형에 벌금 고작 5억 선고",
+   "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17835",
+   "press": "ESG경제",
+   "pub_date": "2026-12-18T16:56:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: BBQ 윤홍근 회장 배임 항소심도 벌금 3000만원···'매각 계약 뒤 대여' 유죄 유지"
+  },
+  {
+   "title": "농기계 1위 대동, 회생절차 신청…국내외 기업과 M&A 논의",
+   "url": "https://economist.co.kr/article/view/ecn202612180019",
+   "press": "이코노미스트",
+   "pub_date": "2026-12-18T14:19:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 대동, 서울회생법원에 회생절차 신청…주식 거래 정지"
+  },
+  {
+   "title": "코스피 ‘늑장’ 코스닥 ‘번복’…공시위반 132건",
+   "url": "https://www.sedaily.com/article/20128586?ref=naver",
+   "press": "서울경제",
+   "pub_date": "2026-12-18T17:32:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: [이 공시 왜 떴을까] '공시 번복' 휴림에이텍, 벌점은 피했다"
+  },
+  {
+   "title": "​[버킷스튜디오 변곡점]③ 비덴트·인바이오젠 연쇄 주총…실적 입증 과제",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681689",
+   "press": "블로터",
+   "pub_date": "2026-12-18T17:00:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: [버킷스튜디오 변곡점]② 잔금 전 주식 양도…NMSI의 M&A 셈법"
+  },
+  {
+   "title": "[취재일기] 기술 털고 법망 뚫는 '내부자들'",
+   "url": "https://www.sisajournal.com/news/articleView.html?idxno=397805",
+   "press": "시사저널",
+   "pub_date": "2026-12-18T14:00:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: [아듀2026] 기술 탈취부터 특허 역공…韓 산업 덮친 中 '편법 굴기'"
+  }
+ ],
+ "removed": []
+}
