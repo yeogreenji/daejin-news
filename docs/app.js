@@ -486,14 +486,6 @@
   }
 
   // ── 제목만 메일 본문: 인사말 + (제목 링크 [매체] – 날짜) 목록 + 맺음말. 섹션명·요약은 넣지 않는다
-  function mailSign() {
-    let v = store.get("mailSign", null);
-    if (v === null) {
-      v = (prompt("메일 맺음말에 넣을 이름을 적어 주세요. (예: 홍길동 드림)\n이 브라우저에만 저장되며, 비워 두면 이름 없이 만듭니다.", "") || "").trim();
-      store.set("mailSign", v);
-    }
-    return v;
-  }
   function pickedOrdered() {
     const p = pickedInView();
     const out = [];
@@ -502,16 +494,16 @@
     return out;
   }
   function buildTitleMail() {
-    const list = pickedOrdered(), sign = mailSign();
+    const list = pickedOrdered();
     const F = "font-family:'맑은 고딕','Malgun Gothic',sans-serif;font-size:10pt;line-height:1.6;color:#000000;";
     const P = t => `<p style="margin:0">${t}</p>`;
     const gap = `<p style="margin:0">&nbsp;</p>`;
     const html = `<div style="${F}">` +
       P("안녕하세요,") + P("금일 모니터링 전달드립니다.") + P("확인 부탁드립니다.") + gap +
       list.map(it => P(`<a href="${esc(it.url)}" style="color:#0563C1;text-decoration:underline">${esc(it.title)}</a> [${esc(it.press)}] – ${esc(it.date_label)}`)).join("") +
-      gap + P("감사합니다.") + (sign ? P(esc(sign)) : "") + `</div>`;
+      gap + P("감사합니다.") + `</div>`;
     const text = ["안녕하세요,", "금일 모니터링 전달드립니다.", "확인 부탁드립니다.", "",
-      ...list.map(it => `${it.title} [${it.press}] – ${it.date_label}`), "", "감사합니다.", sign].join("\n").trim();
+      ...list.map(it => `${it.title} [${it.press}] – ${it.date_label}`), "", "감사합니다."].join("\n").trim();
     return { html, text };
   }
   async function copyTitles() {
