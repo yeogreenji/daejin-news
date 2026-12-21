@@ -1,0 +1,520 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T11:31+09:00",
+ "window": {
+  "from": "2026-12-20T08:30+09:00",
+  "to": "2026-12-21T08:30+09:00"
+ },
+ "cap": 25,
+ "stats": {
+  "raw": 833,
+  "rule_dropped": 4,
+  "snippet_dropped": 157,
+  "web": 0,
+  "collect_sec": 77,
+  "unique": 142,
+  "new": 141,
+  "clusters": 115,
+  "triage_candidates": 115,
+  "own_protected": 0,
+  "triage_sec": 17,
+  "own_rescued": 0,
+  "watch_rescued": 0,
+  "own_promoted": 0,
+  "summary_fixed": 4,
+  "summary_trimmed": 0,
+  "unsupported_removed": 4,
+  "summary_thin_dropped": 0,
+  "ai_sec": 431,
+  "repeat_suspects": 0,
+  "repeat_dropped": 0,
+  "same_day_dropped": 1,
+  "kept": 6
+ },
+ "ai": {
+  "calls": 19,
+  "ok": 13,
+  "parse_fail": 0,
+  "rate_wait": 0,
+  "quota_day": 0,
+  "errors": [
+   "503 서버 오류",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "503 서버 오류",
+   "503 서버 오류",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti"
+  ],
+  "seconds": 602
+ },
+ "items": [
+  {
+   "id": "ae5bacc43608",
+   "title": "코스닥 거래소 독립 의견 나오는데…자본시장위 살펴보나",
+   "url": "https://www.mt.co.kr/stock/2026/12/21/2026121814594254036",
+   "press": "머니투데이",
+   "pub_date": "2026-12-20T10:31:00+09:00",
+   "date_label": "26.12.20",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "코스닥협회를 중심으로 코스닥시장을 한국거래소 코스피시장과 분리해 독립 거래소로 운영하자는 의견이 제기되고 있다. 우량·고성장기업과 부실기업을 구분하는 승강제보다 미국 나스닥처럼 독립 거래소로 운영하는 방식이 경쟁력 강화에 효과적이라는 주장이다. **대통령 소속 자문기구인 자본시장대전환위원회도 코스닥 재설계를 주요 과제로 보고 향후 거래소 개편 및 분리 운영방안을 검토할 수 있다는 입장을 보였다.** 코스닥 독립 거래소 논의는 2005년 코스피·코스닥 통합 이후 두 시장이 사실상 1·2군 리그로 고착화됐다는 문제의식에서 비롯됐다. 다만 거래소 수익 비중에서 코스피가 하루 13억~14억 원인 반면 코스닥은 3억~4억 원에 그쳐 인건비와 전산비 등 비용 충당이 어렵다는 반론도 만만찮다. 한편 금융연구원에 따르면 최근 20년간 코스닥 진입 기업은 1353개인 반면 퇴출 기업은 415개에 그쳐 시장구조 개편 운영이 시급하다는 지적이 나온다.",
+   "reason": "코스닥 시장 제도 개편 및 독립 논의",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "9948acc9fd69",
+   "title": "부실기업 솎아낸다더니…올 4곳뿐",
+   "url": "https://www.mk.co.kr/article/12238645",
+   "press": "매일경제",
+   "pub_date": "2026-12-20T17:04:00+09:00",
+   "date_label": "26.12.20",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "trend",
+   "must_include": false,
+   "summary": "**금융위원회는 올해 초 코스닥 퇴출 대상이 대폭 늘어날 것으로 예상했으나, 지난 18일 기준 실제 상장폐지 결정 공시는 코스피 10곳과 코스닥 40곳 등 총 50곳에 머물렀다.** 올해 상장폐지가 결정된 상장사 중 실제 퇴출이 완료된 곳은 코스피 1곳과 코스닥 3곳 등 단 4곳에 불과해 예년에 비해 퇴출 완료 시점이 크게 지연되고 있다. 이처럼 퇴출이 더뎌진 배경에는 반도체 산업으로의 쏠림 현상 때문에 시가총액 요건을 채우지 못하는 기업이 급증했고, 이와 관련된 시장의 문제 제기를 법원이 받아들였기 때문이다. 과거 연관 뉴스에서도 부실기업 정비와 상장폐지 제도를 개선하려는 시도가 꾸준히 이어져 왔지만, 실효성 있는 퇴출 과정은 여전히 복잡하고 까다로운 절차를 거치고 있다. 금융당국과 한국거래소가 올해 초 다산다사라는 기조를 내걸고 상장폐지 시가총액 요건을 앞당겨 강화했음에도 불구하고, 실제 시장에서의 퇴출 속도는 예년보다 오히려 더디게 나타나고 있다.",
+   "reason": "상장폐지 심사·제도 및 퇴출 지연 통계 분석",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "aa67fcbccbdb",
+   "title": "늘어나는 상장사 회생신청… 돈 묶인 개인 투자자들 ‘비상’",
+   "url": "https://www.fnnews.com/news/202612201822249196",
+   "press": "파이낸셜뉴스",
+   "pub_date": "2026-12-20T18:23:00+09:00",
+   "date_label": "26.12.20",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "trend",
+   "must_include": false,
+   "summary": "연말 상장사들의 회생절차 개시 신청이 속출하면서 개인 투자자들의 자금 회수에 차질이 빚어지고 있다. 회생절차로 수년째 거래정지가 이어지는 곳이 많은 가운데, 회생 과정에서 무상감자와 출자전환, 최대주주 변경 등으로 기존 주주들의 지분마저 희석되고 있다. 한국거래소 등에 따르면 회생절차 개시 신청으로 매매거래가 정지된 상장사의 시가총액은 최소 2401억원에 달하는 것으로 조사됐다. 지난해 거래가 정지된 삼부토건, STX, 이엔플러스 등은 각각 개선기간을 부여받았으며, DH오토넥스는 주식 매매거래가 정지된 지 약 34기가 지났다. **특히 삼부토건은 회생 과정에서 무상감자와 채권단 출자전환, 추가 무상감자를 거치며 소액주주 수와 지분율이 급감했고 제3자배정 유상증자로 신규 최대주주가 확보되면서 기존 발행주식이 차지하는 비중이 대폭 축소됐다.** DH오토넥스 역시 회생계획에 따라 기존 최대주주 보유 주식 전량 무상소각과 채권단 출자전환을 진행한 바 있다. 기업 입장에서는 채무 조정과 신규 자본 유치가 경영 정상화를 위한 불가피한 선택이지만, 기존 소액주주들은 주식을 처분할 기회조차 얻지 못한 채 지분 희석을 감수하고 있다. 금융당국이 부실기업 퇴출을 추진하는 가운데 장기 거래정지에 따른 기존 주주들의 재산권 보호 방안도 함께 논의돼야 한다는 지적이 제기되고 있다.",
+   "reason": "회생 상장사 장기 거래정지 및 주주 피해 분석",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "1c181a12f5c2",
+   "title": "기업 83% “기술 해외유출 충격 심각”…법체계 신설 필요",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01538326645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub_date": "2026-12-20T12:03:00+09:00",
+   "date_label": "26.12.20",
+   "section": "industry",
+   "subsection": "tech_leak",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "삼성전자 자회사 세메스의 반도체 핵심기술 유출에 가담한 혐의로 국내 대형 로펌 대표변호사 A씨가 구속기소된 가운데, 기업 현장에서는 핵심기술 해외유출의 충격을 심각하게 보는 인식이 압도적인 것으로 나타났다. A씨는 증거인멸 우려로 구속영장이 발부된 데 이어 산업기술보호법 위반 등 혐의로 구속기소됐다. 설문 조사 결과 핵심기술 해외유출이 회사 경영에 미치는 영향이 심각하다는 응답은 83.3%, 회사가 속한 산업에 미치는 영향이 매우 심각하다는 응답은 63.0%로 집계됐다. **법체계 대응 방향에 대해서는 경제안보 차원에서 대응하는 법체계를 새로 마련해야 한다는 응답이 100.0%를 기록했다.** 현재 핵심기술 해외유출은 산업기술보호법 등에서 일반 경제범죄로 다뤄지고 있으나 처벌이 죄질에 비해 낮고 예방에 한계가 있다는 지적이 이어져 왔다. 국회에는 산업스파이 가중처벌에 관한 특별법안과 형법 일부개정법률안 등이 계류 중인 가운데, 응답자의 96.3%가 법안 발의 사실을 알고 있는 것으로 조사됐다.",
+   "reason": "세메스 기술유출 변호사 구속 및 설문 분석",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "b15c2b3a5f9d",
+   "title": "[단독] ‘저성과’ 직원이 기밀문서 비정상 접속하면 CEO에 경보",
+   "url": "https://www.sedaily.com/article/20128833?ref=naver",
+   "press": "서울경제",
+   "pub_date": "2026-12-20T13:30:00+09:00",
+   "date_label": "26.12.20",
+   "section": "industry",
+   "subsection": "tech_leak",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "산업통상부는 임직원의 인사고과와 출입 내역 등을 인공지능(AI)으로 분석해 기술유출을 차단하는 시스템 개발에 내년부터 착수한다. **이 시스템은 승진 누락이나 낮은 고과를 받은 연구원이 심야에 출입하거나 기밀문서를 대량 내려받을 경우 보안 담당자에게 경보를 발령하는 방식이다.** 지난해 국가핵심기술 해외 유출 벌금 상한을 높였음에도 적발 건수가 지속적으로 발생하자 사전 예방 대책 마련에 나섰다. 경찰청 국가수사본부에 따르면 지난해 적발된 기술유출 범죄 179건 중 내부자 소행이 148건(82.7%)에 달했으며, 주요 범행 동기로 인사 및 처우에 대한 불만이 지목됐다. 산업부는 개인정보 침해 우려를 줄이기 위해 수집 대상을 국가핵심기술 취급 부서와 인력으로 한정하고 근로자 동의를 전제로 사업을 추진할 방침이다.",
+   "reason": "정부 주도 산업기술유출 위험 예측 시스템 개발",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "fe6ac54ce2cd",
+   "title": "나인앤컴퍼니, 250억 대여금 못돌려받았는데... 그 와중에 경영진간 소송전",
+   "url": "https://biz.chosun.com/stock/market_trend/2026/12/21/ZWOJTLBC6JGKBFBAPPZ5LLSXKA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "press": "조선비즈",
+   "pub_date": "2026-12-21T08:01:00+09:00",
+   "date_label": "26.12.21",
+   "section": "industry",
+   "subsection": "governance",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "코스닥 상장사 나인앤컴퍼니가 최대주주 변경 직후 김한준 롯데관광개발 대표에게 빌려준 250억 원을 만기인 15일까지 돌려받지 못한 가운데 경영진 내부 갈등으로 이사회가 파행을 겪고 있다. 대여금은 자기자본의 30.35%에 달하지만 회사는 대손충당금을 쌓지 않았으며, 현금성자산과 유동금융자산은 3월 말 587억 원에서 9월 말 114억 5000만 원으로 급감했다. **법원이 일부 이사 해임을 위한 임시주주총회 소집을 허가하면서 최대주주 변경 약 6개월 만에 경영권 분쟁이 본격화됐다.** 최대주주를 포함한 지분 약 55% 측이 이사 4명 해임을 요구했으나 이사회에서 부결된 뒤 법원에 소집 허가를 신청해 인용 결정을 받았다. 이에 따라 내년 1월 21일 임시주총에서 이사 4명의 해임안과 신규 이사 선임안이 표결에 부쳐질 예정이다. 회사 측은 이사회 의사결정이 곤란해 대여금 만기 연장 등 후속 조치가 지연되고 있으나 담보가 충분히 설정돼 있어 현금 흐름에 즉각적인 문제는 없다고 설명했다.",
+   "reason": "코스닥 상장사 대여금 미회수 및 경영권 분쟁",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  }
+ ],
+ "excluded": [
+  {
+   "title": "바이오포트, 자사주 4.4% 소각…설립 이후 첫 배당 추진",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681907",
+   "press": "블로터",
+   "pub_date": "2026-12-20T12:06:00+09:00",
+   "stage": "2차",
+   "reason": "필리핀 에스앤알쇼핑 단순 언급",
+   "section": "own"
+  },
+  {
+   "title": "[메가이슈] \"수십년 쌓은 기술 한순간에\"…산업스파이 처벌 강화 한목소...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590738257037",
+   "press": "메가경제",
+   "pub_date": "2026-12-21T06:36:00+09:00",
+   "stage": "2차",
+   "reason": "경총 설문조사 동일 내용 중복 기사",
+   "section": "industry"
+  },
+  {
+   "title": "재계 “핵심기술 해외유출 대응 법체계 마련해야”",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201055193470047",
+   "press": "대한경제",
+   "pub_date": "2026-12-20T14:00:00+09:00",
+   "stage": "2차",
+   "reason": "경총 설문조사 동일 내용 중복 기사",
+   "section": "industry"
+  },
+  {
+   "title": "호남 438만평 산단 확정·삼성 美 130조 추가 투자… AI 공급망 쟁탈전 격화 [위클리반도체]",
+   "url": "https://www.ddaily.co.kr/page/view/2026121919484855898",
+   "press": "디지털데일리",
+   "pub_date": "2026-12-20T08:54:00+09:00",
+   "stage": "2차",
+   "reason": "반도체 투자 종합 기사, 사건 무관",
+   "section": "industry"
+  },
+  {
+   "title": "핵심기술 유출에 경쟁사 개발기간 3년 단축…기업들 \"처벌 강화해야\"",
+   "url": "https://www.dailian.co.kr/news/view/1729519/?sc=Naver",
+   "press": "데일리안",
+   "pub_date": "2026-12-20T13:24:00+09:00",
+   "stage": "2차",
+   "reason": "경총 설문조사 동일 내용 중복 기사",
+   "section": "industry"
+  },
+  {
+   "title": "기업 산업보안 담당자 96% \"핵심기술 해외 유출 처벌 강화해야\"",
+   "url": "https://www.mt.co.kr/industry/2026/12/21/2026122010432545586",
+   "press": "머니투데이",
+   "pub_date": "2026-12-20T12:00:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도",
+   "section": "industry"
+  },
+  {
+   "title": "주요 기업 \"핵심기술 유출 처벌 강화·경제안보 법체계 신설해야\"",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097106",
+   "press": "신아일보",
+   "pub_date": "2026-12-20T12:02:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도",
+   "section": "industry"
+  },
+  {
+   "title": "경총 \"기술 유출 형량 체계 손봐야…기업 96% 처벌 강화 요구\"",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=220866",
+   "press": "SR타임스",
+   "pub_date": "2026-12-20T14:24:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도",
+   "section": "industry"
+  },
+  {
+   "title": "기업 보안 담당자 83%, \"기술 해외유출로 경영에 심각한 피해\"...기술유출 관련 조사 결과 발표",
+   "url": "https://news.jtbc.co.kr/article/NB12333887?influxDiv=NAVER",
+   "press": "JTBC",
+   "pub_date": "2026-12-20T12:55:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 및 내용 부족",
+   "section": "industry"
+  },
+  {
+   "title": "‘매년 20건씩 새어나가’…기업 보안 담당자 10명 중 9명 “기술 유출 처벌 강화해야”",
+   "url": "https://biz.heraldcorp.com/article/10975143?ref=naver",
+   "press": "헤럴드경제",
+   "pub_date": "2026-12-20T15:54:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도",
+   "section": "industry"
+  },
+  {
+   "title": "솔리드파워 CEO “韓은 전고체 중심지… 최대 8000억 투자”",
+   "url": "https://www.mk.co.kr/article/12238591",
+   "press": "매일경제",
+   "pub_date": "2026-12-20T15:24:00+09:00",
+   "stage": "2차",
+   "reason": "해외 기업 사업 인터뷰로 기술유출 사건 아님",
+   "section": "industry"
+  },
+  {
+   "title": "기업 보안 담당자 \"핵심기술 유출 영향 심각…법체계 마련해야\"",
+   "url": "https://www.imaeil.com/page/view/2026122023423686189",
+   "press": "매일신문",
+   "pub_date": "2026-12-20T23:46:00+09:00",
+   "stage": "2차",
+   "reason": "동일 설문조사 기사 중복(타사 우선)",
+   "section": "industry"
+  },
+  {
+   "title": "대동, 회생 신청 열흘 만에 첫 심문…M&A 구체화로 자율구조조정 안착 모색",
+   "url": "https://www.newsis.com/view/NISX20261220_0003916357",
+   "press": "뉴시스",
+   "pub_date": "2026-12-20T14:08:00+09:00",
+   "stage": "2차",
+   "reason": "농기계 제조사 회생절차 단신으로 참고성 낮음",
+   "section": "industry"
+  },
+  {
+   "title": "[오늘의 주요일정·21일] 제천 스포츠센터 화재 9주기 추모식",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248781",
+   "press": "세이프타임즈",
+   "pub_date": "2026-12-21T07:04:00+09:00",
+   "stage": "2차",
+   "reason": "단순 행사 및 일정 나열 기사",
+   "section": "industry"
+  },
+  {
+   "title": "국민의힘 장동혁·정점식, 대법원장 탄핵·국정 현안 대응 나서",
+   "url": "http://www.breaknews.com/1262019",
+   "press": "브레이크뉴스",
+   "pub_date": "2026-12-21T08:26:00+09:00",
+   "stage": "2차",
+   "reason": "정치권 동정 및 정당 공방 중심 기사",
+   "section": "industry"
+  },
+  {
+   "title": "[공시] 에이엘로봇·머니무브 '거래정지 예고', 웹스·래블업 '투가경고' 등...41건",
+   "url": "https://www.newstnt.com/news/articleView.html?idxno=735040",
+   "press": "뉴스티앤티",
+   "pub_date": "2026-12-20T08:36:00+09:00",
+   "stage": "2차",
+   "reason": "단순 시장경보 및 단기 과열 지정 공시",
+   "section": "industry"
+  },
+  {
+   "title": "한국철강 상장폐지 추진…1만3000원 현금매수와 9951원 주식교환의 간극",
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=327618",
+   "press": "ㅍㅍㅅㅅ PPSS",
+   "pub_date": "2026-12-20T10:19:00+09:00",
+   "stage": "2차",
+   "reason": "공개매수 및 주식교환을 통한 자진 상장폐지",
+   "section": "industry"
+  },
+  {
+   "title": "한세엠케이, 시총 400억 넘겼지만…부모 이어 10대 자녀까지 연이은 주식 매수",
+   "url": "https://www.ceoscoredaily.com/page/view/2026121815522768222",
+   "press": "CEOSCOREDAILY",
+   "pub_date": "2026-12-21T07:02:00+09:00",
+   "stage": "2차",
+   "reason": "지배구조 및 상폐 위기 극복 관련 대기업 계열사 사례",
+   "section": "industry"
+  },
+  {
+   "title": "[기고] 기업 실사, 왜 인수 후에는 하지 않는가?",
+   "url": "https://www.hankyung.com/article/2026122011951",
+   "press": "한국경제",
+   "pub_date": "2026-12-21T00:27:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(0자)",
+   "section": "industry"
+  },
+  {
+   "title": "기업 책임 강화한 사이버보안 대책…국가 대응체계 실효성은 과제",
+   "url": "https://www.news1.kr/it-science/security-hacking/6392209",
+   "press": "뉴스1",
+   "pub_date": "2026-12-21T05:13:00+09:00",
+   "stage": "2차",
+   "reason": "해킹 및 사이버 보안 종합대책",
+   "section": "industry"
+  },
+  {
+   "title": "[기획] '주인 없는 KAI', 구주 매각만으론 못 푼다…새 자본·고용 보장이 관건",
+   "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35604",
+   "press": "알티케이뉴스",
+   "pub_date": "2026-12-21T08:06:00+09:00",
+   "stage": "2차",
+   "reason": "공기업 민영화 및 방산 M&A 논의",
+   "section": "industry"
+  },
+  {
+   "title": "수십 년 쌓은 기술 해외로 새는데 처벌은 '솜방망이'…기업 96.3% \"처벌 강화해야\"",
+   "url": "https://www.ajunews.com/view/20261220101813679",
+   "press": "아주경제",
+   "pub_date": "2026-12-20T12:02:00+09:00",
+   "stage": "2차",
+   "reason": "동일 보도 다수 발생(매일경제 대표 선정)",
+   "section": "industry"
+  },
+  {
+   "title": "기업 100% \"핵심기술 유출, 경제안보 차원 대응해야\"…처벌 강화도 요구",
+   "url": "https://view.asiae.co.kr/article/2026122009300352558",
+   "press": "아시아경제",
+   "pub_date": "2026-12-20T12:00:00+09:00",
+   "stage": "2차",
+   "reason": "동일 보도 다수 발생(매일경제 대표 선정)",
+   "section": "industry"
+  },
+  {
+   "title": "기업들 \"핵심기술 해외유출에 경제안보 차원 법체계 마련해야\"",
+   "url": "https://www.yna.co.kr/view/AKR20261220019100003?input=1195m",
+   "press": "연합뉴스",
+   "pub_date": "2026-12-20T12:00:00+09:00",
+   "stage": "2차",
+   "reason": "동일 보도 다수 발생(매일경제 대표 선정)",
+   "section": "industry"
+  },
+  {
+   "title": "경쟁사는 3년 벌고, 유출범은 1년 8월…기업 응답자 전원 “경제안보 법...",
+   "url": "https://www.joongang.co.kr/article/25489146",
+   "press": "중앙일보",
+   "pub_date": "2026-12-20T15:18:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(0자)",
+   "section": "industry"
+  },
+  {
+   "title": "한국 기업 보안 담당자 83.3%, “핵심 기술 해외유출이 경영에 미치는 영향 심각”",
+   "url": "https://www.khan.co.kr/article/202612201200041",
+   "press": "경향신문",
+   "pub_date": "2026-12-20T12:00:00+09:00",
+   "stage": "2차",
+   "reason": "동일 보도 다수 발생(매일경제 대표 선정)",
+   "section": "industry"
+  },
+  {
+   "title": "수십년 개발한 기술 유출해도 ‘집행유예’… 기업 96% “처벌 강화”",
+   "url": "https://biz.chosun.com/industry/company/2026/12/20/SQJWO7TAR5BBFDXDJYOYWCWLRQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "press": "조선비즈",
+   "pub_date": "2026-12-20T13:29:00+09:00",
+   "stage": "2차",
+   "reason": "동일 보도 다수 발생(매일경제 대표 선정)",
+   "section": "industry"
+  },
+  {
+   "title": "기업 보안 담당자 “기술 유출법 필요”...96.3% “처벌 강화해야”",
+   "url": "https://www.sedaily.com/article/20128821?ref=naver",
+   "press": "서울경제",
+   "pub_date": "2026-12-20T12:01:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도(시대신문 선정)",
+   "section": "industry"
+  },
+  {
+   "title": "핵심기술 해외유출 막을 새 법체계 필요 한 목소리…96% 처벌 강화",
+   "url": "https://www.news1.kr/industry/company/6392715",
+   "press": "뉴스1",
+   "pub_date": "2026-12-20T12:00:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(0자)",
+   "section": "industry"
+  },
+  {
+   "title": "[사설] 핵심기술 빼돌려도 처벌은 솜방망이…강력한 법체계 마련해야",
+   "url": "https://www.hankyung.com/article/2026122012771",
+   "press": "한국경제",
+   "pub_date": "2026-12-21T00:29:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(0자)",
+   "section": "industry"
+  },
+  {
+   "title": "반도체 빼면 韓 손해봤는데… AI 초호황 무시하고 막무가내 압박",
+   "url": "https://www.sedaily.com/article/20128931?ref=naver",
+   "press": "서울경제",
+   "pub_date": "2026-12-20T17:47:00+09:00",
+   "stage": "2차",
+   "reason": "한미 통상 및 무역수지 분석 기사",
+   "section": "industry"
+  },
+  {
+   "title": "[오늘의 주요일정]산업통상부(12월21일월요일)",
+   "url": "https://www.newsis.com/view/NISX20261220_0003916612",
+   "press": "뉴시스",
+   "pub_date": "2026-12-21T06:00:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(205자)",
+   "section": "industry"
+  },
+  {
+   "title": "[오늘의 주요일정]경제(12월21일 월요일)",
+   "url": "https://www.newsis.com/view/NISX20261218_0003914678",
+   "press": "뉴시스",
+   "pub_date": "2026-12-21T06:00:00+09:00",
+   "stage": "2차",
+   "reason": "단순 일정 나열 단신",
+   "section": "industry"
+  },
+  {
+   "title": "경총 “핵심기술 해외유출, 경제안보 차원 대응해야”…96.3% 처벌 강화 요구",
+   "url": "https://www.etoday.co.kr/news/view/2663040",
+   "press": "이투데이",
+   "pub_date": "2026-12-20T12:00:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: \"핵심기술 새면 경쟁사 기술개발 3년 단축\"…영업비밀 유출 형량은 고작 1년8개월"
+  },
+  {
+   "title": "기술 빼돌려 경쟁사에 5년 벌어줘도…평균 형량 1년 8개월",
+   "url": "http://www.inews24.com/view/9990112",
+   "press": "아이뉴스24",
+   "pub_date": "2026-12-20T18:35:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: \"핵심기술 새면 경쟁사 기술개발 3년 단축\"…영업비밀 유출 형량은 고작 1년8개월"
+  },
+  {
+   "title": "핵심기술 새면 경쟁사는 3년 버는데…영업비밀 유출 절반은 집행유예",
+   "url": "https://www.hankookilbo.com/news/article/A2026122011180003762?did=NA",
+   "press": "한국일보",
+   "pub_date": "2026-12-20T12:14:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: \"핵심기술 새면 경쟁사 기술개발 3년 단축\"…영업비밀 유출 형량은 고작 1년8개월"
+  },
+  {
+   "title": "기술유출범 ‘대우’ 이 정도였나...수십년 개발한 기술 빼돌려도 집행유예",
+   "url": "https://www.mk.co.kr/article/12238503",
+   "press": "매일경제",
+   "pub_date": "2026-12-20T12:01:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: \"핵심기술 새면 경쟁사 기술개발 3년 단축\"…영업비밀 유출 형량은 고작 1년8개월"
+  },
+  {
+   "title": "핵심기술 해외유출 평균 형량 1년8개월 그쳐",
+   "url": "https://www.sidae.com/article/2026122008070589263",
+   "press": "시대신문",
+   "pub_date": "2026-12-20T12:00:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: \"핵심기술 새면 경쟁사 기술개발 3년 단축\"…영업비밀 유출 형량은 고작 1년8개월"
+  },
+  {
+   "title": "\"핵심기술 새면 경쟁사 기술개발 3년 단축\"…영업비밀 유출 형량은 고작 1년8개월",
+   "url": "https://www.fnnews.com/news/202612201012117029",
+   "press": "파이낸셜뉴스",
+   "pub_date": "2026-12-20T12:01:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 날 같은 사안: 기업 83% “기술 해외유출 충격 심각”…법체계 신설 필요"
+  }
+ ],
+ "removed": []
+}
