@@ -499,10 +499,10 @@
     const P = t => `<p style="margin:0">${t}</p>`;
     const gap = `<p style="margin:0">&nbsp;</p>`;
     const html = `<div style="${F}">` +
-      P("안녕하세요,") + P("금일 모니터링 전달드립니다.") + P("확인 부탁드립니다.") + gap +
+      P("안녕하세요,") + gap + P("금일 모니터링 전달드립니다.") + P("확인 부탁드립니다.") + gap +
       list.map(it => P(`<a href="${esc(it.url)}" style="color:#0563C1;text-decoration:underline">${esc(it.title)}</a> [${esc(it.press)}] – ${esc(it.date_label)}`)).join("") +
       gap + P("감사합니다.") + `</div>`;
-    const text = ["안녕하세요,", "금일 모니터링 전달드립니다.", "확인 부탁드립니다.", "",
+    const text = ["안녕하세요,", "", "금일 모니터링 전달드립니다.", "확인 부탁드립니다.", "",
       ...list.map(it => `${it.title} [${it.press}] – ${it.date_label}`), "", "감사합니다."].join("\n").trim();
     return { html, text };
   }
