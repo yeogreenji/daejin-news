@@ -458,10 +458,11 @@
     b.textContent = n ? `선택 ${n}건 메일 형식으로 복사` : "기사를 체크하면 복사할 수 있어요";
     const w = $("#wordBtn");
     if (w) { w.disabled = n === 0; w.textContent = n ? `선택 ${n}건 워드로 내보내기` : "워드로 내보내기"; }
+    for (const id of ["#titleBtn", "#emlBtn"]) { const x = $(id); if (x) x.disabled = n === 0; }
   }
 
   // 체크한 기사를 워드 파일(.doc)로 저장. 메일 복사와 같은 양식(머리말·섹션명 포함 여부도 같은 체크박스를 따름)
-  function exportWord() {
+  function wordDoc() {
     const { html } = buildMail();
     const dates = state.view.dates;
     const s = dates[dates.length - 1], e = dates[0];
@@ -471,11 +472,98 @@
 <!--[if gte mso 9]><xml><w:WordDocument><w:View>Print</w:View><w:Zoom>100</w:Zoom></w:WordDocument></xml><![endif]-->
 <style>@page{size:A4;margin:2.2cm 2cm}body{font-family:'맑은 고딕','Malgun Gothic',sans-serif;font-size:10pt;line-height:1.6}a{color:#0563c1}</style>
 </head><body>${html}</body></html>`;
-    const blob = new Blob(["\ufeff", doc], { type: "application/msword" });
+    return { name, doc: "\ufeff" + doc };
+  }
+  function download(name, parts, type) {
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob); a.download = name;
+    a.href = URL.createObjectURL(new Blob(parts, { type })); a.download = name;
     document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+  function exportWord() {
+    const { name, doc } = wordDoc();
+    download(name, [doc], "application/msword");
+  }
+
+  // ── 제목만 메일 본문: 인사말 + (제목 링크 [매체] – 날짜) 목록 + 맺음말. 섹션명·요약은 넣지 않는다
+  function mailSign() {
+    let v = store.get("mailSign", null);
+    if (v === null) {
+      v = (prompt("메일 맺음말에 넣을 이름을 적어 주세요. (예: 홍길동 드림)\n이 브라우저에만 저장되며, 비워 두면 이름 없이 만듭니다.", "") || "").trim();
+      store.set("mailSign", v);
+    }
+    return v;
+  }
+  function pickedOrdered() {
+    const p = pickedInView();
+    const out = [];
+    for (const [key] of SECTIONS) out.push(...sortItems(p.rest.filter(i => i.section === key)));
+    for (const s of p.series) out.push(...s.items);
+    return out;
+  }
+  function buildTitleMail() {
+    const list = pickedOrdered(), sign = mailSign();
+    const F = "font-family:'맑은 고딕','Malgun Gothic',sans-serif;font-size:10pt;line-height:1.6;color:#000000;";
+    const P = t => `<p style="margin:0">${t}</p>`;
+    const gap = `<p style="margin:0">&nbsp;</p>`;
+    const html = `<div style="${F}">` +
+      P("안녕하세요,") + P("금일 모니터링 전달드립니다.") + P("확인 부탁드립니다.") + gap +
+      list.map(it => P(`<a href="${esc(it.url)}" style="color:#0563C1;text-decoration:underline">${esc(it.title)}</a> [${esc(it.press)}] – ${esc(it.date_label)}`)).join("") +
+      gap + P("감사합니다.") + (sign ? P(esc(sign)) : "") + `</div>`;
+    const text = ["안녕하세요,", "금일 모니터링 전달드립니다.", "확인 부탁드립니다.", "",
+      ...list.map(it => `${it.title} [${it.press}] – ${it.date_label}`), "", "감사합니다.", sign].join("\n").trim();
+    return { html, text };
+  }
+  async function copyTitles() {
+    const { html, text } = buildTitleMail();
+    try {
+      await navigator.clipboard.write([new ClipboardItem({
+        "text/html": new Blob([html], { type: "text/html" }),
+        "text/plain": new Blob([text], { type: "text/plain" }),
+      })]);
+      toast("제목만 복사했습니다. 메일 본문에 붙여넣으면 제목에 링크가 걸립니다.");
+    } catch {
+      toast("복사하지 못했습니다. 브라우저에서 클립보드 사용을 허용해 주세요.");
+    }
+  }
+
+  // ── 아웃룩용 메일 파일(.eml): 위 본문 + 체크한 기사 워드 파일 첨부. 열면 새 메일 작성 창으로 뜬다(X-Unsent)
+  const b64 = str => {
+    const bytes = new TextEncoder().encode(str);
+    let bin = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    return btoa(bin).replace(/(.{76})/g, "$1\r\n");
+  };
+  const mimeWord = str => "=?UTF-8?B?" + b64(str).replace(/\r\n/g, "") + "?=";
+  function exportEml() {
+    const { html } = buildTitleMail();
+    const { name, doc } = wordDoc();
+    const day = state.view.dates[0];
+    const subject = `대진첨단소재 데일리 모니터링_${day.slice(2).replace(/-/g, "")}`;
+    const B = "----djn_" + Date.now().toString(36);
+    const body = `<html><head><meta charset="utf-8"></head><body>${html}</body></html>`;
+    const eml = [
+      "X-Unsent: 1",
+      "Subject: " + mimeWord(subject),
+      "MIME-Version: 1.0",
+      `Content-Type: multipart/mixed; boundary="${B}"`,
+      "",
+      "--" + B,
+      'Content-Type: text/html; charset="utf-8"',
+      "Content-Transfer-Encoding: base64",
+      "",
+      b64(body),
+      "--" + B,
+      `Content-Type: application/msword; name="${mimeWord(name)}"`,
+      "Content-Transfer-Encoding: base64",
+      `Content-Disposition: attachment; filename="${mimeWord(name)}"; filename*=UTF-8''${encodeURIComponent(name)}`,
+      "",
+      b64(doc),
+      "--" + B + "--",
+      "",
+    ].join("\r\n");
+    download(subject + ".eml", [eml], "message/rfc822");
+    toast("메일 파일을 저장했습니다. 내려받은 파일을 열면 아웃룩 새 메일로 뜹니다.");
   }
 
   function buildMail() {
@@ -599,6 +687,8 @@
     $("#pickNone").addEventListener("click", () => { state.view.items.forEach(i => state.picked.delete(i.url)); savePicked(); render(); });
     $("#copyBtn").addEventListener("click", copyMail);
     $("#wordBtn")?.addEventListener("click", exportWord);
+    $("#titleBtn")?.addEventListener("click", copyTitles);
+    $("#emlBtn")?.addEventListener("click", exportEml);
     $("#trashBtn").addEventListener("click", () => { state.trash = !state.trash; render(); });
     $("#tokenBtn").addEventListener("click", setupToken);
     setMode("day");
