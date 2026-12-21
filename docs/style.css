@@ -170,3 +170,12 @@ main { min-width: 0; display: flex; flex-direction: column; gap: 36px; }
 .kw .lab { font-weight: 600; color: var(--accent); min-width: 84px; }
 .kw .chip { background: var(--accent-soft); color: var(--ink); border-radius: 999px; padding: 2px 10px; }
 .kw .src { color: var(--muted); font-size: 12px; }
+
+/* 메일 서명 창 */
+.sign-dlg { width: min(560px, 92vw); border: 1px solid var(--line, #d0d5dd); border-radius: 10px; padding: 20px; background: #fff; color: #111; }
+.sign-dlg::backdrop { background: rgba(0, 0, 0, .35); }
+.sign-dlg h2 { margin: 0 0 6px; font-size: 17px; }
+.sign-dlg p { margin: 0 0 12px; font-size: 14px; line-height: 1.6; }
+.sign-box { min-height: 130px; max-height: 45vh; overflow: auto; border: 1px solid #c4c9d2; border-radius: 6px; padding: 10px; background: #fff; color: #000; font-size: 14px; }
+.sign-box:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.sign-act { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }

@@ -527,11 +527,42 @@
     return btoa(bin).replace(/(.{76})/g, "$1\r\n");
   };
   const mimeWord = str => "=?UTF-8?B?" + b64(str).replace(/\r\n/g, "") + "?=";
+  // 메일 서명: 이 브라우저에만 저장한다(공개 사이트라 코드·서버에는 두지 않는다)
+  function cleanSign(root) {
+    root.querySelectorAll("script,style,meta,link,iframe,object").forEach(n => n.remove());
+    let lost = 0;
+    root.querySelectorAll("img").forEach(n => {
+      const src = n.getAttribute("src") || "";
+      if (!/^(data:image\/|https?:)/i.test(src)) { n.remove(); lost++; }
+    });
+    root.querySelectorAll("*").forEach(n => {
+      for (const a of [...n.attributes]) if (/^on/i.test(a.name)) n.removeAttribute(a.name);
+    });
+    return lost;
+  }
+  function openSign() {
+    const d = $("#signDlg"), box = $("#signBox");
+    box.innerHTML = store.get("mailSignHtml") || "";
+    d.showModal();
+    box.focus();
+  }
+  function saveSign() {
+    const box = $("#signBox");
+    const lost = cleanSign(box);
+    const empty = !box.textContent.trim() && !box.querySelector("img");
+    store.set("mailSignHtml", empty ? "" : box.innerHTML);
+    $("#signDlg").close();
+    toast(empty ? "서명을 지웠습니다." :
+      lost ? "서명을 저장했습니다. 로고 등 그림 " + lost + "개는 가져오지 못해 빠졌습니다." : "서명을 저장했습니다.");
+  }
+
   function exportEml() {
-    const { html } = buildTitleMail();
+    const sign = store.get("mailSignHtml") || "";
+    const html = buildTitleMail().html + (sign ? `<p style="margin:0">&nbsp;</p><div>${sign}</div>` : "");
     const { name, doc } = wordDoc();
     const day = state.view.dates[0];
-    const subject = `대진첨단소재 데일리 모니터링_${day.slice(2).replace(/-/g, "")}`;
+    const fname = `대진첨단소재 데일리 모니터링_${day.slice(2).replace(/-/g, "")}`;
+    const subject = "[SUITS] " + fname;
     const B = "----djn_" + Date.now().toString(36);
     const body = `<html><head><meta charset="utf-8"></head><body>${html}</body></html>`;
     const eml = [
@@ -554,7 +585,7 @@
       "--" + B + "--",
       "",
     ].join("\r\n");
-    download(subject + ".eml", [eml], "message/rfc822");
+    download(fname + ".eml", [eml], "message/rfc822");
     toast("메일 파일을 저장했습니다. 내려받은 파일을 열면 아웃룩 새 메일로 뜹니다.");
   }
 
@@ -681,6 +712,9 @@
     $("#wordBtn")?.addEventListener("click", exportWord);
     $("#titleBtn")?.addEventListener("click", copyTitles);
     $("#emlBtn")?.addEventListener("click", exportEml);
+    $("#signBtn")?.addEventListener("click", openSign);
+    $("#signSave")?.addEventListener("click", saveSign);
+    $("#signCancel")?.addEventListener("click", () => $("#signDlg").close());
     $("#trashBtn").addEventListener("click", () => { state.trash = !state.trash; render(); });
     $("#tokenBtn").addEventListener("click", setupToken);
     setMode("day");

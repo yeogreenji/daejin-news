@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261216b">
+<link rel="stylesheet" href="style.css?v=20261222d">
 </head>
 <body>
 <!--BODY-->
@@ -49,6 +49,7 @@
     <label class="chk"><input type="checkbox" id="withHeader" checked> 머리말·섹션명 포함</label>
     <button class="btn" type="button" id="titleBtn" disabled title="인사말 + 제목(링크)·매체·날짜만 복사. 요약과 섹션명은 빠집니다">제목만 복사</button>
     <button class="btn" type="button" id="emlBtn" disabled title="제목만 넣은 본문에 워드 파일을 첨부한 아웃룩 메일 파일을 만듭니다">아웃룩 메일 만들기</button>
+    <button class="btn" type="button" id="signBtn" title="아웃룩 메일 파일 끝에 넣을 서명을 이 브라우저에 저장합니다">메일 서명</button>
     <button class="btn" type="button" id="wordBtn" disabled title="체크한 기사를 워드 파일로 저장">워드로 내보내기</button>
     <button class="btn primary" type="button" id="copyBtn" disabled>기사를 체크하면 복사할 수 있어요</button>
   </div>
@@ -74,6 +75,15 @@
 </div>
 <div class="toast" id="toast" role="status" hidden></div>
 <!--/BODY-->
-<script src="app.js?v=20261222c"></script>
+<script src="app.js?v=20261222d"></script>
+<dialog id="signDlg" class="sign-dlg">
+  <h2>메일 서명</h2>
+  <p>아웃룩에서 쓰시는 서명을 복사해 아래 칸에 붙여넣어 주세요. 이 브라우저에만 저장되고, ‘아웃룩 메일 만들기’로 만든 메일 끝에 들어갑니다.</p>
+  <div id="signBox" class="sign-box" contenteditable="true" aria-label="메일 서명"></div>
+  <div class="sign-act">
+    <button class="btn" type="button" id="signCancel">취소</button>
+    <button class="btn primary" type="button" id="signSave">저장</button>
+  </div>
+</dialog>
 </body>
 </html>
