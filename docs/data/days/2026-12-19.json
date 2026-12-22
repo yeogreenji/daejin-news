@@ -71,7 +71,8 @@
    ],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "김새미"
   },
   {
    "id": "fef778bd3ce1",
@@ -90,7 +91,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "뉴시스"
   },
   {
    "id": "b50c16fd5309",
@@ -111,7 +113,8 @@
    ],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "김현지"
   },
   {
    "id": "401b5344fc7b",
@@ -133,7 +136,8 @@
     "no": 26
    },
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "이광영"
   },
   {
    "id": "b56968d19f04",

@@ -89,7 +89,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "허정윤"
   },
   {
    "id": "a7e2062372c2",
@@ -108,7 +109,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "이한호"
   },
   {
    "id": "ff0837496f85",
@@ -127,7 +129,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "방윤영"
   },
   {
    "id": "aa07cd00641f",
@@ -146,7 +149,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 2
+   "cluster_size": 2,
+   "reporter": "전지선"
   },
   {
    "id": "c167a8b32699",
@@ -165,7 +169,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "김은서"
   },
   {
    "id": "d0e853e809b3",
@@ -184,7 +189,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "박조아"
   },
   {
    "id": "cf7810580478",
@@ -203,7 +209,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "서원호"
   },
   {
    "id": "31490ac8ef5c",
@@ -222,7 +229,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "위아람"
   },
   {
    "id": "3ac6c5804613",
@@ -241,7 +249,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "함철민"
   },
   {
    "id": "387bb56a1c24",
@@ -260,7 +269,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 2
+   "cluster_size": 2,
+   "reporter": "신동근"
   },
   {
    "id": "e46f4687efe6",
@@ -279,7 +289,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "권오성"
   },
   {
    "id": "5c784efd4692",
@@ -317,7 +328,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "김민호"
   },
   {
    "id": "323c8802f23a",
@@ -336,7 +348,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "권서현"
   },
   {
    "id": "262ac57936ee",
@@ -374,7 +387,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "김재욱"
   },
   {
    "id": "907e169d8e79",
@@ -393,7 +407,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "김희원"
   },
   {
    "id": "f2fa58a7a304",
@@ -412,7 +427,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "김수빈"
   },
   {
    "id": "6b44bded041b",
@@ -433,7 +449,8 @@
    ],
    "series": null,
    "lang": "ko",
-   "cluster_size": 15
+   "cluster_size": 15,
+   "reporter": "김채린"
   },
   {
    "id": "e1da1645a8bf",
@@ -452,7 +469,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "이명수"
   }
  ],
  "excluded": [

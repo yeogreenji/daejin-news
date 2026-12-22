@@ -20,7 +20,8 @@
    ],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "최종원"
   },
   {
    "id": "d31b0480560a",
@@ -41,7 +42,8 @@
    ],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "최종원"
   }
  ],
  "excluded": [],

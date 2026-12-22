@@ -20,7 +20,8 @@
    ],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "장영권"
   },
   {
    "id": "e0d24676e98c",
@@ -41,7 +42,8 @@
    ],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "주샛별"
   }
  ],
  "excluded": [

@@ -65,7 +65,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "문가영"
   },
   {
    "id": "1c181a12f5c2",
@@ -84,7 +85,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "이윤화"
   }
  ],
  "excluded": [
