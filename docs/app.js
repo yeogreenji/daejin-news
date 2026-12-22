@@ -555,6 +555,7 @@
     const d = $("#signDlg"), box = $("#signBox");
     box.innerHTML = store.get("mailSignHtml") || "";
     $("#rcptBox").value = store.get("mailTo") || "";
+    $("#ccBox").value = store.get("mailCc") || "";
     d.showModal();
     box.focus();
   }
@@ -566,14 +567,18 @@
     const raw = $("#rcptBox").value.trim();
     const n = parseRcpt(raw).length;
     store.set("mailTo", raw);
+    const rawCc = $("#ccBox").value.trim();
+    const nCc = parseRcpt(rawCc).length;
+    store.set("mailCc", rawCc);
     $("#signDlg").close();
-    toast(`저장했습니다. 받는 사람 ${n}명, 서명 ${empty ? "없음" : "있음"}.` +
+    toast(`저장했습니다. 받는 사람 ${n}명, 참조 ${nCc}명, 서명 ${empty ? "없음" : "있음"}.` +
       (lost ? ` 로고 등 그림 ${lost}개는 가져오지 못해 빠졌습니다.` : ""));
   }
 
   function exportEml() {
     const sign = store.get("mailSignHtml") || "";
     const rcpt = parseRcpt(store.get("mailTo"));
+    const cc = parseRcpt(store.get("mailCc"));
     const html = buildTitleMail().html + (sign ? `<p style="margin:0">&nbsp;</p><div>${sign}</div>` : "");
     const { name, doc } = wordDoc();
     const day = state.view.dates[0];
@@ -584,6 +589,7 @@
     const eml = [
       "X-Unsent: 1",
       ...(rcpt.length ? ["To: " + toHeader(rcpt)] : []),
+      ...(cc.length ? ["Cc: " + toHeader(cc)] : []),
       "Subject: " + mimeWord(subject),
       "MIME-Version: 1.0",
       `Content-Type: multipart/mixed; boundary="${B}"`,
