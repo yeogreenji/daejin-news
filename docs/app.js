@@ -548,7 +548,7 @@
     const num = (ref, v, st) => `<c r="${ref}" s="${st}"><v>${v}</v></c>`;
     const blank = (cols, r, st) => cols.map(c => `<c r="${c}${r}" s="${st}"/>`).join("");
     const H = ["No.", "게재일", "매체명", "헤드라인", "비고"], C = ["A", "B", "C", "D", "E"];
-    const BAND = { "자사": 7, "업계": 8 };
+    const BAND = { "자사": 7, "업계": 7 };
     let sd = `<row r="1" ht="20" customHeight="1">${cell("A1", title, 1)}${blank(C.slice(1), 1, 1)}</row>`;
     sd += `<row r="2" ht="16" customHeight="1">${H.map((h, i) => cell(C[i] + 2, h, 2)).join("")}</row>`;
     const links = [], rels = [], merges = ["A1:E1"];
@@ -577,7 +577,7 @@
     const styles = `${XML}<styleSheet ${NS}><fonts count="4">${font()}${font("<b/>")}${font("<b/>")}${font("<u/>", 10, '<color rgb="FF0563C1"/>')}</fonts>`
       + `<fills count="6"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFCFE2F3"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFEDEDED"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFFFF2CC"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFD9EAD3"/><bgColor indexed="64"/></patternFill></fill></fills>`
       + `<borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border>${bd}</borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>`
-      + `<cellXfs count="9">${xf(0, 0, 0, 'vertical="center"')}${xf(1, 2, 1, ctr + ' wrapText="1"')}${xf(2, 3, 1, ctr)}${xf(0, 0, 1, ctr)}${xf(0, 0, 1, lft)}${xf(3, 0, 1, lft)}${xf(2, 2, 1, ctr)}${xf(1, 4, 1, 'horizontal="left" vertical="center" indent="1"')}${xf(1, 5, 1, 'horizontal="left" vertical="center" indent="1"')}</cellXfs>`
+      + `<cellXfs count="9">${xf(0, 0, 0, 'vertical="center"')}${xf(1, 2, 1, ctr + ' wrapText="1"')}${xf(2, 3, 1, ctr)}${xf(0, 0, 1, ctr)}${xf(0, 0, 1, lft)}${xf(3, 0, 1, lft)}${xf(2, 2, 1, ctr)}${xf(1, 4, 1, ctr)}${xf(1, 4, 1, ctr)}</cellXfs>`
       + `<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
     const PK = "http://schemas.openxmlformats.org/package/2006/relationships", OD = "http://schemas.openxmlformats.org/officeDocument/2006/relationships";
     return zipStore([
