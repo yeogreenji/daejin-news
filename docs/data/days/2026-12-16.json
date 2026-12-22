@@ -475,7 +475,8 @@
    "tags": [],
    "series": null,
    "lang": "ko",
-   "cluster_size": 1
+   "cluster_size": 1,
+   "reporter": "서희원"
   }
  ],
  "excluded": [
