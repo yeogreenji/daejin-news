@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import time
 
 import requests
@@ -117,12 +118,65 @@ def _from_original(html: str) -> tuple[str | None, str | None]:
     return body, site
 
 
+_REP_RE = re.compile(r"([가-힣]{2,4})\s?(?:(?:인턴|수습|선임|전문|객원|편집)\s?)?(?:기자|특파원)(?![가-힣])")
+_REP_MAIL_RE = re.compile(r"([가-힣]{2,4})\s?(?:(?:인턴|수습|선임|전문|객원)\s?)?(?:기자|특파원)?\s*[\(\[<]?\s*[\w.+-]+@[\w-]+\.[\w.]+")
+_REP_STOP = {"취재", "본지", "사진", "편집", "담당", "해당", "현장", "일부", "동료", "선배", "후배", "출입", "전문", "인턴", "수습",
+             "경제", "사회", "정치", "산업", "증권", "금융", "법조", "우리", "이날", "당시", "복수", "여러", "일선", "외신", "한편",
+             "한국", "기자", "방송", "신문", "언론", "지역", "모든", "전직", "현직", "영상", "촬영", "그래픽", "디지털", "온라인", "뉴스"}
+_REP_SEL = (".media_end_head_journalist_name", ".byline_s", ".journalist_name", ".byline", ".writer", ".reporter",
+            ".article_writer", ".name-box", ".journalist", "[class*=byline]", "[class*=reporter]", "[class*=writer]")
+
+
+def _rep_names(text: str, strong: bool = False) -> list[str]:
+    out = []
+    for m in (_REP_MAIL_RE if strong else _REP_RE).finditer(text or ""):
+        n = m.group(1)
+        if n not in _REP_STOP and n not in out and not n.endswith(("기자", "일보", "신문", "뉴스")):
+            out.append(n)
+    return out
+
+
+def find_reporter(html: str | None, body: str | None) -> str:
+    """기자명 추출: 바이라인 영역 → 작성자 메타 → 본문 속 '이름 기자 메일' → 본문 처음·끝의 '이름 기자' 순.
+    확실하지 않으면 빈 문자열(다른 사람 이름을 기자로 적지 않기 위해)."""
+    names: list[str] = []
+    if html:
+        try:
+            soup = BeautifulSoup(html, "lxml")
+            for sel in _REP_SEL:
+                for tag in soup.select(sel)[:4]:
+                    t = tag.get_text(" ", strip=True)
+                    if len(t) <= 80:
+                        names += [n for n in _rep_names(t) if n not in names]
+                if names:
+                    break
+            if not names:
+                for sel in ('meta[name="author"]', 'meta[property="article:author"]', 'meta[property="dable:author"]', 'meta[name="byl"]'):
+                    tag = soup.select_one(sel)
+                    c = (tag.get("content") or "").strip() if tag else ""
+                    got = _rep_names(c)
+                    if not got and re.fullmatch(r"[가-힣]{2,4}", c) and c not in _REP_STOP and not c.endswith(("일보", "신문", "뉴스", "경제")):
+                        got = [c]
+                    if got:
+                        names = got
+                        break
+        except Exception:   # noqa: BLE001
+            pass
+    b = body or ""
+    if not names:
+        names = _rep_names(b[:400] + "\n" + b[-400:], strong=True)
+    if not names:
+        names = _rep_names(b[-160:]) or _rep_names(b[:120])
+    return "·".join(names[:2])
+
+
 def fetch_article(item: dict) -> dict:
     """item에 body, press 채워서 반환. 실패하면 요약문(description)으로 대체."""
-    body, press = None, None
+    body, press, rep_html = None, None, None
     if item.get("naver_url"):
         html = _get(item["naver_url"])
         if html:
+            rep_html = html
             body, press = _from_naver(html)
             if not item.get("title"):
                 item["title"], item["_meta_date"] = _meta_title_date(html)
@@ -135,6 +189,7 @@ def fetch_article(item: dict) -> dict:
                 item["title"], item["_meta_date"] = _meta_title_date(html)
             elif is_truncated(item["title"]):
                 item["title"] = full_title(item["title"], html) or item["title"]
+            rep_html = rep_html or html
             b2, site = _from_original(html)
             if b2 and len(b2) > len(body or ""):
                 body = b2
@@ -149,4 +204,5 @@ def fetch_article(item: dict) -> dict:
     item["body"] = (body or "").strip()
     item["body_ok"] = bool(body and len(body) >= 200)
     item["press"] = press or item.get("press") or ""
+    item["reporter"] = find_reporter(rep_html, item["body"])
     return item

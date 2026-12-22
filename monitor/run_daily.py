@@ -947,6 +947,7 @@ def to_record(it: dict) -> dict:
         # 언론사명: 도메인 매핑 → 네이버 표기 → AI 추정 순(AI가 IT동아를 동아일보로 쓰는 식의 오류 방지)
         "press": ((it.get("press") if "news.google.com" in it["url"] else None)   # 구글 중계 주소면 검색 결과의 매체명 사용
                   or press_from_domain(it["url"]) or it.get("press") or r.get("press") or "").strip(),
+        "reporter": it.get("reporter", ""),
         "pub_date": it["pub_date"], "date_label": date_label(pub),
         "section": r["section"], "subsection": sub,
         "importance": r.get("importance", 3), "kind": r.get("kind", "news"),

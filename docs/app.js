@@ -458,7 +458,7 @@
     b.textContent = n ? `선택 ${n}건 메일 형식으로 복사` : "기사를 체크하면 복사할 수 있어요";
     const w = $("#wordBtn");
     if (w) { w.disabled = n === 0; w.textContent = n ? `선택 ${n}건 워드로 내보내기` : "워드로 내보내기"; }
-    for (const id of ["#titleBtn", "#emlBtn"]) { const x = $(id); if (x) x.disabled = n === 0; }
+    for (const id of ["#titleBtn", "#emlBtn", "#xlsxBtn"]) { const x = $(id); if (x) x.disabled = n === 0; }
   }
 
   // 체크한 기사를 워드 파일(.doc)로 저장. 메일 복사와 같은 양식(머리말·섹션명 포함 여부도 같은 체크박스를 따름)
@@ -493,19 +493,110 @@
     for (const s of p.series) out.push(...s.items);
     return out;
   }
+  const SEC_TAG = { own: "자사", industry: "업계" };
+  const mdBold = t => esc(t || "").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n+/g, "<br>");
   function buildTitleMail() {
     const list = pickedOrdered();
     const F = "font-family:'맑은 고딕','Malgun Gothic',sans-serif;font-size:10pt;line-height:1.6;color:#000000;";
     const P = t => `<p style="margin:0">${t}</p>`;
     const gap = `<p style="margin:0">&nbsp;</p>`;
-    const html = `<div style="${F}">` +
-      P("안녕하세요,") + gap + P("금일 모니터링 전달드립니다.") + P("확인 부탁드립니다.") + gap +
-      list.map(it => P(`<a href="${esc(it.url)}" style="color:#0563C1;text-decoration:underline">${esc(it.title)}</a> [${esc(it.press)}] – ${esc(it.date_label)}`)).join("") +
-      gap + P("감사합니다.") + `</div>`;
-    const text = ["안녕하세요,", "", "금일 모니터링 전달드립니다.", "확인 부탁드립니다.", "",
-      ...list.map(it => `${it.title} [${it.press}] – ${it.date_label}`), "", "감사합니다."].join("\n").trim();
-    return { html, text };
+    let html = `<div style="${F}">` + P("안녕하세요,") + gap + P("금일 모니터링 전달드립니다.") + P("확인 부탁드립니다.") + gap;
+    const text = ["안녕하세요,", "", "금일 모니터링 전달드립니다.", "확인 부탁드립니다.", ""];
+    for (const [key] of SECTIONS) {
+      const items = list.filter(i => i.section === key);
+      if (!items.length) continue;
+      const tag = `[${SEC_TAG[key] || key}]`;
+      html += P(`<b>${tag}</b>`); text.push(tag);
+      for (const it of items) {
+        const sum = (it.summary || "").trim();
+        html += P(`<a href="${esc(it.url)}" style="color:#0563C1;text-decoration:underline">${esc(it.title)}</a> [${esc(it.press)}] – ${esc(it.date_label)}`)
+          + (sum ? P(mdBold(sum)) : "") + gap;
+        text.push(`${it.title} [${it.press}] – ${it.date_label}`);
+        if (sum) text.push(sum.replace(/\*\*/g, ""));
+        text.push("");
+      }
+    }
+    html += P("감사합니다.") + `</div>`;
+    text.push("감사합니다.");
+    return { html, text: text.join("\n").trim() };
   }
+
+  // ── 엑셀(.xlsx) 목록 파일: 커버리지 양식(제목 행 / 머리글 / 목록 / 총 N건 게재) ──
+  /*XLSX-BEGIN*/
+  const CRC_T = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  const crc32 = u8 => { let c = 0xFFFFFFFF; for (let i = 0; i < u8.length; i++) c = CRC_T[(c ^ u8[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+  function zipStore(files) {   // files: [[경로(영문), 내용 문자열]] — 압축 없이 묶음
+    const enc = new TextEncoder(), parts = [], cen = []; let off = 0;
+    const u16 = n => [n & 255, (n >> 8) & 255], u32 = n => [n & 255, (n >>> 8) & 255, (n >>> 16) & 255, (n >>> 24) & 255];
+    for (const [name, text] of files) {
+      const nm = enc.encode(name), data = enc.encode(text), crc = crc32(data);
+      const head = [...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(crc), ...u32(data.length), ...u32(data.length), ...u16(nm.length), ...u16(0)];
+      const local = new Uint8Array([0x50, 0x4B, 3, 4, ...head, ...nm]);
+      parts.push(local, data);
+      cen.push(new Uint8Array([0x50, 0x4B, 1, 2, ...u16(20), ...head, ...u16(0), ...u16(0), ...u16(0), ...u32(0), ...u32(off), ...nm]));
+      off += local.length + data.length;
+    }
+    const cenLen = cen.reduce((n, c) => n + c.length, 0);
+    const end = new Uint8Array([0x50, 0x4B, 5, 6, ...u16(0), ...u16(0), ...u16(files.length), ...u16(files.length), ...u32(cenLen), ...u32(off), ...u16(0)]);
+    const all = [...parts, ...cen, end], out = new Uint8Array(all.reduce((n, c) => n + c.length, 0));
+    let p = 0; for (const c of all) { out.set(c, p); p += c.length; }
+    return out;
+  }
+  function buildXlsx(title, rows) {   // rows: [{sec, date, press, reporter, title, url, note}]
+    const x = t => String(t ?? "").replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    const cell = (ref, v, st) => `<c r="${ref}" s="${st}" t="inlineStr"><is><t xml:space="preserve">${x(v)}</t></is></c>`;
+    const num = (ref, v, st) => `<c r="${ref}" s="${st}"><v>${v}</v></c>`;
+    const blank = (cols, r, st) => cols.map(c => `<c r="${c}${r}" s="${st}"/>`).join("");
+    const H = ["No.", "구분", "게재일", "매체명", "기자명", "헤드라인", "온라인/지면", "비고"], C = ["A", "B", "C", "D", "E", "F", "G", "H"];
+    let sd = `<row r="1" ht="26" customHeight="1">${cell("A1", title, 1)}${blank(C.slice(1), 1, 1)}</row>`;
+    sd += `<row r="2" ht="20" customHeight="1">${H.map((h, i) => cell(C[i] + 2, h, 2)).join("")}</row>`;
+    const links = [], rels = [];
+    rows.forEach((r, i) => {
+      const n = i + 3;
+      sd += `<row r="${n}">${num("A" + n, i + 1, 3)}${cell("B" + n, r.sec, 3)}${cell("C" + n, r.date, 3)}${cell("D" + n, r.press, 3)}${cell("E" + n, r.reporter || "-", 3)}${cell("F" + n, r.title, r.url ? 5 : 4)}${cell("G" + n, "온라인", 3)}${cell("H" + n, r.note, 3)}</row>`;
+      if (r.url) { links.push(`<hyperlink ref="F${n}" r:id="rId${links.length + 1}"/>`); rels.push(`<Relationship Id="rId${rels.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="${x(r.url)}" TargetMode="External"/>`); }
+    });
+    const last = rows.length + 3;
+    sd += `<row r="${last}" ht="20" customHeight="1">${cell("A" + last, `총 ${rows.length}건 게재`, 6)}${blank(C.slice(1), last, 6)}</row>`;
+    const NS = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"', XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+    const sheet = `${XML}<worksheet ${NS} xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><dimension ref="A1:H${last}"/><sheetViews><sheetView workbookViewId="0"/></sheetViews><sheetFormatPr defaultRowHeight="18"/>`
+      + `<cols><col min="1" max="1" width="6" customWidth="1"/><col min="2" max="2" width="8" customWidth="1"/><col min="3" max="3" width="11" customWidth="1"/><col min="4" max="4" width="16" customWidth="1"/><col min="5" max="5" width="14" customWidth="1"/><col min="6" max="6" width="70" customWidth="1"/><col min="7" max="7" width="12" customWidth="1"/><col min="8" max="8" width="14" customWidth="1"/></cols>`
+      + `<sheetData>${sd}</sheetData><mergeCells count="2"><mergeCell ref="A1:H1"/><mergeCell ref="A${last}:H${last}"/></mergeCells>`
+      + (links.length ? `<hyperlinks>${links.join("")}</hyperlinks>` : "") + `<pageMargins left="0.7" right="0.7" top="0.75" bottom="0.75" header="0.3" footer="0.3"/></worksheet>`;
+    const font = (extra = "", sz = 10, color = "") => `<font>${extra}<sz val="${sz}"/>${color}<name val="맑은 고딕"/><family val="2"/><charset val="129"/></font>`;
+    const bd = `<border><left style="thin"><color rgb="FF999999"/></left><right style="thin"><color rgb="FF999999"/></right><top style="thin"><color rgb="FF999999"/></top><bottom style="thin"><color rgb="FF999999"/></bottom><diagonal/></border>`;
+    const xf = (f, fill, b, al) => `<xf numFmtId="0" fontId="${f}" fillId="${fill}" borderId="${b}" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment ${al}/></xf>`;
+    const ctr = 'horizontal="center" vertical="center"', lft = 'horizontal="left" vertical="center" wrapText="1"';
+    const styles = `${XML}<styleSheet ${NS}><fonts count="4">${font()}${font("<b/>", 12)}${font("<b/>")}${font("<u/>", 10, '<color rgb="FF0563C1"/>')}</fonts>`
+      + `<fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFE7E9ED"/><bgColor indexed="64"/></patternFill></fill></fills>`
+      + `<borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border>${bd}</borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>`
+      + `<cellXfs count="7">${xf(0, 0, 0, 'vertical="center"')}${xf(1, 0, 1, ctr)}${xf(2, 2, 1, ctr)}${xf(0, 0, 1, ctr)}${xf(0, 0, 1, lft)}${xf(3, 0, 1, lft)}${xf(2, 0, 1, ctr)}</cellXfs>`
+      + `<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
+    const PK = "http://schemas.openxmlformats.org/package/2006/relationships", OD = "http://schemas.openxmlformats.org/officeDocument/2006/relationships";
+    return zipStore([
+      ["[Content_Types].xml", `${XML}<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`],
+      ["_rels/.rels", `${XML}<Relationships xmlns="${PK}"><Relationship Id="rId1" Type="${OD}/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+      ["xl/workbook.xml", `${XML}<workbook ${NS} xmlns:r="${OD}"><sheets><sheet name="모니터링" sheetId="1" r:id="rId1"/></sheets></workbook>`],
+      ["xl/_rels/workbook.xml.rels", `${XML}<Relationships xmlns="${PK}"><Relationship Id="rId1" Type="${OD}/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="${OD}/styles" Target="styles.xml"/></Relationships>`],
+      ["xl/styles.xml", styles],
+      ["xl/worksheets/sheet1.xml", sheet],
+      ...(rels.length ? [["xl/worksheets/_rels/sheet1.xml.rels", `${XML}<Relationships xmlns="${PK}">${rels.join("")}</Relationships>`]] : []),
+    ]);
+  }
+  /*XLSX-END*/
+  const XLSX_MIME = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
+  function xlsxDoc() {
+    const day = state.view.dates[0], dt = new Date(day + "T00:00:00");
+    const title = `${day.slice(5, 7)}/${day.slice(8, 10)}(${"일월화수목금토"[dt.getDay()]}) 대진첨단소재 데일리 모니터링`;
+    const rows = pickedOrdered().map(it => ({ sec: SEC_TAG[it.section] || "", date: it.date_label || "", press: it.press || "", reporter: it.reporter || "", title: it.title || "", url: /^https?:/.test(it.url || "") ? it.url : "", note: kwLabel(it) }));
+    return { name: `대진첨단소재 데일리 모니터링_${day.slice(2).replace(/-/g, "")}.xlsx`, bytes: buildXlsx(title, rows) };
+  }
+  function exportXlsx() {
+    const { name, bytes } = xlsxDoc();
+    download(name, [bytes], XLSX_MIME);
+    toast("엑셀 파일로 저장했습니다.");
+  }
+  const b64bytes = u8 => { let bin = ""; for (let i = 0; i < u8.length; i += 0x8000) bin += String.fromCharCode(...u8.subarray(i, i + 0x8000)); return btoa(bin).replace(/(.{76})/g, "$1\r\n"); };
   async function copyTitles() {
     const { html, text } = buildTitleMail();
     try {
@@ -513,7 +604,7 @@
         "text/html": new Blob([html], { type: "text/html" }),
         "text/plain": new Blob([text], { type: "text/plain" }),
       })]);
-      toast("제목만 복사했습니다. 메일 본문에 붙여넣으면 제목에 링크가 걸립니다.");
+      toast("메일 본문을 복사했습니다. 메일에 붙여넣으면 제목에 링크가 걸립니다.");
     } catch {
       toast("복사하지 못했습니다. 브라우저에서 클립보드 사용을 허용해 주세요.");
     }
@@ -580,7 +671,7 @@
     const rcpt = parseRcpt(store.get("mailTo"));
     const cc = parseRcpt(store.get("mailCc"));
     const html = buildTitleMail().html + (sign ? `<p style="margin:0">&nbsp;</p><div>${sign}</div>` : "");
-    const { name, doc } = wordDoc();
+    const { name, bytes } = xlsxDoc();
     const day = state.view.dates[0];
     const fname = `대진첨단소재 데일리 모니터링_${day.slice(2).replace(/-/g, "")}`;
     const subject = "[SUITS] " + fname;
@@ -600,11 +691,11 @@
       "",
       b64(body),
       "--" + B,
-      `Content-Type: application/msword; name="${mimeWord(name)}"`,
+      `Content-Type: ${XLSX_MIME}; name="${mimeWord(name)}"`,
       "Content-Transfer-Encoding: base64",
       `Content-Disposition: attachment; filename="${mimeWord(name)}"; filename*=UTF-8''${encodeURIComponent(name)}`,
       "",
-      b64(doc),
+      b64bytes(bytes),
       "--" + B + "--",
       "",
     ].join("\r\n");
@@ -735,6 +826,7 @@
     $("#wordBtn")?.addEventListener("click", exportWord);
     $("#titleBtn")?.addEventListener("click", copyTitles);
     $("#emlBtn")?.addEventListener("click", exportEml);
+    $("#xlsxBtn")?.addEventListener("click", exportXlsx);
     $("#signBtn")?.addEventListener("click", openSign);
     $("#signSave")?.addEventListener("click", saveSign);
     $("#signCancel")?.addEventListener("click", () => $("#signDlg").close());
