@@ -540,9 +540,21 @@
     });
     return lost;
   }
+  // 받는 사람: "이름 <주소>; 이름 <주소>" 또는 주소만. 이 브라우저에만 저장한다
+  function parseRcpt(raw) {
+    return String(raw || "").split(/[;\n]+/).map(t => t.trim()).filter(Boolean).map(t => {
+      const m = t.match(/^(.*?)<\s*([^<>\s]+@[^<>\s]+)\s*>$/);
+      if (m) return { name: m[1].trim().replace(/^"|"$/g, ""), addr: m[2] };
+      return /^[^\s<>]+@[^\s<>]+$/.test(t) ? { name: "", addr: t } : null;
+    }).filter(Boolean);
+  }
+  function toHeader(list) {
+    return list.map(r => (r.name && r.name !== r.addr ? mimeWord(r.name) + " " : "") + "<" + r.addr + ">").join(",\r\n ");
+  }
   function openSign() {
     const d = $("#signDlg"), box = $("#signBox");
     box.innerHTML = store.get("mailSignHtml") || "";
+    $("#rcptBox").value = store.get("mailTo") || "";
     d.showModal();
     box.focus();
   }
@@ -551,13 +563,17 @@
     const lost = cleanSign(box);
     const empty = !box.textContent.trim() && !box.querySelector("img");
     store.set("mailSignHtml", empty ? "" : box.innerHTML);
+    const raw = $("#rcptBox").value.trim();
+    const n = parseRcpt(raw).length;
+    store.set("mailTo", raw);
     $("#signDlg").close();
-    toast(empty ? "서명을 지웠습니다." :
-      lost ? "서명을 저장했습니다. 로고 등 그림 " + lost + "개는 가져오지 못해 빠졌습니다." : "서명을 저장했습니다.");
+    toast(`저장했습니다. 받는 사람 ${n}명, 서명 ${empty ? "없음" : "있음"}.` +
+      (lost ? ` 로고 등 그림 ${lost}개는 가져오지 못해 빠졌습니다.` : ""));
   }
 
   function exportEml() {
     const sign = store.get("mailSignHtml") || "";
+    const rcpt = parseRcpt(store.get("mailTo"));
     const html = buildTitleMail().html + (sign ? `<p style="margin:0">&nbsp;</p><div>${sign}</div>` : "");
     const { name, doc } = wordDoc();
     const day = state.view.dates[0];
@@ -567,6 +583,7 @@
     const body = `<html><head><meta charset="utf-8"></head><body>${html}</body></html>`;
     const eml = [
       "X-Unsent: 1",
+      ...(rcpt.length ? ["To: " + toHeader(rcpt)] : []),
       "Subject: " + mimeWord(subject),
       "MIME-Version: 1.0",
       `Content-Type: multipart/mixed; boundary="${B}"`,
