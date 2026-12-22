@@ -72,6 +72,27 @@
    "cluster_size": 1
   },
   {
+   "id": "b50c16fd5309",
+   "title": "[취재일기] 기술 털고 법망 뚫는 ‘내부자들’",
+   "url": "https://www.sisajournal.com/news/articleView.html?idxno=397805",
+   "press": "시사저널",
+   "pub_date": "2026-12-18T00:00:00+09:00",
+   "date_label": "26.12.18",
+   "section": "industry",
+   "subsection": "tech_leak",
+   "importance": 4,
+   "kind": "column",
+   "must_include": false,
+   "summary": "삼성전자와 자회사 세메스의 반도체 무인이송시스템(OHT) 기술 유출 혐의로 김아무개씨 등과 법무법인 대륙아주 전 대표인 김대희 변호사가 기소된 사건 재판이 피고인 측 요청으로 두 차례 미뤄졌다. 김 변호사 측은 기술 유출 사실을 보고받은 적이 없다며 혐의를 부인하는 상태다. **경찰이 검찰로 송치한 기술 유출 사건 중 내부자 소행 비중은 2022년 이후 해마다 80%를 넘었고 올해 1~9월에는 89.9%에 달했다.** 유출자들은 보안 시스템을 피하려 공정 정보를 수첩에 베껴 적거나, 로그파일을 세 번 압축해 숨기거나, 컴퓨터를 반복 포맷해 포렌식을 막는 수법을 썼다. 해외 유출 송치 사건 15건 중 8건이 중국 관련이었으며, 이번 사건 피고인 측 업체도 중국 진출을 계획한 것으로 조사됐다. 제도적으로는 국가핵심기술의 해외 유출 처벌 요건이 정비되고 벌금 상한도 65억원으로 상향됐으나 법원의 양형 판단은 여전히 관대하다는 평가가 제기된다.",
+   "reason": "담당자 지정 및 기술유출 재판·실태 칼럼",
+   "tags": [
+    "수동 추가"
+   ],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
    "id": "401b5344fc7b",
    "title": "[아듀2026] 기술 탈취부터 특허 역공…韓 산업 덮친 中 '편법 굴기'",
    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003573",
@@ -734,15 +755,6 @@
    "section": "industry",
    "stage": "중복",
    "reason": "같은 사안: [버킷스튜디오 변곡점]② 잔금 전 주식 양도…NMSI의 M&A 셈법"
-  },
-  {
-   "title": "[취재일기] 기술 털고 법망 뚫는 '내부자들'",
-   "url": "https://www.sisajournal.com/news/articleView.html?idxno=397805",
-   "press": "시사저널",
-   "pub_date": "2026-12-18T14:00:00+09:00",
-   "section": "industry",
-   "stage": "중복",
-   "reason": "같은 사안: [아듀2026] 기술 탈취부터 특허 역공…韓 산업 덮친 中 '편법 굴기'"
   }
  ],
  "removed": []
