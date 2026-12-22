@@ -547,30 +547,37 @@
     const cell = (ref, v, st) => `<c r="${ref}" s="${st}" t="inlineStr"><is><t xml:space="preserve">${x(v)}</t></is></c>`;
     const num = (ref, v, st) => `<c r="${ref}" s="${st}"><v>${v}</v></c>`;
     const blank = (cols, r, st) => cols.map(c => `<c r="${c}${r}" s="${st}"/>`).join("");
-    const H = ["No.", "구분", "게재일", "매체명", "헤드라인", "비고"], C = ["A", "B", "C", "D", "E", "F"];
+    const H = ["No.", "게재일", "매체명", "헤드라인", "비고"], C = ["A", "B", "C", "D", "E"];
+    const BAND = { "자사": 7, "업계": 8 };
     let sd = `<row r="1" ht="20" customHeight="1">${cell("A1", title, 1)}${blank(C.slice(1), 1, 1)}</row>`;
     sd += `<row r="2" ht="16" customHeight="1">${H.map((h, i) => cell(C[i] + 2, h, 2)).join("")}</row>`;
-    const links = [], rels = [];
-    rows.forEach((r, i) => {
-      const n = i + 3;
-      sd += `<row r="${n}">${num("A" + n, i + 1, 3)}${cell("B" + n, r.sec, 3)}${cell("C" + n, r.date, 3)}${cell("D" + n, r.press, 3)}${cell("E" + n, r.title, r.url ? 5 : 4)}${cell("F" + n, r.note, 3)}</row>`;
-      if (r.url) { links.push(`<hyperlink ref="E${n}" r:id="rId${links.length + 1}"/>`); rels.push(`<Relationship Id="rId${rels.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="${x(r.url)}" TargetMode="External"/>`); }
-    });
-    const last = rows.length + 3;
-    sd += `<row r="${last}" ht="16" customHeight="1">${cell("A" + last, `총 ${rows.length}건 게재`, 6)}${blank(C.slice(1), last, 6)}</row>`;
+    const links = [], rels = [], merges = ["A1:E1"];
+    let n = 2, no = 0, cur = null;
+    for (const r of rows) {
+      if (r.sec && r.sec !== cur) {   // 구분이 바뀌면 가로로 병합한 띠 행을 넣는다
+        cur = r.sec; n++;
+        const st = BAND[r.sec] || 7;
+        sd += `<row r="${n}" ht="16" customHeight="1">${cell("A" + n, `[${r.sec}]`, st)}${blank(C.slice(1), n, st)}</row>`;
+        merges.push(`A${n}:E${n}`);
+      }
+      n++; no++;
+      sd += `<row r="${n}">${num("A" + n, no, 3)}${cell("B" + n, r.date, 3)}${cell("C" + n, r.press, 3)}${cell("D" + n, r.title, r.url ? 5 : 4)}${cell("E" + n, r.note, 3)}</row>`;
+      if (r.url) { links.push(`<hyperlink ref="D${n}" r:id="rId${links.length + 1}"/>`); rels.push(`<Relationship Id="rId${rels.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="${x(r.url)}" TargetMode="External"/>`); }
+    }
+    const last = n;
     const NS = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"', XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
-    const sheet = `${XML}<worksheet ${NS} xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><dimension ref="A1:F${last}"/><sheetViews><sheetView workbookViewId="0"/></sheetViews><sheetFormatPr defaultRowHeight="15"/>`
-      + `<cols><col min="1" max="1" width="5.3" customWidth="1"/><col min="2" max="2" width="8" customWidth="1"/><col min="3" max="3" width="8.7" customWidth="1"/><col min="4" max="4" width="17.2" customWidth="1"/><col min="5" max="5" width="94.2" customWidth="1"/><col min="6" max="6" width="13" customWidth="1"/></cols>`
-      + `<sheetData>${sd}</sheetData><mergeCells count="2"><mergeCell ref="A1:F1"/><mergeCell ref="A${last}:F${last}"/></mergeCells>`
+    const sheet = `${XML}<worksheet ${NS} xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><dimension ref="A1:E${last}"/><sheetViews><sheetView workbookViewId="0"/></sheetViews><sheetFormatPr defaultRowHeight="15"/>`
+      + `<cols><col min="1" max="1" width="5.3" customWidth="1"/><col min="2" max="2" width="8.7" customWidth="1"/><col min="3" max="3" width="17.2" customWidth="1"/><col min="4" max="4" width="94.2" customWidth="1"/><col min="5" max="5" width="13" customWidth="1"/></cols>`
+      + `<sheetData>${sd}</sheetData><mergeCells count="${merges.length}">${merges.map(m => `<mergeCell ref="${m}"/>`).join("")}</mergeCells>`
       + (links.length ? `<hyperlinks>${links.join("")}</hyperlinks>` : "") + `<pageMargins left="0.7" right="0.7" top="0.75" bottom="0.75" header="0.3" footer="0.3"/></worksheet>`;
     const font = (extra = "", sz = 10, color = "") => `<font>${extra}<sz val="${sz}"/>${color || '<color rgb="FF000000"/>'}<name val="Arial"/><family val="2"/></font>`;
     const bd = `<border><left style="thin"><color rgb="FF000000"/></left><right style="thin"><color rgb="FF000000"/></right><top style="thin"><color rgb="FF000000"/></top><bottom style="thin"><color rgb="FF000000"/></bottom><diagonal/></border>`;
     const xf = (f, fill, b, al) => `<xf numFmtId="0" fontId="${f}" fillId="${fill}" borderId="${b}" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment ${al}/></xf>`;
     const ctr = 'horizontal="center" vertical="center"', lft = 'horizontal="left" vertical="center" wrapText="1"';
     const styles = `${XML}<styleSheet ${NS}><fonts count="4">${font()}${font("<b/>")}${font("<b/>")}${font("<u/>", 10, '<color rgb="FF0563C1"/>')}</fonts>`
-      + `<fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFCFE2F3"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFEDEDED"/><bgColor indexed="64"/></patternFill></fill></fills>`
+      + `<fills count="6"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFCFE2F3"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFEDEDED"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFFFF2CC"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFD9EAD3"/><bgColor indexed="64"/></patternFill></fill></fills>`
       + `<borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border>${bd}</borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>`
-      + `<cellXfs count="7">${xf(0, 0, 0, 'vertical="center"')}${xf(1, 2, 1, ctr + ' wrapText="1"')}${xf(2, 3, 1, ctr)}${xf(0, 0, 1, ctr)}${xf(0, 0, 1, lft)}${xf(3, 0, 1, lft)}${xf(2, 2, 1, ctr)}</cellXfs>`
+      + `<cellXfs count="9">${xf(0, 0, 0, 'vertical="center"')}${xf(1, 2, 1, ctr + ' wrapText="1"')}${xf(2, 3, 1, ctr)}${xf(0, 0, 1, ctr)}${xf(0, 0, 1, lft)}${xf(3, 0, 1, lft)}${xf(2, 2, 1, ctr)}${xf(1, 4, 1, 'horizontal="left" vertical="center" indent="1"')}${xf(1, 5, 1, 'horizontal="left" vertical="center" indent="1"')}</cellXfs>`
       + `<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
     const PK = "http://schemas.openxmlformats.org/package/2006/relationships", OD = "http://schemas.openxmlformats.org/officeDocument/2006/relationships";
     return zipStore([
