@@ -172,6 +172,27 @@
    "cluster_size": 1
   },
   {
+   "id": "f2e82b5c6928",
+   "title": "광고회사 자료 빼내 창업…5명 징역형",
+   "url": "https://www.naeil.com/news/read/613136?ref=naver",
+   "press": "내일신문",
+   "pub_date": "2026-12-21T00:00:00+09:00",
+   "date_label": "26.12.21",
+   "section": "industry",
+   "subsection": "tech_leak",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "코스닥 상장 광고대행사 플레이디에서 영업비밀 자료를 빼내 경쟁업체를 세운 전직 임직원 5명이 1심에서 징역형을 선고받았다. 서울중앙지방법원 형사3단독 이호선 판사는 업무상배임과 부정경쟁방지법 위반 혐의로 기소된 신 모 전 플레이디 상무와 임 모 전 디플랜360 대표이사에게 **각각 징역 8개월을 선고했다.** 또 다른 직원 3명에게는 징역 6월에 집행유예 2년을 선고하고 디플랜360에 벌금 1000만원을 선고했다. 이들은 2019년 2월쯤 퇴사 후 디플랜360을 설립하고 광고제안서와 미디어믹스 파일 등 수백 개의 영업비밀 자료를 반출한 혐의를 받았다. 재판부는 자료가 고객별로 제작되어 비밀로 관리되었고 경제적 가치가 있다고 판단했으며 피고인들과 검사는 판결에 불복해 항소했다.",
+   "reason": "광고회사 영업비밀 누설 관련 1심 판결",
+   "tags": [
+    "수동 추가"
+   ],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
    "id": "dc8641dec387",
    "title": "기술유출 당하고도 속수무책… 예방책은?",
    "url": "https://www.kbiznews.co.kr/news/articleView.html?idxno=200064",
@@ -334,15 +355,6 @@
    "pub_date": "2026-12-21T08:40:00+09:00",
    "stage": "2차",
    "reason": "로펌 리그테이블 성과 소개 기사",
-   "section": "industry"
-  },
-  {
-   "title": "광고회사 자료 빼내 창업…5명 징역형",
-   "url": "https://www.naeil.com/news/read/613136?ref=naver",
-   "press": "내일신문",
-   "pub_date": "2026-12-21T13:04:00+09:00",
-   "stage": "2차",
-   "reason": "광고대행사 영업비밀 유출 사건으로 당사 관련성 없음",
    "section": "industry"
   },
   {
