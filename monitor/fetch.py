@@ -122,7 +122,8 @@ _REP_RE = re.compile(r"([가-힣]{2,4})\s?(?:(?:인턴|수습|선임|전문|객�
 _REP_MAIL_RE = re.compile(r"([가-힣]{2,4})\s?(?:(?:인턴|수습|선임|전문|객원)\s?)?(?:기자|특파원)?\s*[\(\[<]?\s*[\w.+-]+@[\w-]+\.[\w.]+")
 _REP_STOP = {"취재", "본지", "사진", "편집", "담당", "해당", "현장", "일부", "동료", "선배", "후배", "출입", "전문", "인턴", "수습",
              "경제", "사회", "정치", "산업", "증권", "금융", "법조", "우리", "이날", "당시", "복수", "여러", "일선", "외신", "한편",
-             "한국", "기자", "방송", "신문", "언론", "지역", "모든", "전직", "현직", "영상", "촬영", "그래픽", "디지털", "온라인", "뉴스"}
+             "한국", "기자", "방송", "신문", "언론", "뉴시스", "뉴스핌", "뉴스원", "더벨", "한겨레", "이투데이", "데일리안", "조선비즈", "블로터",
+             "딜사이트", "시사저널", "뉴데일리", "비즈워치", "더팩트", "헤럴드", "이데일리", "연합", "편집국", "편집부", "온라인팀", "디지털팀", "관리자", "지역", "모든", "전직", "현직", "영상", "촬영", "그래픽", "디지털", "온라인", "뉴스"}
 _REP_SEL = (".media_end_head_journalist_name", ".byline_s", ".journalist_name", ".byline", ".writer", ".reporter",
             ".article_writer", ".name-box", ".journalist", "[class*=byline]", "[class*=reporter]", "[class*=writer]")
 
@@ -155,7 +156,7 @@ def find_reporter(html: str | None, body: str | None) -> str:
                     tag = soup.select_one(sel)
                     c = (tag.get("content") or "").strip() if tag else ""
                     got = _rep_names(c)
-                    if not got and re.fullmatch(r"[가-힣]{2,4}", c) and c not in _REP_STOP and not c.endswith(("일보", "신문", "뉴스", "경제")):
+                    if not got and re.fullmatch(r"[가-힣]{2,4}", c) and c not in _REP_STOP and not c.endswith(("일보", "신문", "뉴스", "경제", "팀", "부", "국")):
                         got = [c]
                     if got:
                         names = got
