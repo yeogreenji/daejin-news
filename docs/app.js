@@ -547,21 +547,21 @@
     const cell = (ref, v, st) => `<c r="${ref}" s="${st}" t="inlineStr"><is><t xml:space="preserve">${x(v)}</t></is></c>`;
     const num = (ref, v, st) => `<c r="${ref}" s="${st}"><v>${v}</v></c>`;
     const blank = (cols, r, st) => cols.map(c => `<c r="${c}${r}" s="${st}"/>`).join("");
-    const H = ["No.", "구분", "게재일", "매체명", "기자명", "헤드라인", "온라인/지면", "비고"], C = ["A", "B", "C", "D", "E", "F", "G", "H"];
+    const H = ["No.", "구분", "게재일", "매체명", "헤드라인", "온라인/지면", "비고"], C = ["A", "B", "C", "D", "E", "F", "G"];
     let sd = `<row r="1" ht="26" customHeight="1">${cell("A1", title, 1)}${blank(C.slice(1), 1, 1)}</row>`;
     sd += `<row r="2" ht="20" customHeight="1">${H.map((h, i) => cell(C[i] + 2, h, 2)).join("")}</row>`;
     const links = [], rels = [];
     rows.forEach((r, i) => {
       const n = i + 3;
-      sd += `<row r="${n}">${num("A" + n, i + 1, 3)}${cell("B" + n, r.sec, 3)}${cell("C" + n, r.date, 3)}${cell("D" + n, r.press, 3)}${cell("E" + n, r.reporter || "-", 3)}${cell("F" + n, r.title, r.url ? 5 : 4)}${cell("G" + n, "온라인", 3)}${cell("H" + n, r.note, 3)}</row>`;
-      if (r.url) { links.push(`<hyperlink ref="F${n}" r:id="rId${links.length + 1}"/>`); rels.push(`<Relationship Id="rId${rels.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="${x(r.url)}" TargetMode="External"/>`); }
+      sd += `<row r="${n}">${num("A" + n, i + 1, 3)}${cell("B" + n, r.sec, 3)}${cell("C" + n, r.date, 3)}${cell("D" + n, r.press, 3)}${cell("E" + n, r.title, r.url ? 5 : 4)}${cell("F" + n, "온라인", 3)}${cell("G" + n, r.note, 3)}</row>`;
+      if (r.url) { links.push(`<hyperlink ref="E${n}" r:id="rId${links.length + 1}"/>`); rels.push(`<Relationship Id="rId${rels.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="${x(r.url)}" TargetMode="External"/>`); }
     });
     const last = rows.length + 3;
     sd += `<row r="${last}" ht="20" customHeight="1">${cell("A" + last, `총 ${rows.length}건 게재`, 6)}${blank(C.slice(1), last, 6)}</row>`;
     const NS = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"', XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
-    const sheet = `${XML}<worksheet ${NS} xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><dimension ref="A1:H${last}"/><sheetViews><sheetView workbookViewId="0"/></sheetViews><sheetFormatPr defaultRowHeight="18"/>`
-      + `<cols><col min="1" max="1" width="6" customWidth="1"/><col min="2" max="2" width="8" customWidth="1"/><col min="3" max="3" width="11" customWidth="1"/><col min="4" max="4" width="16" customWidth="1"/><col min="5" max="5" width="14" customWidth="1"/><col min="6" max="6" width="70" customWidth="1"/><col min="7" max="7" width="12" customWidth="1"/><col min="8" max="8" width="14" customWidth="1"/></cols>`
-      + `<sheetData>${sd}</sheetData><mergeCells count="2"><mergeCell ref="A1:H1"/><mergeCell ref="A${last}:H${last}"/></mergeCells>`
+    const sheet = `${XML}<worksheet ${NS} xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><dimension ref="A1:G${last}"/><sheetViews><sheetView workbookViewId="0"/></sheetViews><sheetFormatPr defaultRowHeight="18"/>`
+      + `<cols><col min="1" max="1" width="6" customWidth="1"/><col min="2" max="2" width="8" customWidth="1"/><col min="3" max="3" width="11" customWidth="1"/><col min="4" max="4" width="16" customWidth="1"/><col min="5" max="5" width="70" customWidth="1"/><col min="6" max="6" width="12" customWidth="1"/><col min="7" max="7" width="14" customWidth="1"/></cols>`
+      + `<sheetData>${sd}</sheetData><mergeCells count="2"><mergeCell ref="A1:G1"/><mergeCell ref="A${last}:G${last}"/></mergeCells>`
       + (links.length ? `<hyperlinks>${links.join("")}</hyperlinks>` : "") + `<pageMargins left="0.7" right="0.7" top="0.75" bottom="0.75" header="0.3" footer="0.3"/></worksheet>`;
     const font = (extra = "", sz = 10, color = "") => `<font>${extra}<sz val="${sz}"/>${color}<name val="맑은 고딕"/><family val="2"/><charset val="129"/></font>`;
     const bd = `<border><left style="thin"><color rgb="FF999999"/></left><right style="thin"><color rgb="FF999999"/></right><top style="thin"><color rgb="FF999999"/></top><bottom style="thin"><color rgb="FF999999"/></bottom><diagonal/></border>`;
