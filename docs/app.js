@@ -555,7 +555,7 @@
     let n = 2, no = 0, cur = null;
     for (const r of rows) {
       if (r.sec && r.sec !== cur) {   // 구분이 바뀌면 가로로 병합한 띠 행을 넣는다
-        cur = r.sec; n++;
+        cur = r.sec; n++; no = 0;   // 번호는 구분마다 1부터
         const st = BAND[r.sec] || 7;
         sd += `<row r="${n}" ht="16" customHeight="1">${cell("A" + n, `[${r.sec}]`, st)}${blank(C.slice(1), n, st)}</row>`;
         merges.push(`A${n}:E${n}`);
