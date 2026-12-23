@@ -1,0 +1,27 @@
+name: Group check
+
+# 같은 사안 묶기 점검(저장하지 않고 결과만 출력)
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "점검할 날짜(YYYY-MM-DD)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m tools.group_check "${{ github.event.inputs.date }}"
