@@ -154,6 +154,28 @@
    "series": null,
    "lang": "ko",
    "cluster_size": 1
+  },
+  {
+   "id": "af2bb05ddb05",
+   "title": "[2027 경제정책방향] 반도체 등 핵심기술 유출 그물망 더 촘촘히...기술인재 관리도 강화",
+   "url": "https://www.ajunews.com/view/20261222105815628",
+   "press": "아주경제",
+   "reporter": "김나윤",
+   "pub_date": "2026-12-22T00:00:00+09:00",
+   "date_label": "26.12.22",
+   "section": "industry",
+   "subsection": "tech_leak",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "정부가 반도체 등 국가핵심기술 유출 차단망을 해외 공장 매각과 핵심 인재 관리까지 확대한다. 재정경제부는 2027년 경제정책방향을 통해 국가핵심기술 수출 및 인수합병 심사 대상에 재수출과 해외법인 매각·철수를 새로 포함하고, 첨단전략기술 전문인력의 해외 이직 관리를 강화하기로 했다.",
+   "reason": "정부의 국가핵심기술 유출 차단망 확대 및 인재 관리 정책",
+   "tags": [
+    "수동 추가"
+   ],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
   }
  ],
  "excluded": [
@@ -822,15 +844,6 @@
    "section": "industry",
    "stage": "중복",
    "reason": "같은 사안: 기술유출 의혹...한화솔루션·한화오션 동시 압수수색"
-  },
-  {
-   "title": "[2027 경제정책방향] 반도체 등 핵심기술 유출 그물망 더 촘촘히...기술인재 관리도 강화",
-   "url": "https://www.ajunews.com/view/20261222105815628",
-   "press": "아주경제",
-   "pub_date": "2026-12-22T11:22:00+09:00",
-   "section": "industry",
-   "stage": "중복",
-   "reason": "같은 사안: [2027 경제 청사진] 수출 1조달러 시대 지킨다…美 통상압력 대응·공급망 재편"
   },
   {
    "title": "경찰, '중소기업 기술 탈취 의혹' 한화솔루션 압수수색",
