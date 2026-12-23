@@ -1,0 +1,523 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T08:30+09:00",
+ "window": {
+  "from": "2026-12-23T08:30+09:00",
+  "to": "2026-12-24T08:30+09:00"
+ },
+ "cap": 25,
+ "stats": {
+  "raw": 773,
+  "rule_dropped": 9,
+  "snippet_dropped": 183,
+  "web": 0,
+  "collect_sec": 79,
+  "unique": 367,
+  "new": 361,
+  "clusters": 311,
+  "triage_candidates": 173,
+  "own_protected": 0,
+  "triage_sec": 22,
+  "own_rescued": 0,
+  "watch_rescued": 0,
+  "own_promoted": 0,
+  "summary_fixed": 0,
+  "summary_trimmed": 0,
+  "unsupported_removed": 0,
+  "summary_thin_dropped": 0,
+  "ai_sec": 340,
+  "repeat_suspects": 0,
+  "repeat_dropped": 0,
+  "group_dropped": 1,
+  "same_day_dropped": 0,
+  "kept": 4
+ },
+ "ai": {
+  "calls": 27,
+  "ok": 15,
+  "parse_fail": 0,
+  "rate_wait": 0,
+  "quota_day": 1,
+  "errors": [
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "503 서버 오류",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "503 서버 오류",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "503 서버 오류",
+   "429 하루 한도: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on t"
+  ],
+  "seconds": 513,
+  "exhausted": [
+   "gemini-flash-latest"
+  ]
+ },
+ "items": [
+  {
+   "id": "6968eb203563",
+   "title": "중기부, 코스닥 상폐 기준·온누리상품권 개편 등 행정 우수사례 시상",
+   "url": "https://www.sedaily.com/article/20130096?ref=naver",
+   "press": "서울경제",
+   "reporter": "",
+   "pub_date": "2026-12-23T10:19:00+09:00",
+   "date_label": "26.12.23",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "중소벤처기업부는 2026년 하반기 공무원 특별성과 및 적극행정 우수사례로 25건을 선정했다. **특별성과 최우수상은 코스닥 상장폐지 기준에 이익 요건을 추가하고 회복기간을 최대 360일로 연장하는 개편을 이끈 김정훈 서기관이 수상했다.** 이를 통해 건실한 기업의 퇴출을 막고 약 400개 기업이 합리적인 기준으로 심사받게 됐다.",
+   "reason": "코스닥 상폐 기준 개편 및 회복기간 연장 내용 포함",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "51983d81c2c4",
+   "title": "상장사 살생부 손본 거래소…퇴출 칼날 피할 3개월 더 준다",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03444006645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "reporter": "권오석",
+   "pub_date": "2026-12-23T10:58:00+09:00",
+   "date_label": "26.12.23",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**한국거래소가 시가총액이나 주가 미달로 상장폐지 위기에 몰린 기업의 개선기간과 관리종목 해제 기준을 정비하는 상장규정 시행세칙 개정안을 예고했다.** 코스닥 시장은 이의신청 시 120매매거래일의 개선기간을 부여하고 시작일에 거래정지를 해제하도록 했다. 아울러 사업보고서 제출 시차로 인한 퇴출을 막기 위해 3개월의 상장폐지 유예 근거도 신설했다.",
+   "reason": "거래소 상장폐지 제도 개편 및 개선기간 규정",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "4e51836eb1de",
+   "title": "광진실업, 시가총액 미달로 관리종목 지정",
+   "url": "http://www.snmnews.com/news/articleView.html?idxno=579132",
+   "press": "철강금속신문",
+   "reporter": "엄재성",
+   "pub_date": "2026-12-23T13:30:00+09:00",
+   "date_label": "26.12.23",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "한국거래소 코스닥시장본부는 시가총액 미달을 사유로 광진실업 보통주를 12월 23일부터 관리종목으로 지정했다. **거래소는 2026년 10월 2일 자 가처분 소송 인용 결정에 따라 기업과 투자자의 불확실성을 고려해 상장폐지 절차를 유예한다고 밝혔다.** 이에 따라 다른 정지 사유가 없으면 관리종목 지정 상태에서도 매매가 계속된다. 90거래일 이내에 기준을 상회하는 상태가 45거래일 이상 유지되면 해제된다.",
+   "reason": "시총 상폐 가처분 인용에 따른 유예 사례",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 2
+  },
+  {
+   "id": "009ef40df3fe",
+   "title": "상장 유지 기로 놓인 대양금속..71억원 규모 채권가압류 결정",
+   "url": "https://kpenews.com/View.aspx?No=4371805",
+   "press": "한국정경신문",
+   "reporter": "박준수",
+   "pub_date": "2026-12-23T14:54:00+09:00",
+   "date_label": "26.12.23",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**상장적격성 실질심사로 거래가 중단된 대양금속이 대전지방법원 홍성지원으로부터 71억 원 규모의 채권가압류 결정문을 송달받았다.** 원탑대부는 전환사채권을 근거로 가압류를 신청했다. 공시의무 위반에 따른 누적 벌점으로 심사를 받게 된 대양금속은 개선계획서를 제출했으며, 한국거래소는 내년 1월 8일까지 기업심사위원회에서 거래재개나 개선기간 부여, 상장폐지 여부를 결정한다.",
+   "reason": "코스닥 실질심사 중 채권가압류 및 기심위",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  }
+ ],
+ "excluded": [
+  {
+   "title": "경동나비엔·세라젬·한화·효성⋯끊이지 않는 중소기업 기술 유용·탈취 논란",
+   "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603217",
+   "press": "엠투데이",
+   "pub_date": "2026-12-23T17:32:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 기술유용 사례 나열 및 통계 해설",
+   "section": "industry"
+  },
+  {
+   "title": "[데일리토픽] 한화오션, FLNG 도면 유출 의혹에 \"자료 받은 사실 없어\"",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=270855",
+   "press": "현대경제신문",
+   "pub_date": "2026-12-23T10:18:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 및 단순 단신",
+   "section": "industry"
+  },
+  {
+   "title": "전 직장 자료 빼돌린 혐의 ··· 광고대행사 직원 재판행",
+   "url": "https://www.naeil.com/news/read/608438?ref=naver",
+   "press": "",
+   "pub_date": "2026-12-23T09:12:00+09:00",
+   "stage": "2차",
+   "reason": "본문 미확보 및 내용 부족",
+   "section": "industry"
+  },
+  {
+   "title": "SD바이오, 아스타 인수 계약 깨고 240억 돌려달라면서 이사진 교체 요구…왜?",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02633846645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub_date": "2026-12-24T08:03:00+09:00",
+   "stage": "2차",
+   "reason": "개별 M&A 계약 해제 및 분쟁 기사",
+   "section": "industry"
+  },
+  {
+   "title": "FLNG 시장 재도전 나선 한화오션… 삼성重 기술유출 의혹에 압수수색",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733962",
+   "press": "THE Biz(더비즈)",
+   "pub_date": "2026-12-23T10:40:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도",
+   "section": "industry"
+  },
+  {
+   "title": "[이슈] 티오더, KT와 기술 탈취 분쟁 '고통 극대'",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822923",
+   "press": "오늘경제",
+   "pub_date": "2026-12-23T15:36:00+09:00",
+   "stage": "2차",
+   "reason": "비상장사 분쟁 및 행사 축사 내용",
+   "section": "industry"
+  },
+  {
+   "title": "'손해배상 청구액만 5천억' 대웅vs메디, 2심 결과는?",
+   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196843",
+   "press": "위키리크스한국",
+   "pub_date": "2026-12-23T15:44:00+09:00",
+   "stage": "2차",
+   "reason": "제약사 민사 손해배상 소송",
+   "section": "industry"
+  },
+  {
+   "title": "[상장사 경고등] [에스아이리소스] 집안 싸움에 상폐 위기 '직면'",
+   "url": "https://news.dealsitetv.com/articles/179319",
+   "press": "",
+   "pub_date": "2026-12-23T08:32:00+09:00",
+   "stage": "2차",
+   "reason": "내용 부족",
+   "section": "industry"
+  },
+  {
+   "title": "장기투자에 稅혜택 추진…코스닥 퇴출요건도 정비",
+   "url": "https://www.sedaily.com/article/20130199?ref=naver",
+   "press": "서울경제",
+   "pub_date": "2026-12-23T13:12:00+09:00",
+   "stage": "2차",
+   "reason": "종합 경제정책 요약 모음 기사",
+   "section": "industry"
+  },
+  {
+   "title": "애프터마켓 판 커졌는데…올빼미 공시·야간 대응은 숙제",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230120&t=NN",
+   "press": "한국경제TV",
+   "pub_date": "2026-12-23T15:28:00+09:00",
+   "stage": "2차",
+   "reason": "야간 거래소 운영 및 공시 제도 기사",
+   "section": "industry"
+  },
+  {
+   "title": "이베스트스팩6호, 합병 상장 예비심사 미제출 시 관리종목 지정 우려 예고",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307842",
+   "press": "톱스타뉴스",
+   "pub_date": "2026-12-23T16:10:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(411자)",
+   "section": "industry"
+  },
+  {
+   "title": "'17년 도피' 사기범도 잡혔다…경찰, 中·동남아서 100명 송환",
+   "url": "https://www.kbsm.net/news/view.php?idx=547232",
+   "press": "경북신문",
+   "pub_date": "2026-12-23T16:06:00+09:00",
+   "stage": "2차",
+   "reason": "단순 도피 사범 송환 사건 단신",
+   "section": "industry"
+  },
+  {
+   "title": "경쟁사에 칼 빼들던 한화오션도 압수수색 … 기술유출 논란에 얼룩진 K조선",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350122.html",
+   "press": "뉴데일리",
+   "pub_date": "2026-12-23T11:02:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도(대표 기사 선정)",
+   "section": "industry"
+  },
+  {
+   "title": "한화솔루션·한화오션 기술유출 의혹, 법조계가 본 쟁점은",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308394",
+   "press": "파이낸셜포스트",
+   "pub_date": "2026-12-23T13:32:00+09:00",
+   "stage": "2차",
+   "reason": "기술유출 법률 쟁점 칼럼성 해설",
+   "section": "industry"
+  },
+  {
+   "title": "﻿KB국민은행, 직원 배임으로 36억원 금융사고…2년 3개월간 미적발",
+   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633424",
+   "press": "메디컬투데이",
+   "pub_date": "2026-12-23T15:44:00+09:00",
+   "stage": "2차",
+   "reason": "은행 직원 개인 배임 사고",
+   "section": "industry"
+  },
+  {
+   "title": "“삼성중공업→한화오션 이직 뒤엔 ‘기술 유출’ 있었나”⋯중수청 칼끝에 얼어붙은 조선업계",
+   "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603200",
+   "press": "엠투데이",
+   "pub_date": "2026-12-23T11:12:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도(대표 기사 선정)",
+   "section": "industry"
+  },
+  {
+   "title": "兆단위 FLNG 수주 경쟁 이면…K조선 기술보호 딜레마",
+   "url": "https://www.etoday.co.kr/news/view/2664590",
+   "press": "이투데이",
+   "pub_date": "2026-12-23T14:52:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도(대표 기사 선정)",
+   "section": "industry"
+  },
+  {
+   "title": "엔켐, 지분 1%대 최대주주가 밀어붙인 6000억 우회상장… 청구서는 소액주주에게",
+   "url": "https://www.ekn.kr/web/view.php?key=20261223028067140",
+   "press": "에너지경제신문",
+   "pub_date": "2026-12-23T10:46:00+09:00",
+   "stage": "2차",
+   "reason": "해외 자회사 우회상장 논란 및 나스닥 상폐",
+   "section": "industry"
+  },
+  {
+   "title": "GS건설 허윤홍 등 전·현직 대표 6명 배임 혐의 고발…자회사 파산 갈등 격화",
+   "url": "https://www.hani.co.kr/arti/society/society_general/1293410.html",
+   "press": "한겨레",
+   "pub_date": "2026-12-23T18:48:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 그룹 및 자회사 공사비 배임 분쟁",
+   "section": "industry"
+  },
+  {
+   "title": "[2026 IPO 성적표③] 삼성증권 '4위→1위' 왕좌 탈환⋯한투·대신 막판 뒷심",
+   "url": "http://www.inews24.com/view/9991427",
+   "press": "아이뉴스24",
+   "pub_date": "2026-12-23T16:08:00+09:00",
+   "stage": "2차",
+   "reason": "증권사별 IPO 주관 실적 분석 기획 기사",
+   "section": "industry"
+  },
+  {
+   "title": "거래소 차기 이사장에 증권사 CEO 출신 거론···관료 관행 바뀌나",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=646637",
+   "press": "서울파이낸스",
+   "pub_date": "2026-12-23T15:26:00+09:00",
+   "stage": "2차",
+   "reason": "단순 거래소 인사 하마평 기사",
+   "section": "industry"
+  },
+  {
+   "title": "중수청·경찰, 한화 계열사 잇단 압수수색",
+   "url": "https://www.naeil.com/news/read/613450?ref=naver",
+   "press": "내일신문",
+   "pub_date": "2026-12-23T10:54:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도(한화 계열사 압수수색)",
+   "section": "industry"
+  },
+  {
+   "title": "한화 계열사 동시 압수수색···오션·솔루션 '기술 유출·탈취' 전면 부인",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=270880",
+   "press": "현대경제신문",
+   "pub_date": "2026-12-23T14:46:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도(한화 계열사 압수수색)",
+   "section": "industry"
+  },
+  {
+   "title": "수주 훈풍 한화오션, 삼성重 출신 직원 기술유출 의혹 관련 압색에 난색",
+   "url": "https://news.tf.co.kr/read/economy/2404674.htm",
+   "press": "더팩트",
+   "pub_date": "2026-12-23T11:02:00+09:00",
+   "stage": "2차",
+   "reason": "동일 사안 중복 보도(한화오션 압수수색)",
+   "section": "industry"
+  },
+  {
+   "title": "[공시] 남양유업, 전직 임직원 211억원 규모 횡령·배임 2심 판결 공시",
+   "url": "https://www.thebigdata.co.kr/view.php?ud=202612231839277703d0a8833aad_23",
+   "press": "빅데이터뉴스",
+   "pub_date": "2026-12-23T18:54:00+09:00",
+   "stage": "2차",
+   "reason": "중견기업 전직 임직원 횡령 판결 단신",
+   "section": "industry"
+  },
+  {
+   "title": "[2027 경제정책] 정부, 내년 3.9% 성장 전망…내수·주거·AI·증시 새판 짠다",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=158195",
+   "press": "직썰",
+   "pub_date": "2026-12-23T15:00:00+09:00",
+   "stage": "2차",
+   "reason": "정부 종합 경제정책 기사로 관련 내용 미미",
+   "section": "industry"
+  },
+  {
+   "title": "KB국민은행서 36억원 규모 금융사고…직원 업무상 배임",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=332930",
+   "press": "더퍼블릭",
+   "pub_date": "2026-12-23T16:16:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(409자)",
+   "section": "industry"
+  },
+  {
+   "title": "[2027 경제정책] ‘주가 누르기’ 방지 세부 기준 마련…배당소득 분리과세에 ‘주주환원형’ 추가",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=96283",
+   "press": "인더뉴스 인터넷신문",
+   "pub_date": "2026-12-23T09:02:00+09:00",
+   "stage": "2차",
+   "reason": "정부 종합 경제정책 해설 기사로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "삼성중공업, 고부가 선박 넘어 해양·AI로 성장축 확대",
+   "url": "https://www.asiatime.co.kr/article/20261223500103",
+   "press": "아시아타임즈",
+   "pub_date": "2026-12-23T09:58:00+09:00",
+   "stage": "2차",
+   "reason": "조선사 실적 및 사업 전망 중심 기사",
+   "section": "industry"
+  },
+  {
+   "title": "크리스마스·연말 휴장 앞두고 '올빼미 공시' 주의보",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2034735",
+   "press": "매일일보",
+   "pub_date": "2026-12-23T15:00:00+09:00",
+   "stage": "2차",
+   "reason": "연말 올빼미 공시 주의 당부 일반 기획 기사",
+   "section": "industry"
+  },
+  {
+   "title": "경쟁사 도면 유출에 中企 방열 기술 탈취까지…한화오션·솔루션, 동시 압수수색",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103744",
+   "press": "뉴시안",
+   "pub_date": "2026-12-23T16:40:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 기술유출 의혹...한화솔루션·한화오션 동시 압수수색"
+  },
+  {
+   "title": "허성무 의원, 기술탈취 최대 10배 배상·100억원 제재 추진",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612230234",
+   "press": "서울경제TV",
+   "pub_date": "2026-12-23T23:26:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 산업기술 유출 징벌적 손해배상 10배·벌금 100억원으로 강화 추진"
+  },
+  {
+   "title": "65년 만에 부정경쟁방지법 대수술… 영업비밀보호법 따로 만든다",
+   "url": "https://news-s.kr/view.html?id=L261223170253adb0",
+   "press": "뉴스S",
+   "pub_date": "2026-12-23T22:06:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 영업비밀 빼돌리면 매출 6%까지 과징금"
+  },
+  {
+   "title": "일류 삼성중공업 직원 단속 헛점···직원들 , 기술 해외유출 '의혹'",
+   "url": "https://www.the-today.com/news/articleView.html?idxno=95633",
+   "press": "더투데이",
+   "pub_date": "2026-12-23T14:58:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 중수청, 해양플랜트 기술 유출 의혹 강제수사…한화오션 연관성 부인"
+  },
+  {
+   "title": "삼성重 출신 직원 기술 유출 의혹 압색 … 한화오션 \"독보적 기술 보유, 자료 받을 이유 없어\"",
+   "url": "https://view.asiae.co.kr/article/2026122301084424817",
+   "press": "아시아경제",
+   "pub_date": "2026-12-23T08:59:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 중수청, 해양플랜트 기술 유출 의혹 강제수사…한화오션 연관성 부인"
+  },
+  {
+   "title": "중수청, 삼성重 FLNG 기술 해외 유출 가능성 열어두고 수사",
+   "url": "https://view.asiae.co.kr/article/2026122309042954819",
+   "press": "아시아경제",
+   "pub_date": "2026-12-23T10:46:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 중수청, 해양플랜트 기술 유출 의혹 강제수사…한화오션 연관성 부인"
+  },
+  {
+   "title": "핵심 인력 이동에 압수수색…K-조선 기술보안 비상등",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026122314351442034",
+   "press": "뉴스웨이",
+   "pub_date": "2026-12-23T15:04:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 중수청, 해양플랜트 기술 유출 의혹 강제수사…한화오션 연관성 부인"
+  },
+  {
+   "title": "코스닥 상장폐지 기준 개편 이끈 공무원, 중기부 특별성과 최우수상",
+   "url": "https://platum.kr/archives/302003",
+   "press": "플래텀",
+   "pub_date": "2026-12-23T11:08:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 중기부, 코스닥 상폐 기준·온누리상품권 개편 등 행정 우수사례 시상"
+  },
+  {
+   "title": "경찰, '방열제품 기술 탈취' 한화솔루션 압수수색",
+   "url": "https://www.ytn.co.kr/_ln/0115_202612230934557966",
+   "press": "YTN",
+   "pub_date": "2026-12-23T09:34:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 기술유출 의혹...한화솔루션·한화오션 동시 압수수색"
+  },
+  {
+   "title": "기술 보호 강조해 온 한화오션, 경쟁사 설계도면 유출 의혹에 압색",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=521381",
+   "press": "뉴스워커",
+   "pub_date": "2026-12-23T11:28:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 중수청, 해양플랜트 기술 유출 의혹 강제수사…한화오션 연관성 부인"
+  },
+  {
+   "title": "한화오션, 중수청 압수수색 입장 밝혀",
+   "url": "http://www.gnmaeil.com/news/articleView.html?idxno=601568",
+   "press": "경남매일",
+   "pub_date": "2026-12-23T10:50:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 중수청, 해양플랜트 기술 유출 의혹 강제수사…한화오션 연관성 부인"
+  },
+  {
+   "title": "성장성 인정받은 벤처기업도 코스닥 거래정지 100일째…운영자금 어디서",
+   "url": "https://www.newspim.com/news/view/20261223000382",
+   "press": "뉴스핌",
+   "pub_date": "2026-12-23T10:27:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안(대표 기사만 게재): 상장사 살생부 손본 거래소…퇴출 칼날 피할 3개월 더 준다"
+  }
+ ],
+ "removed": []
+}
