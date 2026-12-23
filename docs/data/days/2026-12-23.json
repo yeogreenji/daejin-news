@@ -176,6 +176,29 @@
    "series": null,
    "lang": "ko",
    "cluster_size": 1
+  },
+  {
+   "id": "9de23673d239",
+   "title": "법원이 쥔 명운…상폐 및 새 이사회 향방 '촉각'",
+   "url": "https://news.dealsitetv.com/articles/180225",
+   "press": "딜사이트경제TV",
+   "reporter": "성우창",
+   "pub_date": "2026-12-22T08:30:00+09:00",
+   "date_label": "26.12.22",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**대호에이엘이 8월 5일 서울남부지방법원에 낸 상장폐지 결정 효력정지 가처분은 10월 7일 심문이 끝났지만 두 달이 지나도록 결정이 나오지 않았다.** 상장폐지는 전 대표가 전·현직 임원 4명을 140억원 규모 배임 혐의로 고소해 상장적격성 실질심사 사유가 생긴 데서 비롯됐다. 23일에는 주주들이 낸 이사 5명 직무집행정지 가처분의 첫 심문도 열린다. 감사의견 거절에 따른 거래정지도 이어지고 있다.",
+   "reason": "코스닥 상장폐지 제도 및 승강제 개편",
+   "tags": [],
+   "series": {
+    "name": "경제정책 20",
+    "no": 27
+   },
+   "lang": "ko",
+   "cluster_size": 1
   }
  ],
  "excluded": [
@@ -582,15 +605,6 @@
    "pub_date": "2026-12-22T19:17:00+09:00",
    "stage": "2차",
    "reason": "대기업 조선사 기술유출 압수수색으로 직접 관련성 낮음",
-   "section": "industry"
-  },
-  {
-   "title": "[핀포인트] [대호에이엘] 법원이 쥔 명운…상폐 및 새 이사회 향방 '촉각...",
-   "url": "https://news.dealsitetv.com/articles/180225",
-   "press": "",
-   "pub_date": "2026-12-22T08:32:00+09:00",
-   "stage": "2차",
-   "reason": "본문 내용 부족",
    "section": "industry"
   },
   {
