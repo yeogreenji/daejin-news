@@ -669,9 +669,34 @@
     const rawCc = $("#ccBox").value.trim();
     const nCc = parseRcpt(rawCc).length;
     store.set("mailCc", rawCc);
+    // 실제로 저장됐는지 다시 읽어 확인한다(브라우저가 저장을 막으면 조용히 실패하기 때문)
+    const ok = (store.get("mailTo") || "") === raw && (store.get("mailCc") || "") === rawCc
+      && (store.get("mailSignHtml") || "") === (empty ? "" : box.innerHTML);
+    try { navigator.storage?.persist?.(); } catch { /* 무시 */ }
     $("#signDlg").close();
-    toast(`저장했습니다. 받는 사람 ${n}명, 참조 ${nCc}명, 서명 ${empty ? "없음" : "있음"}.` +
+    toast(!ok ? "이 브라우저가 저장을 막아 설정이 저장되지 않았습니다. ‘설정 파일로 보관’을 써 주세요." :
+      `저장했습니다. 받는 사람 ${n}명, 참조 ${nCc}명, 서명 ${empty ? "없음" : "있음"}.` +
       (lost ? ` 로고 등 그림 ${lost}개는 가져오지 못해 빠졌습니다.` : ""));
+  }
+  // 메일 설정을 내 컴퓨터 파일로 보관·복원(브라우저 저장이 지워졌을 때 대비)
+  function backupSign() {
+    cleanSign($("#signBox"));
+    const data = { v: 1, to: $("#rcptBox").value.trim(), cc: $("#ccBox").value.trim(), sign: $("#signBox").innerHTML };
+    download("대진 모니터링 메일 설정.json", [JSON.stringify(data, null, 1)], "application/json");
+    toast("설정 파일을 내려받았습니다. 설정이 사라지면 ‘설정 파일 불러오기’로 되살릴 수 있습니다.");
+  }
+  function restoreSign(file) {
+    if (!file) return;
+    const fr = new FileReader();
+    fr.onload = () => {
+      try {
+        const d = JSON.parse(fr.result);
+        $("#rcptBox").value = d.to || ""; $("#ccBox").value = d.cc || "";
+        $("#signBox").innerHTML = d.sign || ""; cleanSign($("#signBox"));
+        toast("설정 파일을 불러왔습니다. ‘저장’을 눌러 주세요.");
+      } catch { toast("설정 파일을 읽지 못했습니다."); }
+    };
+    fr.readAsText(file);
   }
 
   function exportEml() {
@@ -838,6 +863,9 @@
     $("#signBtn")?.addEventListener("click", openSign);
     $("#signSave")?.addEventListener("click", saveSign);
     $("#signCancel")?.addEventListener("click", () => $("#signDlg").close());
+    $("#signBackup")?.addEventListener("click", backupSign);
+    $("#signRestore")?.addEventListener("click", () => $("#signFile").click());
+    $("#signFile")?.addEventListener("change", e => { restoreSign(e.target.files[0]); e.target.value = ""; });
     $("#trashBtn").addEventListener("click", () => { state.trash = !state.trash; render(); });
     $("#tokenBtn").addEventListener("click", setupToken);
     setMode("day");
