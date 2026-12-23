@@ -509,7 +509,7 @@
       html += P(`<b>${tag}</b>`); text.push(tag);
       for (const it of items) {
         const sum = (it.summary || "").trim();
-        html += P(`<a href="${esc(it.url)}" style="color:#0563C1;text-decoration:underline">${esc(it.title)}</a> [${esc(it.press)}] – ${esc(it.date_label)}`)
+        html += P(`<b><a href="${esc(it.url)}" style="color:#0563C1;text-decoration:underline;font-weight:bold">${esc(it.title)}</a> [${esc(it.press)}] – ${esc(it.date_label)}</b>`)
           + (sum ? P(mdBold(sum)) : "") + gap;
         text.push(`${it.title} [${it.press}] – ${it.date_label}`);
         if (sum) text.push(sum.replace(/\*\*/g, ""));
