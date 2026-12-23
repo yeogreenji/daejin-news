@@ -59,26 +59,6 @@
  },
  "items": [
   {
-   "id": "6968eb203563",
-   "title": "중기부, 코스닥 상폐 기준·온누리상품권 개편 등 행정 우수사례 시상",
-   "url": "https://www.sedaily.com/article/20130096?ref=naver",
-   "press": "서울경제",
-   "reporter": "",
-   "pub_date": "2026-12-23T10:19:00+09:00",
-   "date_label": "26.12.23",
-   "section": "industry",
-   "subsection": "listing",
-   "importance": 4,
-   "kind": "news",
-   "must_include": false,
-   "summary": "중소벤처기업부는 2026년 하반기 공무원 특별성과 및 적극행정 우수사례로 25건을 선정했다. **특별성과 최우수상은 코스닥 상장폐지 기준에 이익 요건을 추가하고 회복기간을 최대 360일로 연장하는 개편을 이끈 김정훈 서기관이 수상했다.** 이를 통해 건실한 기업의 퇴출을 막고 약 400개 기업이 합리적인 기준으로 심사받게 됐다.",
-   "reason": "코스닥 상폐 기준 개편 및 회복기간 연장 내용 포함",
-   "tags": [],
-   "series": null,
-   "lang": "ko",
-   "cluster_size": 1
-  },
-  {
    "id": "51983d81c2c4",
    "title": "상장사 살생부 손본 거래소…퇴출 칼날 피할 3개월 더 준다",
    "url": "https://www.edaily.co.kr/News/Read?newsId=03444006645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -117,26 +97,6 @@
    "series": null,
    "lang": "ko",
    "cluster_size": 2
-  },
-  {
-   "id": "009ef40df3fe",
-   "title": "상장 유지 기로 놓인 대양금속..71억원 규모 채권가압류 결정",
-   "url": "https://kpenews.com/View.aspx?No=4371805",
-   "press": "한국정경신문",
-   "reporter": "박준수",
-   "pub_date": "2026-12-23T14:54:00+09:00",
-   "date_label": "26.12.23",
-   "section": "industry",
-   "subsection": "listing",
-   "importance": 3,
-   "kind": "news",
-   "must_include": false,
-   "summary": "**상장적격성 실질심사로 거래가 중단된 대양금속이 대전지방법원 홍성지원으로부터 71억 원 규모의 채권가압류 결정문을 송달받았다.** 원탑대부는 전환사채권을 근거로 가압류를 신청했다. 공시의무 위반에 따른 누적 벌점으로 심사를 받게 된 대양금속은 개선계획서를 제출했으며, 한국거래소는 내년 1월 8일까지 기업심사위원회에서 거래재개나 개선기간 부여, 상장폐지 여부를 결정한다.",
-   "reason": "코스닥 실질심사 중 채권가압류 및 기심위",
-   "tags": [],
-   "series": null,
-   "lang": "ko",
-   "cluster_size": 1
   }
  ],
  "excluded": [
@@ -517,6 +477,24 @@
    "section": "industry",
    "stage": "중복",
    "reason": "같은 사안(대표 기사만 게재): 상장사 살생부 손본 거래소…퇴출 칼날 피할 3개월 더 준다"
+  },
+  {
+   "title": "중기부, 코스닥 상폐 기준·온누리상품권 개편 등 행정 우수사례 시상",
+   "url": "https://www.sedaily.com/article/20130096?ref=naver",
+   "press": "서울경제",
+   "pub_date": "2026-12-23T10:19:00+09:00",
+   "section": "industry",
+   "stage": "수동",
+   "reason": "공무원 시상 소식으로 사건과 무관"
+  },
+  {
+   "title": "상장 유지 기로 놓인 대양금속..71억원 규모 채권가압류 결정",
+   "url": "https://kpenews.com/View.aspx?No=4371805",
+   "press": "한국정경신문",
+   "pub_date": "2026-12-23T14:54:00+09:00",
+   "section": "industry",
+   "stage": "수동",
+   "reason": "다른 회사의 채권가압류 분쟁, 실질심사 결정 전"
   }
  ],
  "removed": []
