@@ -208,6 +208,27 @@ _OWN_GENERIC = {"대진첨단소재", "대진", "첨단소재", "유성준", "�
                 "투자자", "주주", "주가", "공시", "이차전지", "배터리", "소재", "결정", "논란", "입장"}
 
 
+def pick_representatives(groups: list[list[str]], records: list[dict], major: list[str]) -> dict[str, str]:
+    """묶음마다 대표 1건만 남기고 나머지 id → 대표 제목. 순서: 주요 매체 순위 → 중요도 → 요약 길이."""
+    by_id = {r["id"]: r for r in records}
+
+    def rank(r: dict):
+        press = (r.get("press") or "").replace(" ", "")
+        pos = next((i for i, m in enumerate(major) if m.replace(" ", "") in press), len(major))
+        return (pos, -int(r.get("importance") or 3), -len(r.get("summary") or ""))
+
+    drop: dict[str, str] = {}
+    for g in groups:
+        members = [by_id[i] for i in g if i in by_id]
+        if len(members) < 2:
+            continue
+        best = min(members, key=rank)
+        for m in members:
+            if m is not best:
+                drop[m["id"]] = best["title"]
+    return drop
+
+
 def cross_day_suspects(records: list[dict], day: str, days: int = 7) -> list[dict]:
     """오늘 후보 중 최근 게재분과 같은 사안으로 의심되는 쌍(코드 판정) → AI가 새 사실 여부로 최종 판단.
     기준(지난 게재분으로 시험해 맞춘 값): 드문 단어 9개 이상 공유, 또는 제목의 드문 단어 2개 이상 + 본문 6개 이상,
@@ -1210,6 +1231,20 @@ def main(argv=None):
                                  "stage": "중복", "reason": "최근 게재분과 같은 사안: " + rep_ids[r["id"]][:60]})
         records = [r for r in records if r["id"] not in rep_ids]
         stats["repeat_dropped"] = len(rep_ids)
+        # 같은 사안을 여러 매체가 쓴 경우: AI가 묶고, 대표 1건은 주요 매체 순으로 코드가 고른다(자사 제외)
+        try:
+            pool = [r for r in records if r["section"] != "own"]
+            grp_drop = pick_representatives(llm.group_events(pool), pool, cfg.get("major_press", []))
+        except Exception as e:   # noqa: BLE001
+            log.error("같은 사안 묶기 실패(건너뜀): %s", e)
+            grp_drop = {}
+        for r in records:
+            if r["id"] in grp_drop:
+                excluded.append({**{k: r[k] for k in ("title", "url", "press", "pub_date", "section")},
+                                 "stage": "중복", "reason": "같은 사안(대표 기사만 게재): " + grp_drop[r["id"]][:60]})
+        records = [r for r in records if r["id"] not in grp_drop]
+        stats["group_dropped"] = len(grp_drop)
+        log.info("같은 사안 묶기: %d건 제외", len(grp_drop))
         same_ids = drop_same_day(records)
         for r in records:
             if r["id"] in same_ids:

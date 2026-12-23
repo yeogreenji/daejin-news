@@ -366,9 +366,9 @@ DEDUPE_GUIDE = """[작업] 중복 점검.
 '이미 게재'는 최근 며칠 동안 사이트에 올라간 기사다. '오늘 후보' 중
 1) 이미 게재된 기사와 같은 발표·같은 사건을 다루는 기사(매체·제목이 달라도 같은 사안이면 중복).
    단, 이미 게재된 기사에 없던 새로운 사실(후속 절차, 판결·결정, 상대방 공식 입장·반론)이 핵심인 기사는 남긴다.
-2) 오늘 후보끼리 같은 발표·같은 사건을 다루는 기사는 1건만 남긴다. 단신과 해설·분석 기사가 같은 사건이면
-   정보가 더 많은 쪽(종합·분석) 1건만 남긴다.
-   같은 사건이라도 서로 다른 쟁점을 다루면 남긴다.
+2) 오늘 후보끼리 같은 발표·같은 사건을 다루는 기사는 매체가 몇 곳이든 대표 1건만 남긴다. 주요 매체(종합일간지·경제지·통신사) 기사를 우선 남기고,
+   주요 매체가 여럿이면 혐의·결정 내용과 당사자 반론이 함께 담긴 쪽을 남긴다.
+   다른 기사에 없는 별개의 사건이 중심인 기사만 따로 남긴다.
 '같은 사안 의심 쌍'은 시스템이 본문 단어가 많이 겹친다고 찾은 쌍이다. 쌍마다 같은 사건인지 반드시 판단한다.
 '전날 게재분과 같은 사안 의심'은 시스템이 최근 게재 기사와 겹친다고 찾은 오늘 후보다. 항목마다 기존 기사와
 같은 발표·같은 사건인지 반드시 판단한다. 같은 사안이면 오늘 후보를 뺀다.
@@ -376,6 +376,49 @@ DEDUPE_GUIDE = """[작업] 중복 점검.
 단신을 넘어선 기획·분석으로 확장된 경우뿐이다.
 회사 및 CEO 섹션(대진첨단소재·유성준·케이이엠텍·에스앤알) 기사는 이 점검 대상이 아니다. 같은 사안이어도 빼지 않는다.
 뺄 쪽은 중요도·정보량이 낮은 기사다. 해당이 없으면 빈 배열."""
+
+
+GROUP_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "groups": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "topic": {"type": "string", "description": "같은 사안을 한 줄로"},
+                    "ids": {"type": "array", "items": {"type": "string"}, "description": "같은 사안을 다룬 기사 id 2개 이상"},
+                },
+                "required": ["topic", "ids"],
+            },
+        }
+    },
+    "required": ["groups"],
+}
+
+GROUP_GUIDE = """[작업] 같은 사안 묶기.
+아래 기사 목록에서 같은 발표·같은 사건·같은 법안·같은 조사 결과를 다룬 기사끼리 묶는다.
+- 매체, 제목 표현, 강조점이 달라도 같은 날의 같은 압수수색·같은 판결·같은 정부 발표·같은 법안 발의·같은 설문조사면 한 묶음이다.
+- 한 기사가 두 사건을 함께 다루면, 다른 기사에 없는 사건이 중심일 때만 따로 둔다.
+- 같은 주제(예: 기술유출)라도 사건·발표가 서로 다르면 묶지 않는다.
+- 2건 이상인 묶음만 적는다. 어느 기사를 남길지는 정하지 않는다(시스템이 고른다)."""
+
+
+def group_events(items: list[dict]) -> list[list[str]]:
+    """같은 사안을 다룬 기사 id 묶음 목록. 대표 기사는 호출한 쪽이 매체 순위로 고른다."""
+    if len(items) < 2:
+        return []
+    user = json.dumps([{"id": r["id"], "title": r["title"], "press": r.get("press", ""),
+                        "lead": (r.get("summary") or "")[:200]} for r in items], ensure_ascii=False)
+    out = call_json("review", GROUP_GUIDE, user, GROUP_SCHEMA, max_tokens=2000)
+    ids = {r["id"] for r in items}
+    groups, used = [], set()
+    for g in out.get("groups", []):
+        g_ids = [i for i in dict.fromkeys(g.get("ids", [])) if i in ids and i not in used]
+        if len(g_ids) >= 2:
+            groups.append(g_ids)
+            used.update(g_ids)
+    return groups
 
 
 def dedupe(today: list[dict], recent: list[dict], pairs: list[tuple[str, str]] | None = None,
