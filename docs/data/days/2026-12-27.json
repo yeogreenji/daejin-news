@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T08:30+09:00",
+ "window": {
+  "from": "2026-12-26T08:30+09:00",
+  "to": "2026-12-27T08:30+09:00"
+ },
+ "cap": 25,
+ "stats": {
+  "raw": 188,
+  "rule_dropped": 3,
+  "snippet_dropped": 56,
+  "web": 0,
+  "collect_sec": 79,
+  "unique": 89,
+  "new": 89,
+  "clusters": 80,
+  "triage_candidates": 80,
+  "own_protected": 0,
+  "triage_sec": 11,
+  "own_rescued": 0,
+  "watch_rescued": 0,
+  "own_promoted": 0,
+  "summary_fixed": 1,
+  "summary_trimmed": 0,
+  "unsupported_removed": 3,
+  "summary_thin_dropped": 0,
+  "ai_sec": 265,
+  "repeat_suspects": 1,
+  "repeat_dropped": 0,
+  "group_dropped": 0,
+  "same_day_dropped": 0,
+  "kept": 0
+ },
+ "ai": {
+  "calls": 12,
+  "ok": 5,
+  "parse_fail": 0,
+  "rate_wait": 0,
+  "quota_day": 0,
+  "errors": [
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류"
+  ],
+  "seconds": 164
+ },
+ "items": [],
+ "excluded": [
+  {
+   "title": "2027년 코스닥 퇴출 룰 바뀐다…장사로 벌든 땅 팔아 벌든 '10억원'이면 생존?-브레이크뉴스",
+   "url": "http://www.breaknews.com/1264187",
+   "press": "브레이크뉴스",
+   "pub_date": "2026-12-26T11:10:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: “어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%"
+  },
+  {
+   "title": "한화오션 압수수색에 FLNG 주목…수조원짜리 '바다 위 LNG 공장' 뭐길래 [헤비급브리핑]",
+   "url": "https://www.ddaily.co.kr/page/view/2026122416370648316",
+   "press": "디지털데일리",
+   "pub_date": "2026-12-27T07:00:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 중수청, 해양플랜트 기술 유출 의혹 강제수사…한화오션 연관성 부인"
+  }
+ ],
+ "removed": []
+}
