@@ -70,26 +70,6 @@
    "cluster_size": 1
   },
   {
-   "id": "a848d2226c12",
-   "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
-   "url": "https://www.mk.co.kr/article/12243088",
-   "press": "매일경제",
-   "reporter": "",
-   "pub_date": "2026-12-26T06:36:00+09:00",
-   "date_label": "26.12.26",
-   "section": "industry",
-   "subsection": "listing",
-   "importance": 4,
-   "kind": "news",
-   "must_include": false,
-   "summary": "**금융당국이 시가총액 300억원 상장폐지 기준 적용 시점을 상장규정 개정을 통해 2028년 1월로 1년 늦췄다.** 또한 세전 계속사업이익 10억원 이상 기업은 시총 미달에 따른 관리종목 지정에서 제외된다. 시총 회복기간도 90거래일에서 120거래일로 연장됐다. 정부의 코스닥 승강제 도입 일정 역시 거듭 지연되는 가운데 부실기업 신속 퇴출 정책도 속도 조절에 들어갔다.",
-   "reason": "코스닥 상폐 요건 적용 시점 유예 보도",
-   "tags": [],
-   "series": null,
-   "lang": "ko",
-   "cluster_size": 1
-  },
-  {
    "id": "6b81c597142f",
    "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
    "url": "https://www.donga.com/news/Society/article/all/20261225/135266393/1",
@@ -104,26 +84,6 @@
    "must_include": false,
    "summary": "서울중앙지방공소청은 삼성전자 자회사의 반도체 웨이퍼이송장치(OHT) 설계 자료와 공장 레일 배치도를 빼돌린 혐의 등으로 모 업체 대표 김모 변호사 등을 구속기소했다. **공소청은 김 씨 등이 삼성전자 자회사 전직 직원 및 옛 협력사로부터 넘겨받은 기술로 장비를 제작해 납품 협력사 등록 및 89억 원의 투자를 유치한 것으로 보고 있다.** 김 변호사 측은 기술 유출 사실을 보고받거나 관여한 적이 없다는 입장이다.",
    "reason": "반도체 장비 핵심기술 및 도면 유출 기소",
-   "tags": [],
-   "series": null,
-   "lang": "ko",
-   "cluster_size": 1
-  },
-  {
-   "id": "f3f4e58e1b1e",
-   "title": "[단독] 약사회장 \"2순위 업체로 해라\"…없던 조건 붙이자 1순위 \"포기\"",
-   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590140.html",
-   "press": "TV조선",
-   "reporter": "",
-   "pub_date": "2026-12-25T21:32:00+09:00",
-   "date_label": "26.12.25",
-   "section": "industry",
-   "subsection": "crime",
-   "importance": 3,
-   "kind": "news",
-   "must_include": false,
-   "summary": "**대한약사회장이 처방 조제 빅데이터 공급 사업자 선정 입찰에 부당하게 개입해 2순위 업체와 계약을 지시했다는 주장이 나왔다.** 전 약학정보원장은 이를 반대하다 해임됐으며 배임 소지가 있다고 맞섰고 약사회장은 일방적 주장이라 반박했다.",
-   "reason": "대한약사회장 빅데이터 사업 입찰 개입 및 배임 주장",
    "tags": [],
    "series": null,
    "lang": "ko",
@@ -265,6 +225,24 @@
    "section": "industry",
    "stage": "중복",
    "reason": "같은 사안: 삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소"
+  },
+  {
+   "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
+   "url": "https://www.mk.co.kr/article/12243088",
+   "press": "매일경제",
+   "pub_date": "2026-12-26T06:36:00+09:00",
+   "section": "industry",
+   "stage": "수동",
+   "reason": "증시 수익률 기사, 상폐 기준 내용은 12.23~24에 나간 사안의 반복"
+  },
+  {
+   "title": "[단독] 약사회장 \"2순위 업체로 해라\"…없던 조건 붙이자 1순위 \"포기\"",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590140.html",
+   "press": "TV조선",
+   "pub_date": "2026-12-25T21:32:00+09:00",
+   "section": "industry",
+   "stage": "수동",
+   "reason": "협회 입찰 분쟁으로 사건과 무관"
   }
  ],
  "removed": []

@@ -71,26 +71,6 @@
    "series": null,
    "lang": "ko",
    "cluster_size": 1
-  },
-  {
-   "id": "52d3ead686c2",
-   "title": "[주간 산업 나침반] 현대차·LG 등 재계 연말 기부 행렬...한화오션 압수수색·KGM 렉스턴 PHEV 공개",
-   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573294",
-   "press": "중앙이코노미뉴스",
-   "reporter": "송태원",
-   "pub_date": "2026-12-27T09:00:00+09:00",
-   "date_label": "26.12.27",
-   "section": "industry",
-   "subsection": "tech_leak",
-   "importance": 4,
-   "kind": "news",
-   "must_include": false,
-   "summary": "**서울지방중대범죄수사청 첨단수사국은 부정경쟁방지법과 산업기술보호법 위반 혐의로 한화오션 본사와 사무실 등을 압수수색했다.** 이번 사건은 삼성중공업 출신 직원이 국가핵심기술에 해당하는 부유식 액화천연가스 생산설비 설계도면을 유출했는지 들여다보는 수사다. 한화오션은 해당 직원들로부터 기술자료를 전달받은 사실이 없다고 선을 그었다.",
-   "reason": "조선업계 기술유출 수사 및 압수수색 관련 업계 사례",
-   "tags": [],
-   "series": null,
-   "lang": "ko",
-   "cluster_size": 1
   }
  ],
  "excluded": [
@@ -228,6 +208,15 @@
    "stage": "2차",
    "reason": "바이오 기술특례 상장사 실적 및 제도 일반 기획 기사",
    "section": "industry"
+  },
+  {
+   "title": "[주간 산업 나침반] 현대차·LG 등 재계 연말 기부 행렬...한화오션 압수수색·KGM 렉스턴 PHEV 공개",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573294",
+   "press": "중앙이코노미뉴스",
+   "pub_date": "2026-12-27T09:00:00+09:00",
+   "section": "industry",
+   "stage": "수동",
+   "reason": "여러 소식 모음 기사, 한화오션 압수수색은 12.23에 나간 사안"
   }
  ],
  "removed": []
