@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T08:30+09:00",
+ "window": {
+  "from": "2026-12-27T08:30+09:00",
+  "to": "2026-12-28T08:30+09:00"
+ },
+ "cap": 25,
+ "stats": {
+  "raw": 379,
+  "rule_dropped": 7,
+  "snippet_dropped": 96,
+  "web": 0,
+  "collect_sec": 69,
+  "unique": 173,
+  "new": 173,
+  "clusters": 156,
+  "triage_candidates": 156,
+  "own_protected": 0,
+  "triage_sec": 26,
+  "own_rescued": 0,
+  "watch_rescued": 0,
+  "own_promoted": 0,
+  "summary_fixed": 1,
+  "summary_trimmed": 0,
+  "unsupported_removed": 0,
+  "summary_thin_dropped": 0,
+  "ai_sec": 160,
+  "repeat_suspects": 1,
+  "repeat_dropped": 0,
+  "group_dropped": 0,
+  "same_day_dropped": 0,
+  "kept": 2
+ },
+ "ai": {
+  "calls": 18,
+  "ok": 9,
+  "parse_fail": 0,
+  "rate_wait": 0,
+  "quota_day": 0,
+  "errors": [
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "503 서버 오류",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti"
+  ],
+  "seconds": 288
+ },
+ "items": [
+  {
+   "id": "3c1d39c5a6a5",
+   "title": "상폐 유예됐지만 ‘생존 험로’…주가 최대 11배 올라야",
+   "url": "https://www.sedaily.com/article/20131359?ref=naver",
+   "press": "서울경제",
+   "reporter": "",
+   "pub_date": "2026-12-27T17:40:00+09:00",
+   "date_label": "26.12.27",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "한국거래소의 상장폐지 규정 완화로 상폐 절차가 유예된 상장사 8곳 중 5곳이 시가총액과 이익 기준을 동시에 밑돌며 생존 우려가 커지고 있다. **거래소는 내년 1월 1일부터 시총이 미달하더라도 세전이익 기준을 충족하면 상장폐지 대상에서 제외하기로 했다.** 유예된 8개사는 내년 1월 4일 거래가 재개될 예정이지만, 에이에프더블류 등 5개사는 동전주 퇴출 위험과 세전적자가 겹쳐 상장 유지가 불투명하다.",
+   "reason": "상장폐지 규정 개편 및 거래재개 사례 분석",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "52d3ead686c2",
+   "title": "[주간 산업 나침반] 현대차·LG 등 재계 연말 기부 행렬...한화오션 압수수색·KGM 렉스턴 PHEV 공개",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573294",
+   "press": "중앙이코노미뉴스",
+   "reporter": "송태원",
+   "pub_date": "2026-12-27T09:00:00+09:00",
+   "date_label": "26.12.27",
+   "section": "industry",
+   "subsection": "tech_leak",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**서울지방중대범죄수사청 첨단수사국은 부정경쟁방지법과 산업기술보호법 위반 혐의로 한화오션 본사와 사무실 등을 압수수색했다.** 이번 사건은 삼성중공업 출신 직원이 국가핵심기술에 해당하는 부유식 액화천연가스 생산설비 설계도면을 유출했는지 들여다보는 수사다. 한화오션은 해당 직원들로부터 기술자료를 전달받은 사실이 없다고 선을 그었다.",
+   "reason": "조선업계 기술유출 수사 및 압수수색 관련 업계 사례",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[엘앤에프 리스크] 허제홍 체제 1년, 공급계약 감액·지연공시… LFP 증설도 순연",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088688",
+   "press": "뉴스클레임",
+   "pub_date": "2026-12-28T07:14:00+09:00",
+   "stage": "2차",
+   "reason": "개별 상장사 경영 이슈 및 엄격기준 미충족",
+   "section": "industry"
+  },
+  {
+   "title": "[개장 전 주요 공시] 삼성물산·IPARK현대산업개발·SK스퀘어·자이에스앤디 등",
+   "url": "https://www.g-enews.com/view.php?ud=202612280808016535923c501012_1",
+   "press": "글로벌이코노믹",
+   "pub_date": "2026-12-28T08:22:00+09:00",
+   "stage": "2차",
+   "reason": "단순 공시 모음 기사로 핵심 요건 미충족",
+   "section": "industry"
+  },
+  {
+   "title": "K-디스커버리, 스타트업 기술 방패 될까 [바른 컴플라이언스리포트]",
+   "url": "https://www.mk.co.kr/article/12243509",
+   "press": "매일경제",
+   "pub_date": "2026-12-28T07:01:00+09:00",
+   "stage": "2차",
+   "reason": "변호사 기고문 및 제도 해설로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "회사 대출금으로 개인 빚 갚은 건설업자 실형",
+   "url": "https://www.kmib.co.kr/article/20261227500038",
+   "press": "국민일보",
+   "pub_date": "2026-12-27T09:47:00+09:00",
+   "stage": "2차",
+   "reason": "비상장 개인 건설사 사건으로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "회사 명의로 대출받아 개인 채무 갚은 대표 실형",
+   "url": "https://www.busan.com/view/busan/view.php?code=2026122709105507698",
+   "press": "부산일보",
+   "pub_date": "2026-12-27T15:08:00+09:00",
+   "stage": "2차",
+   "reason": "비상장 개인 건설사 사건으로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "107번 울린 경보…증시 브레이크 손본다",
+   "url": "https://www.todayeconomic.com/news/article.html?no=33448",
+   "press": "투데이E코노믹, 투데이이코노믹",
+   "pub_date": "2026-12-27T16:06:00+09:00",
+   "stage": "2차",
+   "reason": "정부 종합 경제정책 기사로 본문 일부분",
+   "section": "industry"
+  },
+  {
+   "title": "한화그룹, 계열사 잇단 수사에 공정위 조사까지",
+   "url": "http://www.newsbrite.net/news/articleView.html?idxno=202316",
+   "press": "뉴스브라이트",
+   "pub_date": "2026-12-27T08:56:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 그룹 지배구조 및 공정위 조사",
+   "section": "industry"
+  },
+  {
+   "title": "[코스닥 30년④] 벤처 육성 따로, 시장 관리 따로…코스닥 독립론 재부상",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035054",
+   "press": "매일일보",
+   "pub_date": "2026-12-27T12:00:00+09:00",
+   "stage": "2차",
+   "reason": "코스닥 운영 독립론 기획으로 기준 미달",
+   "section": "industry"
+  },
+  {
+   "title": "한국 밸류업, 日과 닮았다? 조목조목 반박한 도쿄증권거래소",
+   "url": "https://www.mk.co.kr/article/12243568",
+   "press": "매일경제",
+   "pub_date": "2026-12-27T15:44:00+09:00",
+   "stage": "2차",
+   "reason": "해외 거래소 인터뷰로 회사 상황과 무관",
+   "section": "industry"
+  },
+  {
+   "title": "[전일 주요공시] 삼성물산ㆍLIG디펜스앤에어로스페이스ㆍGS건설 등",
+   "url": "https://www.etoday.co.kr/news/view/2665524",
+   "press": "이투데이",
+   "pub_date": "2026-12-28T07:02:00+09:00",
+   "stage": "2차",
+   "reason": "단순 공시 나열 모음 기사",
+   "section": "industry"
+  },
+  {
+   "title": "회삿돈으로 개인 빚 갚고, 회사 건물까지 담보로… 펜션 개발업자 실형",
+   "url": "https://www.chosun.com/national/regional/2026/12/27/IMO4I6MZ35HBLICC63AE4JV2XA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "press": "조선일보",
+   "pub_date": "2026-12-27T12:07:00+09:00",
+   "stage": "2차",
+   "reason": "상장사 무관 일반 개인 횡령 사건",
+   "section": "industry"
+  },
+  {
+   "title": "회삿돈으로 개인 빚 갚은 개발업자…징역형 선고",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/27/2026122790020.html",
+   "press": "TV조선",
+   "pub_date": "2026-12-27T12:44:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(289자)",
+   "section": "industry"
+  },
+  {
+   "title": "회사 대출금으로 개인 빚 갚은 50대…징역 2년6개월 선고",
+   "url": "https://www.dailian.co.kr/news/view/1732333/?sc=Naver",
+   "press": "데일리안",
+   "pub_date": "2026-12-27T15:23:00+09:00",
+   "stage": "2차",
+   "reason": "대기업·중소기업 오너가 아닌 일반인 횡령",
+   "section": "industry"
+  },
+  {
+   "title": "회사 대출금으로 개인 빚 갚고 11억 근저당… 건설업체 대표 실형",
+   "url": "https://www.segye.com/newsView/20261227503303?OutUrl=naver",
+   "press": "세계일보",
+   "pub_date": "2026-12-27T10:54:00+09:00",
+   "stage": "2차",
+   "reason": "중소 건설업체 대표 횡령·배임 사건으로 관련성 낮음",
+   "section": "industry"
+  },
+  {
+   "title": "기술로 상장, 실적으로 생존...시험대 오른 바이오 기술특례 [2026 제약바...",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026122409250447845",
+   "press": "뉴스웨이",
+   "pub_date": "2026-12-28T07:14:00+09:00",
+   "stage": "2차",
+   "reason": "바이오 기술특례 상장사 실적 및 제도 일반 기획 기사",
+   "section": "industry"
+  }
+ ],
+ "removed": []
+}
