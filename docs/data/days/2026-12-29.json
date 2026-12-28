@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T08:30+09:00",
+ "window": {
+  "from": "2026-12-28T08:30+09:00",
+  "to": "2026-12-29T08:30+09:00"
+ },
+ "cap": 25,
+ "stats": {
+  "raw": 766,
+  "rule_dropped": 63,
+  "snippet_dropped": 206,
+  "web": 0,
+  "collect_sec": 77,
+  "unique": 320,
+  "new": 320,
+  "clusters": 295,
+  "triage_candidates": 167,
+  "own_protected": 0,
+  "triage_sec": 22,
+  "own_rescued": 0,
+  "watch_rescued": 0,
+  "own_promoted": 0,
+  "summary_fixed": 1,
+  "summary_trimmed": 0,
+  "unsupported_removed": 2,
+  "summary_thin_dropped": 0,
+  "ai_sec": 100,
+  "repeat_suspects": 2,
+  "repeat_dropped": 0,
+  "group_dropped": 0,
+  "same_day_dropped": 0,
+  "kept": 4
+ },
+ "ai": {
+  "calls": 15,
+  "ok": 14,
+  "parse_fail": 0,
+  "rate_wait": 0,
+  "quota_day": 0,
+  "errors": [
+   "503 서버 오류"
+  ],
+  "seconds": 188
+ },
+ "items": [
+  {
+   "id": "3a1601903dec",
+   "title": "이렘, 시가총액 미달로 관리종목 지정",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311983",
+   "press": "톱스타뉴스",
+   "reporter": "황선용",
+   "pub_date": "2026-12-28T17:22:00+09:00",
+   "date_label": "26.12.28",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "한국거래소 코스닥시장본부는 이렘 보통주를 시가총액 미달을 사유로 12월 29일 관리종목으로 지정한다고 공시했다. **거래소는 시가총액 기준 상장폐지에 대한 가처분 소송 인용 결정에 따라 기업과 투자자의 불확실성을 고려해 상장폐지 절차를 유예한다고 밝혔다.** 다른 정지 사유가 없는 경우 이렘 보통주는 시장에서 계속 거래가 가능하다.",
+   "reason": "시총 미달 관리종목 및 상폐 유예",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 2
+  },
+  {
+   "id": "394136944982",
+   "title": "코퍼스코리아, 상장폐지 여부 심사로 주권매매거래정지 기간 변경",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311997",
+   "press": "톱스타뉴스",
+   "reporter": "이수민",
+   "pub_date": "2026-12-28T17:50:00+09:00",
+   "date_label": "26.12.28",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "한국거래소는 코퍼스코리아를 상장적격성 실질심사 대상으로 결정하고 주권매매거래정지 기간을 수정했다. **당초 상장적격성 실질심사 대상 여부 결정일까지였던 거래정지 기간은 상장폐지 사유 해당 여부 결정일까지로 변경됐다.** 이에 따라 상장폐지 사유 해당 여부가 최종 결정되기 전까지 코퍼스코리아 보통주의 주권 매매거래 정지는 계속 유지된다.",
+   "reason": "코스닥 상장사 실질심사 및 거래정지 연장",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "a1b9a3efd245",
+   "title": "중수청, ‘258억 분식회계’ 한주에이알티 압수수색…창업주 일가 정조준?",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=333420",
+   "press": "더퍼블릭",
+   "reporter": "최얼·홍찬영",
+   "pub_date": "2026-12-28T15:56:00+09:00",
+   "date_label": "26.12.28",
+   "section": "industry",
+   "subsection": "crime",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**중대범죄수사청이 258억 원대 분식회계 혐의를 받는 코스닥 상장사 한주에이알티 본사와 창업주 일가 자택을 압수수색했다.** 회사는 매출 과대계상 및 외부감사 방해 혐의로 고발됐으며, 지난 10월 전직 임원 배임 고소로 매매거래가 정지됐다. 거래소는 1월 11일까지 심의를 거쳐 상장유지나 상폐, 개선기간 부여를 결정한다.",
+   "reason": "코스닥 상장사 분식회계 압수수색 및 실질심사",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "ae685676d570",
+   "title": "KH그룹 주가조작·횡령, 두건 모두 무죄... 검찰에 잇달아 제동 건 법원",
+   "url": "https://biz.chosun.com/stock/stock_general/2026/12/28/XRBWRKMJPJBPXPFHWMY4HWTF2I/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "press": "조선비즈",
+   "reporter": "",
+   "pub_date": "2026-12-28T14:39:00+09:00",
+   "date_label": "26.12.28",
+   "section": "industry",
+   "subsection": "crime",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "서울고등법원은 자본시장법 위반 혐의로 기소된 KH필룩스 대표와 고위 임원 3명에게 무죄를 선고했으며, 검찰의 상고 포기로 판결이 최종 확정됐다. **앞서 KH그룹 계열사 전직 대표와 임원 역시 횡령 혐의에서 무죄 처분을 받았다.**",
+   "reason": "상장사 임원 횡령 무죄 확정 및 사법 리스크",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 2
+  }
+ ],
+ "excluded": [
+  {
+   "title": "(2026 증시 결산)거품은 꺼지고 개혁은 남았다",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1325511&inflow=N",
+   "press": "뉴스토마토",
+   "pub_date": "2026-12-28T14:34:00+09:00",
+   "stage": "2차",
+   "reason": "증시 결산 및 종합 제도 시황 기사",
+   "section": "industry"
+  },
+  {
+   "title": "[상장사 경고등] [에스아이리소스] 적자지속에 바닥난 현금…CB상환·수...",
+   "url": "https://news.dealsitetv.com/articles/179321",
+   "press": "",
+   "pub_date": "2026-12-28T08:32:00+09:00",
+   "stage": "2차",
+   "reason": "본문 미확보 및 내용 부족",
+   "section": "industry"
+  },
+  {
+   "title": "[더벨]메타랩스, CB 즉시상환 '고리' 끊었다…시총 회복 '과제'",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612240810561620106553",
+   "press": "더벨",
+   "pub_date": "2026-12-28T11:02:00+09:00",
+   "stage": "2차",
+   "reason": "단순 CB 상환 및 내용 부족",
+   "section": "industry"
+  },
+  {
+   "title": "해외시장 복귀 나선 이오플로우…미국 대법원 변수",
+   "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172744&ref=naverpc",
+   "press": "메디칼타임즈",
+   "pub_date": "2026-12-28T12:06:00+09:00",
+   "stage": "2차",
+   "reason": "미국 민사소송 및 제소기간 쟁점 기사",
+   "section": "industry"
+  },
+  {
+   "title": "알펜시아·삼부토건 쥐고 다시 출발선 선 KH그룹, 재도약 '채비'",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726148",
+   "press": "뉴스프리존",
+   "pub_date": "2026-12-28T08:54:00+09:00",
+   "stage": "2차",
+   "reason": "회생 및 개발사업 중심, 실질심사 비중 미미",
+   "section": "industry"
+  },
+  {
+   "title": "코로나19 특수 사라진 체외진단 업계, 다각화 안간힘에도 7곳 중 5곳 적자",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=306931",
+   "press": "와이드경제",
+   "pub_date": "2026-12-28T09:44:00+09:00",
+   "stage": "2차",
+   "reason": "체외진단 업계 실적 기획, 실질심사 단락 미미",
+   "section": "industry"
+  },
+  {
+   "title": "[더벨][유증&디테일] 판타지오, 상폐 규제권 격차 벌리기 실패…벌점 리...",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231530098120106188",
+   "press": "더벨",
+   "pub_date": "2026-12-28T11:02:00+09:00",
+   "stage": "2차",
+   "reason": "본문 미확보 및 단순 벌점 가능성 언급 단신",
+   "section": "industry"
+  },
+  {
+   "title": "LG CNS 뚫고, 삼성전자 터는 ‘협력사 해킹’",
+   "url": "https://www.naeil.com/news/read/613853?ref=naver",
+   "press": "내일신문",
+   "pub_date": "2026-12-28T13:06:00+09:00",
+   "stage": "2차",
+   "reason": "해킹 및 개인정보 유출 사고로 기술유출 아님",
+   "section": "industry"
+  },
+  {
+   "title": "12월 24일 주식시장 주요공시",
+   "url": "https://www.catchnews.kr/news/articleView.html?idxno=132061",
+   "press": "CatchNews",
+   "pub_date": "2026-12-28T08:34:00+09:00",
+   "stage": "2차",
+   "reason": "단순 공시 나열 모음 기사",
+   "section": "industry"
+  },
+  {
+   "title": "[NQ기자의 쓴소리] 3900억 들인 국산 반도체 기술, ‘퇴직 당일 폰 촬영·이메일 한 통’에 뚫렸다",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307840",
+   "press": "뉴스퀘스트",
+   "pub_date": "2026-12-28T16:20:00+09:00",
+   "stage": "2차",
+   "reason": "칼럼/기고 성격의 기사",
+   "section": "industry"
+  },
+  {
+   "title": "\"새해 자본시장 이렇게 바뀐다\"...전자주총 의무화·상장폐지 기준 강화",
+   "url": "https://www.betanews.net/article/view/beta202612280117",
+   "press": "베타뉴스",
+   "pub_date": "2026-12-28T16:12:00+09:00",
+   "stage": "2차",
+   "reason": "새해 자본시장 제도 종합 안내 기사",
+   "section": "industry"
+  },
+  {
+   "title": "손기영 회장, 주주와 약속…“반드시 거래재개 시키겠다”[엔지켐생명과학 인터뷰①]",
+   "url": "https://www.ekn.kr/web/view.php?key=20261228020328602",
+   "press": "에너지경제신문",
+   "pub_date": "2026-12-28T10:36:00+09:00",
+   "stage": "2차",
+   "reason": "타사 인터뷰 및 고유 경영권 분쟁/홍보",
+   "section": "industry"
+  },
+  {
+   "title": "KS인더스트리 경영권 분쟁의 내막…100억 투자 뒤 엇갈린 약속③",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=358772",
+   "press": "녹색경제신문",
+   "pub_date": "2026-12-28T15:59:00+09:00",
+   "stage": "2차",
+   "reason": "타사 고유의 경영권 분쟁 공방",
+   "section": "industry"
+  },
+  {
+   "title": "‘개미 텃밭’ 코스닥의 위기…개인 13년 만에 ‘팔자’[only이데일리]",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03568646645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub_date": "2026-12-28T16:14:00+09:00",
+   "stage": "2차",
+   "reason": "증시 시황 및 수급 분석 중심",
+   "section": "industry"
+  },
+  {
+   "title": "“코스닥 살리려면…30조 펀드로 기업 키워야”",
+   "url": "https://www.sedaily.com/article/20131289?ref=naver",
+   "press": "서울경제",
+   "pub_date": "2026-12-28T13:31:00+09:00",
+   "stage": "2차",
+   "reason": "벤처캐피털 투자 정책 및 인터뷰",
+   "section": "industry"
+  },
+  {
+   "title": "[더벨][Company Watch] 소각 효과 '반짝' 메쎄이상, 거래량 급락에 관리종...",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231417533560105670",
+   "press": "더벨",
+   "pub_date": "2026-12-28T11:02:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(0자)",
+   "section": "industry"
+  },
+  {
+   "title": "[딜 인사이드] 성원에너텍, 인가 전 M&A…유증·회사채 수혈 구조",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682516",
+   "press": "블로터",
+   "pub_date": "2026-12-28T13:43:00+09:00",
+   "stage": "2차",
+   "reason": "개별 기업 회생 M&A 절차 보도",
+   "section": "industry"
+  },
+  {
+   "title": "[프로필] ‘공채 1기’ 서재완 금감원 부원장…기업공시·자산운용·제재심의 두루 거쳐",
+   "url": "https://www.fntimes.com/html/view.php?ud=2026122812483312855e6e69892f_18",
+   "press": "한국금융신문",
+   "pub_date": "2026-12-28T14:22:00+09:00",
+   "stage": "2차",
+   "reason": "금융당국 인사 프로필 기사",
+   "section": "industry"
+  },
+  {
+   "title": "영문공시 늘리면 깎아주던 불성실공시 벌점… 혜택 절반으로",
+   "url": "https://biz.chosun.com/stock/stock_general/2026/12/28/EDDJP6O47ZEBRC2MVUBN3T3LKM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "press": "조선비즈",
+   "pub_date": "2026-12-28T16:40:00+09:00",
+   "stage": "2차",
+   "reason": "영문공시 벌점 감경 제도 단순 개편",
+   "section": "industry"
+  },
+  {
+   "title": "벤처업계, 투자 양극화와 신산업 이해충돌 두드러져",
+   "url": "https://www.junggi.co.kr/news/articleView.html?idxno=39072",
+   "press": "중기이코노미",
+   "pub_date": "2026-12-28T16:44:00+09:00",
+   "stage": "2차",
+   "reason": "벤처업계 설문조사 기반 10대 뉴스",
+   "section": "industry"
+  },
+  {
+   "title": "[진단_IT솔루션 ⑩미래아이앤지] 관리종목 지정과 수익성 하락…최대주주 대상 유상증자·사업 다각화 성과 주목",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522039",
+   "press": "뉴스워커",
+   "pub_date": "2026-12-28T14:06:00+09:00",
+   "stage": "2차",
+   "reason": "개별 상장사의 신사업·유상증자 분석",
+   "section": "industry"
+  },
+  {
+   "title": "GC녹십자, 해킹으로 내부 문서 유출…“핵심 기술 유출 정황 없어”",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04260726645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub_date": "2026-12-28T19:03:00+09:00",
+   "stage": "2차",
+   "reason": "해킹 및 랜섬웨어 사이버 보안 사고",
+   "section": "industry"
+  },
+  {
+   "title": "(2026 증시 결산)자본시장 개혁 이면, 꽉 막힌 상장·퇴출",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1325516&inflow=N",
+   "press": "뉴스토마토",
+   "pub_date": "2026-12-28T16:00:00+09:00",
+   "stage": "2차",
+   "reason": "증시 결산 기획 및 종합 시황 분석",
+   "section": "industry"
+  },
+  {
+   "title": "아듀~ 더밸류뉴스 선정 ‘2026 자본시장 8대 뉴스’",
+   "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204266",
+   "press": "더밸류뉴스",
+   "pub_date": "2026-12-28T11:04:00+09:00",
+   "stage": "2차",
+   "reason": "증시 시황 중심 연간 결산 기획",
+   "section": "industry"
+  },
+  {
+   "title": "벤처투자 최대·코스닥 개편 충돌, 업계가 꼽은 올해 벤처 뉴스",
+   "url": "https://platum.kr/archives/302326",
+   "press": "플래텀",
+   "pub_date": "2026-12-28T15:50:00+09:00",
+   "stage": "2차",
+   "reason": "협회 설문조사 결산 및 제도 한 단락",
+   "section": "industry"
+  },
+  {
+   "title": "한화오션 압수수색에 노태우 비자금까지…중수청 '첫 시험대' 올랐다",
+   "url": "https://bizhankook.com/articles/hanwha-ocean-raid-note-tae-woo-slush-fund.html",
+   "press": "비즈한국",
+   "pub_date": "2026-12-28T13:52:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 중수청, 해양플랜트 기술 유출 의혹 강제수사…한화오션 연관성 부인"
+  },
+  {
+   "title": "회생 실패 범양건영, 정리매매 시작…장초반 급락",
+   "url": "https://www.mt.co.kr/stock/2026/12/28/2026122809144583424",
+   "press": "머니투데이",
+   "pub_date": "2026-12-28T09:15:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: [속보] 범양건영, 상장폐지 절차 재개…28일부터 정리매매, 내년 1월 8일 상장폐지"
+  },
+  {
+   "title": "[노트북 너머] 코스닥 정상화, 퇴출만으로는 부족하다",
+   "url": "https://www.etoday.co.kr/news/view/2665929",
+   "press": "이투데이",
+   "pub_date": "2026-12-29T06:02:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 상장사 살생부 손본 거래소…퇴출 칼날 피할 3개월 더 준다"
+  },
+  {
+   "title": "[단독] 상폐 위기 몰린 개미 3100명…중수청, 첫 분식회계 압수수색",
+   "url": "https://www.mk.co.kr/article/12244000",
+   "press": "매일경제",
+   "pub_date": "2026-12-28T10:54:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 중수청, ‘258억 분식회계’ 한주에이알티 압수수색…창업주 일가 정조준?"
+  }
+ ],
+ "removed": []
+}
