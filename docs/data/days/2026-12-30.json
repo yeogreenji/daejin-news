@@ -50,8 +50,8 @@
   {
    "id": "38b462667c98",
    "title": "케이이엠텍, 상장적격성 실질심사 대상 결정…1월27일까지 상폐·개선기간 심의",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VVi00MFY4MkpJc2V4NVhfRTgtME9VclVBNEpyRWl3ZFF2amVHcV9reUhSdTFkcGFKQ1R3UGVqM3NqLTQweXZNSldsUHNXa1JwSk9JdEtCaFA0bTFBTDBWM3pwdjhBcEJSdzNFeg?oc=5",
-   "press": "Google 뉴스",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=412793",
+   "press": "파이낸스투데이",
    "reporter": "",
    "pub_date": "2026-12-29T16:47:00+09:00",
    "date_label": "26.12.29",
@@ -60,11 +60,9 @@
    "importance": 5,
    "kind": "news",
    "must_include": true,
-   "summary": "케이이엠텍이 상장적격성 실질심사 대상으로 결정됐다. **한국거래소 코스닥시장본부는 내년 1월 27일까지 기업심사위원회 심의를 거쳐 상장폐지 또는 개선기간 부여 여부를 결정할 예정이라고 밝혔다.** 이번 결정에 따라 향후 심사 결과와 회사의 대응 방향에 시장의 관심이 집중되고 있으며 관련 절차가 진행 중이다.",
+   "summary": "**한국거래소 코스닥시장본부는 케이이엠텍을 상장적격성 실질심사 대상으로 결정했다고 29일 공시했다.** 거래소는 2027년 1월 27일까지 기업심사위원회 심의·의결을 거쳐 상장폐지 여부 또는 개선기간 부여 여부를 결정한다. 회사가 1월 20일까지 경영개선계획서를 내면 제출일부터 영업일 기준 20일 이내에 심의한다. 상장폐지로 의결되면 회사는 영업일 기준 15일 이내에 이의신청을 할 수 있다.",
    "reason": "케이이엠텍 상장적격성 실질심사 대상",
-   "tags": [
-    "본문 미확보"
-   ],
+   "tags": [],
    "series": null,
    "lang": "ko",
    "cluster_size": 1
@@ -84,48 +82,6 @@
    "must_include": true,
    "summary": "**코스닥시장본부는 케이이엠텍 보통주에 대해 상장적격성 실질심사 대상 결정에 따라 주권매매거래정지 기간을 조정했다.** 정지 기간은 종전 ‘실질심사 대상여부 결정일’에서 ‘상장폐지사유 해당 여부 결정일’까지로 변경됐다. 2025사업연도 감사의견 관련 거래정지는 개선기간 종료 후 결정일까지 유지된다.",
    "reason": "케이이엠텍 거래정지 기간 변경 공시",
-   "tags": [],
-   "series": null,
-   "lang": "ko",
-   "cluster_size": 1
-  },
-  {
-   "id": "c99a12e1c002",
-   "title": "케이이엠텍, 주권매매거래정지 기간변경",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5STmtUYmtvNWJJamZFR0tYWVp4aTRWbHZtd0k3MG04cmVHVFBFRlFlSXVGd0g3NVRHUlFGT0M0WUZITEE5RHR6R21VQU5mdUg4YkZnQTlHUExVaXQzUFVCSWNrSFB1VC1Ra1V2ZHZIc1M0S3oxVlgwamY3Yw?oc=5",
-   "press": "Google 뉴스",
-   "reporter": "",
-   "pub_date": "2026-12-29T17:02:08+09:00",
-   "date_label": "26.12.29",
-   "section": "own",
-   "subsection": "own",
-   "importance": 5,
-   "kind": "disclosure",
-   "must_include": false,
-   "summary": "**케이이엠텍은 주권매매거래정지 기간이 변경됐다고 공시했다.** 거래정지 사유와 심사 절차 진행에 따라 정지 기간이 조정됐다.",
-   "reason": "케이이엠텍 주권매매거래정지 기간 변경",
-   "tags": [
-    "본문 미확보"
-   ],
-   "series": null,
-   "lang": "ko",
-   "cluster_size": 1
-  },
-  {
-   "id": "cd5897a886aa",
-   "title": "상장폐지 기준에 포함된 '동전주'…한 주 1,000원의 의미 [지식용어]",
-   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252437",
-   "press": "시선뉴스",
-   "reporter": "심재민",
-   "pub_date": "2026-12-29T09:00:00+09:00",
-   "date_label": "26.12.29",
-   "section": "industry",
-   "subsection": "listing",
-   "importance": 4,
-   "kind": "news",
-   "must_include": false,
-   "summary": "**2027년 1월 1일부터 관리종목 지정 후 주가 미달을 해소할 수 있는 회복 기간이 90거래일에서 120거래일로 늘어난다.** 이 기간 종가가 1,000원 이상인 날이 30거래일 이상이어야 하며, 10거래일 연속 충족 구간도 포함해야 한다. 주가 미달로 상장폐지 결정을 받은 기업에 이의신청 기회도 부여된다.",
-   "reason": "거래소 상장폐지 제도 개편 세부 내용",
    "tags": [],
    "series": null,
    "lang": "ko",
@@ -669,6 +625,24 @@
    "section": "industry",
    "stage": "중복",
    "reason": "최근 게재분과 같은 사안: 삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소"
+  },
+  {
+   "title": "케이이엠텍, 주권매매거래정지 기간변경",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5STmtUYmtvNWJJamZFR0tYWVp4aTRWbHZtd0k3MG04cmVHVFBFRlFlSXVGd0g3NVRHUlFGT0M0WUZITEE5RHR6R21VQU5mdUg4YkZnQTlHUExVaXQzUFVCSWNrSFB1VC1Ra1V2ZHZIc1M0S3oxVlgwamY3Yw?oc=5",
+   "press": "Google 뉴스",
+   "pub_date": "2026-12-29T17:02:08+09:00",
+   "section": "own",
+   "stage": "수동",
+   "reason": "회사 거래정지 기간 변경 공시, 톱스타뉴스 기사와 같은 내용(디지털투데이)"
+  },
+  {
+   "title": "상장폐지 기준에 포함된 '동전주'…한 주 1,000원의 의미 [지식용어]",
+   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252437",
+   "press": "시선뉴스",
+   "pub_date": "2026-12-29T09:00:00+09:00",
+   "section": "industry",
+   "stage": "수동",
+   "reason": "용어 해설 기사, 상장폐지 제도 개편은 12.24·12.28에 나간 사안"
   }
  ],
  "removed": []
