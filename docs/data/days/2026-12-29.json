@@ -65,6 +65,28 @@
    "cluster_size": 2
   },
   {
+   "id": "5dbae19c762b",
+   "title": "[단독] 상폐 위기 몰린 개미 3100명…중수청, 첫 분식회계 압수수색",
+   "url": "https://www.mk.co.kr/article/12244000",
+   "press": "매일경제",
+   "reporter": "김민소·이대현",
+   "pub_date": "2026-12-28T00:00:00+09:00",
+   "date_label": "26.12.28",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "수원지방중대범죄수사청은 260억 원대 분식회계와 외부감사 방해 혐의를 받는 코스닥 상장사 H사 본사와 창업주 자택을 압수수색했다. H사는 허위 세금계산서로 실적을 부풀려 과거 상장폐지 위기를 모면했으나 정정 공시 후 다시 위기에 몰렸다. 발행 주식의 60% 이상을 보유한 소액주주 3100여 명은 거래정지로 피해를 겪고 있다.",
+   "reason": "담당자 지정 기사(분식회계 및 상폐 절차)",
+   "tags": [
+    "수동 추가"
+   ],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
    "id": "394136944982",
    "title": "코퍼스코리아, 상장폐지 여부 심사로 주권매매거래정지 기간 변경",
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311997",
@@ -377,15 +399,6 @@
    "section": "industry",
    "stage": "중복",
    "reason": "같은 사안: 상장사 살생부 손본 거래소…퇴출 칼날 피할 3개월 더 준다"
-  },
-  {
-   "title": "[단독] 상폐 위기 몰린 개미 3100명…중수청, 첫 분식회계 압수수색",
-   "url": "https://www.mk.co.kr/article/12244000",
-   "press": "매일경제",
-   "pub_date": "2026-12-28T10:54:00+09:00",
-   "section": "industry",
-   "stage": "중복",
-   "reason": "같은 사안: 중수청, ‘258억 분식회계’ 한주에이알티 압수수색…창업주 일가 정조준?"
   }
  ],
  "removed": []
