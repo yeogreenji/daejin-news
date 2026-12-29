@@ -65,6 +65,26 @@
    "series": null,
    "lang": "ko",
    "cluster_size": 1
+  },
+  {
+   "id": "ae685676d570",
+   "title": "KH그룹 주가조작·횡령, 두건 모두 무죄... 검찰에 잇달아 제동 건 법원",
+   "url": "https://biz.chosun.com/stock/stock_general/2026/12/28/XRBWRKMJPJBPXPFHWMY4HWTF2I/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "press": "조선비즈",
+   "reporter": "박해진",
+   "pub_date": "2026-12-28T14:39:00+09:00",
+   "date_label": "26.12.28",
+   "section": "industry",
+   "subsection": "crime",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**서울고등법원은 17일 자본시장법 위반 혐의로 기소된 KH필룩스 대표와 고위 임원 등 3명에게 1심에 이어 무죄를 선고했고, 공소청이 상고를 포기해 무죄가 확정됐다.** 앞서 횡령 혐의로 기소된 KH그룹 계열사 전 대표와 임원도 무죄를 받았고, 그룹 총괄 CFO에 대해 청구된 구속영장은 법원에서 기각됐다. 수사가 이어진 기간에 KH그룹 계열사 5곳이 상장폐지됐다.",
+   "reason": "상장사 임원 횡령 무죄 확정 및 사법 리스크",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 2
   }
  ],
  "excluded": [
@@ -346,15 +366,6 @@
    "section": "industry",
    "stage": "수동",
    "reason": "같은 사안, 매일경제 기사를 대표로 게재"
-  },
-  {
-   "title": "KH그룹 주가조작·횡령, 두건 모두 무죄... 검찰에 잇달아 제동 건 법원",
-   "url": "https://biz.chosun.com/stock/stock_general/2026/12/28/XRBWRKMJPJBPXPFHWMY4HWTF2I/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "press": "조선비즈",
-   "pub_date": "2026-12-28T14:39:00+09:00",
-   "section": "industry",
-   "stage": "수동",
-   "reason": "한쪽 입장 중심 기사이고 정치 사안 배경이 얽혀 있어 제외"
   }
  ],
  "removed": []
