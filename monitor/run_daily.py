@@ -208,6 +208,23 @@ _OWN_GENERIC = {"대진첨단소재", "대진", "첨단소재", "유성준", "�
                 "투자자", "주주", "주가", "공시", "이차전지", "배터리", "소재", "결정", "논란", "입장"}
 
 
+def rebalance_same_day(drop_ids: dict[str, str], records: list[dict], major: list[str]) -> dict[str, str]:
+    """중복 점검이 '오늘 기사 A와 같은 사안'이라며 뺀 기사들을, A와 한 묶음으로 보고 대표를 매체 순위로 다시 고른다.
+    지난 게재분과 겹쳐 빠진 기사(오늘 기사에 짝이 없는 경우)는 그대로 둔다."""
+    groups: dict[str, list[str]] = {}
+    for rid, same in drop_ids.items():
+        kept = next((r for r in records if r["id"] not in drop_ids and r["section"] != "own"
+                     and (r["title"] == same or (len(same) >= 20 and r["title"].startswith(same[:40])))), None)
+        if kept:
+            groups.setdefault(kept["id"], [kept["id"]]).append(rid)
+    out = dict(drop_ids)
+    for ids in groups.values():
+        for i in ids:
+            out.pop(i, None)
+        out.update(pick_representatives([ids], records, major))
+    return out
+
+
 def pick_representatives(groups: list[list[str]], records: list[dict], major: list[str]) -> dict[str, str]:
     """묶음마다 대표 1건만 남기고 나머지 id → 대표 제목. 순서: 주요 매체 순위 → 중요도 → 요약 길이."""
     by_id = {r["id"]: r for r in records}
@@ -1217,6 +1234,8 @@ def main(argv=None):
             drops = []
         own_ids = {r["id"] for r in records if r["section"] == "own"}   # 회사 및 CEO 기사는 매체가 다르면 모두 싣는다
         drop_ids = {d["id"]: d["same_as"] for d in drops if d["id"] not in own_ids}
+        # AI가 오늘 기사끼리 묶어 뺀 경우, 어느 쪽을 남길지는 주요 매체 순으로 다시 고른다
+        drop_ids = rebalance_same_day(drop_ids, records, cfg.get("major_press", []))
         for r in records:
             if r["id"] in drop_ids:
                 excluded.append({**{k: r[k] for k in ("title", "url", "press", "pub_date", "section")},
