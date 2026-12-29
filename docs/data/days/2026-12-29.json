@@ -111,6 +111,26 @@
    "series": null,
    "lang": "ko",
    "cluster_size": 2
+  },
+  {
+   "id": "394136944982",
+   "title": "코퍼스코리아, 상장폐지 여부 심사로 주권매매거래정지 기간 변경",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311997",
+   "press": "톱스타뉴스",
+   "reporter": "이수민",
+   "pub_date": "2026-12-28T17:50:00+09:00",
+   "date_label": "26.12.28",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "한국거래소는 코퍼스코리아를 상장적격성 실질심사 대상으로 결정하고 주권매매거래정지 기간을 수정했다. **당초 상장적격성 실질심사 대상 여부 결정일까지였던 거래정지 기간은 상장폐지 사유 해당 여부 결정일까지로 변경됐다.** 이에 따라 상장폐지 사유 해당 여부가 최종 결정되기 전까지 코퍼스코리아 보통주의 주권 매매거래 정지는 계속 유지된다.",
+   "reason": "코스닥 상장사 실질심사 및 거래정지 연장",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
   }
  ],
  "excluded": [
@@ -365,15 +385,6 @@
    "section": "industry",
    "stage": "수동",
    "reason": "가처분으로 상폐가 유예된 8개사 건은 12.28 서울경제 기사로 이미 나감(공시 단신)"
-  },
-  {
-   "title": "코퍼스코리아, 상장폐지 여부 심사로 주권매매거래정지 기간 변경",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311997",
-   "press": "톱스타뉴스",
-   "pub_date": "2026-12-28T17:50:00+09:00",
-   "section": "industry",
-   "stage": "수동",
-   "reason": "다른 회사의 실질심사 대상 결정 공시 단신"
   },
   {
    "title": "중수청, ‘258억 분식회계’ 한주에이알티 압수수색…창업주 일가 정조준?",
