@@ -146,6 +146,28 @@
    "series": null,
    "lang": "ko",
    "cluster_size": 1
+  },
+  {
+   "id": "6d9f0a47c075",
+   "title": "마이크로디지탈 “대표이사 등 횡령배임 혐의로 고소”",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04136086645683440&mediaCodeNo=257",
+   "press": "이데일리",
+   "reporter": "박태진",
+   "pub_date": "2026-12-29T00:00:00+09:00",
+   "date_label": "26.12.29",
+   "section": "industry",
+   "subsection": "crime",
+   "importance": 4,
+   "kind": "disclosure",
+   "must_include": false,
+   "summary": "**마이크로디지탈은 현 대표이사와 부사장 등 4명을 특정경제범죄가중처벌법상 업무상 횡령·배임 혐의 등으로 고소했다고 공시했다.** 회사 측은 수원지방중대범죄수사청에 고소장을 접수했다고 밝혔다. 횡령 발생금액은 218억7600만 원으로 자기자본 대비 75.55%에 달하는 규모다.",
+   "reason": "코스닥 상장사 대표 등 횡령배임 고소 공시",
+   "tags": [
+    "수동 추가"
+   ],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
   }
  ],
  "excluded": [
