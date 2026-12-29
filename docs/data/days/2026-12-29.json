@@ -45,6 +45,32 @@
  },
  "items": [
   {
+   "id": "dd24f9cfea9e",
+   "title": "손기영 회장, 주주와 약속…“반드시 거래재개 시키겠다”[엔지켐생명과학 인터뷰①]",
+   "url": "https://www.ekn.kr/web/view.php?key=20261228020328602",
+   "press": "에너지경제신문",
+   "reporter": "최태현",
+   "pub_date": "2026-12-28T00:00:00+09:00",
+   "date_label": "26.12.28",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "interview",
+   "must_include": false,
+   "summary": "**엔지켐생명과학 손기영 회장과 경영진은 감사의견 거절로 인한 거래정지를 해소하고 거래재개를 최우선 과제로 추진하겠다고 밝혔다.** 회사는 재감사에서 적정 의견을 확보한 뒤 한국거래소 상장적격성 실질심사에 대비할 방침이다.",
+   "reason": "담당자 지정 기사(감사의견 거절 거래정지 대응)",
+   "tags": [
+    "인터뷰",
+    "수동 추가"
+   ],
+   "series": {
+    "name": "엔지켐생명과학 인터뷰",
+    "no": 1
+   },
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
    "id": "5dbae19c762b",
    "title": "[단독] 상폐 위기 몰린 개미 3100명…중수청, 첫 분식회계 압수수색",
    "url": "https://www.mk.co.kr/article/12244000",
@@ -185,15 +211,6 @@
    "pub_date": "2026-12-28T16:12:00+09:00",
    "stage": "2차",
    "reason": "새해 자본시장 제도 종합 안내 기사",
-   "section": "industry"
-  },
-  {
-   "title": "손기영 회장, 주주와 약속…“반드시 거래재개 시키겠다”[엔지켐생명과학 인터뷰①]",
-   "url": "https://www.ekn.kr/web/view.php?key=20261228020328602",
-   "press": "에너지경제신문",
-   "pub_date": "2026-12-28T10:36:00+09:00",
-   "stage": "2차",
-   "reason": "타사 인터뷰 및 고유 경영권 분쟁/홍보",
    "section": "industry"
   },
   {
