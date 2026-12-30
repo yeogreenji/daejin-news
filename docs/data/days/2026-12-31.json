@@ -1,0 +1,670 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T08:30+09:00",
+ "window": {
+  "from": "2026-12-30T08:30+09:00",
+  "to": "2026-12-31T08:30+09:00"
+ },
+ "cap": 25,
+ "stats": {
+  "raw": 871,
+  "rule_dropped": 9,
+  "snippet_dropped": 219,
+  "web": 5,
+  "collect_sec": 79,
+  "unique": 429,
+  "new": 420,
+  "clusters": 342,
+  "triage_candidates": 182,
+  "own_protected": 0,
+  "triage_sec": 31,
+  "backfill": 7,
+  "own_rescued": 0,
+  "watch_rescued": 0,
+  "own_promoted": 0,
+  "summary_fixed": 2,
+  "summary_trimmed": 0,
+  "unsupported_removed": 0,
+  "summary_thin_dropped": 0,
+  "ai_sec": 1058,
+  "repeat_suspects": 0,
+  "repeat_dropped": 0,
+  "group_dropped": 0,
+  "same_day_dropped": 0,
+  "kept": 7
+ },
+ "ai": {
+  "calls": 33,
+  "ok": 18,
+  "parse_fail": 0,
+  "rate_wait": 0,
+  "quota_day": 1,
+  "errors": [
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "503 서버 오류",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "연결 오류: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read ti",
+   "503 서버 오류",
+   "429 하루 한도: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on t"
+  ],
+  "seconds": 471,
+  "exhausted": [
+   "gemini-flash-latest"
+  ]
+ },
+ "items": [
+  {
+   "id": "fcebaf4dc0c1",
+   "title": "이오플로우, 994억 배상 부담 덜었지만…130억 CB 상환청구 유예 이달 말 종료",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=358990",
+   "press": "녹색경제신문",
+   "reporter": "최성남",
+   "pub_date": "2026-12-30T10:00:00+09:00",
+   "date_label": "26.12.30",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "코스닥 상장사 이오플로우가 미국 의료기기 기업 인슐렛과의 영업비밀 침해 소송에서 기존 패소 판결을 뒤집으며 994억원 규모의 손해배상 및 소송비용 부담을 덜어냈다. **이오플로우는 미국 매사추세츠 연방지방법원이 기존 손해배상 판결과 영구적 금지명령을 취소했다고 공시했다.** 다만 특허권을 담보로 확보한 130억원 규모의 전환사채 상환청구 유예기간이 이달 말 종료되는 가운데 신규 자금조달 규모마저 당초 계획의 절반으로 줄어들었다. 회사는 지난해 3월부터 주식 매매거래가 정지된 상태다.",
+   "reason": "코스닥 상장사 영업비밀 소송 및 재무 위기",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "2adb54c19918",
+   "title": "코스닥 15곳 ‘결산 비상’…분기마다 상폐 고비",
+   "url": "https://biz.heraldcorp.com/article/10983964?ref=naver",
+   "press": "헤럴드경제",
+   "reporter": "송하준",
+   "pub_date": "2026-12-30T11:20:00+09:00",
+   "date_label": "26.12.30",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**내년 1월부터 코스닥 상장사는 시가총액이 200억원에 미달해도 세전이익 10억원 이상이면 관리종목 지정에서 제외된다.** 다만 3월 결산 실적 발표 이후에는 2026년도 실적이 기준이 되므로 15곳이 상폐 위기에 직면할 수 있다. 관리종목 지정 시 시총 회복기간은 90거래일에서 120거래일로 늘어나며 상폐 결정 이의신청도 허용된다.",
+   "reason": "코스닥 상폐 요건 제도 변화 및 결산 기준",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 2
+  },
+  {
+   "id": "4cad0050fb24",
+   "title": "스코넥, 신사업 투자 잇단 무산…매각 21개월 만에 상폐 기로",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682761",
+   "press": "블로터",
+   "reporter": "이동현",
+   "pub_date": "2026-12-30T12:00:00+09:00",
+   "date_label": "26.12.30",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**코스닥시장위원회가 스코넥의 상장폐지를 의결했으나 스코넥이 29일 서울남부지방법원에 효력정지 가처분을 신청하면서 정리매매 등 상폐 절차가 보류됐다.** 스코넥은 신사업 투자 무산으로 감사의견 거절과 배임 혐의 피소가 이어지며 상폐 기로에 섰다. 지난 9일 서울회생법원에서 회생절차 개시 결정을 받은 스코넥은 인가 전 M&A를 통한 정상화를 추진하고 있다.",
+   "reason": "상장폐지 결정 및 효력정지 가처분 신청",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "1d0bbf747da2",
+   "title": "2027 '코리아 프리미엄' 원년 될까…상폐 문턱 높이고 주주권익 강화",
+   "url": "https://www.g-enews.com/view.php?ud=202612301302225294923c501012_1",
+   "press": "글로벌이코노믹",
+   "reporter": "서재필",
+   "pub_date": "2026-12-30T13:34:00+09:00",
+   "date_label": "26.12.30",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**2027년 1월 1일부터 코스피 시총 500억 원·매출 100억 원, 코스닥 시총 300억 원·매출 50억 원으로 상장 유지 기준이 대폭 상향된다.** 한국거래소는 6월까지 상장폐지 집중관리기간을 운영하고 상반기 중 코스닥 승강제 세부안을 내놓을 계획이다. 아울러 3월 주총부터 2조 원 이상 상장사의 전자주총 병행 의무화와 감사위원 분리선출 확대 등 지배구조 개편도 순차 시행된다.",
+   "reason": "거래소 상장폐지 요건 상향 등 제도 개편",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "465d13c25823",
+   "title": "정리매매 중인 범양건영, 29원에 마감",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248749",
+   "press": "잡포스트(JOBPOST)",
+   "reporter": "전진홍",
+   "pub_date": "2026-12-30T16:06:00+09:00",
+   "date_label": "26.12.30",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "범양건영이 정리매매 사흘째인 30일 유가증권시장에서 전 거래일보다 13원 내린 29원에 거래를 마쳤다. 거래소는 감사의견 거절을 사유로 지난 9월 상장폐지를 결정했고 회사가 가처분 신청을 취하하면서 재개됐다. **거래소가 공지한 상장폐지일은 내년 1월 8일이며 정리매매 마지막 날은 1월 7일이다.**",
+   "reason": "정리매매 및 상장폐지 절차 사례",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  },
+  {
+   "id": "4705cb0fa306",
+   "title": "캠시스, 주권매매거래정지 해제·거래 재개 안내",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313857",
+   "press": "톱스타뉴스",
+   "reporter": "장재연",
+   "pub_date": "2026-12-30T17:02:00+09:00",
+   "date_label": "26.12.30",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "캠시스가 한국거래소의 상장적격성 실질심사 대상에서 제외되면서 주권매매거래정지가 해제된다. **한국거래소 코스닥시장 공시에 따르면 거래소는 캠시스 보통주에 대해 상장적격성 실질심사 대상 제외를 결정하고 매매거래정지를 해제하기로 했다.** 매매거래 정지 해제일시는 2027년 1월 4일이며, 코스닥시장상장규정 제18조와 동 규정 시행세칙 제19조가 근거 규정이다. 코스닥시장업무규정시행세칙 제26조에 따라 매매거래 재개일 장 개시 전 시간외매매는 성립되지 않는다.",
+   "reason": "코스닥 상장적격성 실질심사 제외 및 거래재개",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 2
+  },
+  {
+   "id": "abb747d3b33d",
+   "title": "대전중수청, 스마트팜 기술 탈취 의혹 중견기업 압수수색",
+   "url": "https://www.yna.co.kr/view/AKR20261230164100063?input=1195m",
+   "press": "연합뉴스",
+   "reporter": "변선진",
+   "pub_date": "2026-12-30T17:48:00+09:00",
+   "date_label": "26.12.30",
+   "section": "industry",
+   "subsection": "tech_leak",
+   "importance": 4,
+   "kind": "news",
+   "must_include": false,
+   "summary": "**대전지방중대범죄수사청이 스마트팜 제어 기술을 무단으로 탈취한 혐의를 받는 대전의 한 중견기업에 대해 부정경쟁방지법 위반 등 혐의로 사무실과 대표자 주거지 등을 압수수색했다.** 대전중수청 산업기술수사과가 영업비밀 침해 분야에서 압수수색에 나선 것은 이번이 처음이다.",
+   "reason": "스마트팜 기술 탈취 혐의 중견기업 압수수색",
+   "tags": [
+    "동일 보도 6건"
+   ],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 6
+  }
+ ],
+ "excluded": [
+  {
+   "title": "SM그룹, 철광석 넘어 희귀금속 개발 추진…몰리브덴·텅스텐 탐사",
+   "url": "https://sateconomy.co.kr/news/view/1065586887212690",
+   "press": "토요경제",
+   "pub_date": "2026-12-30T14:00:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관 기업(대진기계) 단순 언급",
+   "section": "own"
+  },
+  {
+   "title": "SM국일, 몰리브덴·텅스텐 탐사 추진…광물자원 사업 확대",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03348886645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub_date": "2026-12-30T11:56:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관 기업(대진기계) 단순 언급",
+   "section": "own"
+  },
+  {
+   "title": "SM국일, 몰리브덴·텅스텐 탐사…신성장동력 확보",
+   "url": "http://www.newsdream.kr/news/articleView.html?idxno=125393",
+   "press": "뉴스드림",
+   "pub_date": "2026-12-30T10:48:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관 기업(대진기계) 단순 언급",
+   "section": "own"
+  },
+  {
+   "title": "에스엠국일, 철광석 기반 수익 다변화…희귀금속·ESS 장비로 확장",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03102886645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub_date": "2026-12-30T10:53:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관 기업(대진기계) 단순 언급",
+   "section": "own"
+  },
+  {
+   "title": "SM국일, 철광 수익 기반 희귀금속 탐사…몰리브덴·텅스텐 확보 추진",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307972",
+   "press": "뉴스퀘스트",
+   "pub_date": "2026-12-30T10:38:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관 기업(대진기계) 단순 언급",
+   "section": "own"
+  },
+  {
+   "title": "에스엠국일, 희귀금속 탐사로 신규 성장동력 확보 추진",
+   "url": "https://www.newsis.com/view/NISX20261230_0003929115",
+   "press": "뉴시스",
+   "pub_date": "2026-12-30T10:49:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관 기업(대진기계) 단순 언급",
+   "section": "own"
+  },
+  {
+   "title": "SM국일, 철광석 넘어 몰리브덴·텅스텐 탐사…희귀금속 사업 확대",
+   "url": "https://biz.heraldcorp.com/article/10984363?ref=naver",
+   "press": "헤럴드경제",
+   "pub_date": "2026-12-30T15:30:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관(대진기계 인수 기사)",
+   "section": "own"
+  },
+  {
+   "title": "SM국일, 철광석 넘어 희소금속 탐사…ESS·반도체 장비로 사업 확장",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=122326",
+   "press": "비즈니스플러스",
+   "pub_date": "2026-12-30T11:14:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관(대진기계 인수 기사)",
+   "section": "own"
+  },
+  {
+   "title": "철광석 수출로 다진 기초체력…SM국일, 희귀금속 탐사·ESS 장비로 외연 확장",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99333",
+   "press": "더페어",
+   "pub_date": "2026-12-30T10:46:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관(대진기계 인수 기사)",
+   "section": "own"
+  },
+  {
+   "title": "SM국일, 철광석 수익 발판 삼아 희귀금속 탐사와 ESS 장비로 영토 확장",
+   "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437312",
+   "press": "데일리스포츠한국",
+   "pub_date": "2026-12-30T11:40:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관(대진기계 인수 기사)",
+   "section": "own"
+  },
+  {
+   "title": "[산업 레이더] SM상선·SM국일·HD현대중공업, 경쟁력 강화…해운안전대상·희귀금속·산업전환 협약",
+   "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204912",
+   "press": "더밸류뉴스",
+   "pub_date": "2026-12-30T16:40:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관 및 단순 뉴스 모음",
+   "section": "own"
+  },
+  {
+   "title": "연간 철광석 70만t 파는 SM국일, 이번엔 반도체·방산용 희귀금속 찾는다",
+   "url": "https://www.insight.co.kr/news/587983",
+   "press": "인사이트",
+   "pub_date": "2026-12-30T10:58:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관(대진기계 인수 기사)",
+   "section": "own"
+  },
+  {
+   "title": "강민석 IPARK현산 대표, 분당 목련마을 재건축 현장 방문 [건설·분양오늘]",
+   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207364",
+   "press": "시사오늘(시사ON)",
+   "pub_date": "2026-12-30T14:34:00+09:00",
+   "stage": "2차",
+   "reason": "대진기계 단순 언급 및 건설 뉴스 모음",
+   "section": "own"
+  },
+  {
+   "title": "SM국일, 희귀금속 탐사·장비기업 인수로 사업 다각화 추진",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202612302002282242204ead0791_12",
+   "press": "로이슈",
+   "pub_date": "2026-12-30T20:04:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관 기업 인수 소식",
+   "section": "own"
+  },
+  {
+   "title": "[산업계 동향] HJ중공업ㆍSM국일ㆍ한전 (12.30)",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807328",
+   "press": "위클리오늘",
+   "pub_date": "2026-12-30T10:56:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 무관 기업 관련 소식 모음",
+   "section": "own"
+  },
+  {
+   "title": "12월 29일 주식시장 주요공시",
+   "url": "https://www.catchnews.kr/news/articleView.html?idxno=132209",
+   "press": "CatchNews",
+   "pub_date": "2026-12-30T08:51:00+09:00",
+   "stage": "2차",
+   "reason": "단순 공시 나열 기사",
+   "section": "own"
+  },
+  {
+   "title": "30일 기업 주요 공시… SK하이닉스 9조3135억 장비·삼성SDI 1조821억 지분 인수",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089295",
+   "press": "뉴스클레임",
+   "pub_date": "2026-12-30T20:30:00+09:00",
+   "stage": "2차",
+   "reason": "장 마감 공시 단순 나열 기사",
+   "section": "industry"
+  },
+  {
+   "title": "시총 1조 꿈꿨던 하이딥, 코스닥 입성 4년 만에 매출 '제로'…상장 유지...",
+   "url": "https://dealsite.co.kr/articles/175437",
+   "press": "딜사이트",
+   "pub_date": "2026-12-30T08:32:00+09:00",
+   "stage": "2차",
+   "reason": "내용 부족",
+   "section": "industry"
+  },
+  {
+   "title": "영끌한 주식은 뚝, 코인은 -38%…“회사 날아갈까” 기업인의 아우성",
+   "url": "https://www.metroseoul.co.kr/article/20261230500003",
+   "press": "메트로신문",
+   "pub_date": "2026-12-30T09:14:00+09:00",
+   "stage": "2차",
+   "reason": "관련성 부족",
+   "section": "industry"
+  },
+  {
+   "title": "[개장 전 주요 공시] 삼성물산·프레스티지바이오파마·삼성SDS·삼성바이오로직스 등",
+   "url": "https://www.g-enews.com/view.php?ud=202612300837532015923c501012_1",
+   "press": "글로벌이코노믹",
+   "pub_date": "2026-12-30T08:52:00+09:00",
+   "stage": "2차",
+   "reason": "단순 공시 모음",
+   "section": "industry"
+  },
+  {
+   "title": "에이스웍스, 올해 수주액 200억원 돌파…새해 250억원 목표",
+   "url": "https://www.etnews.com/20261230000327",
+   "press": "전자신문",
+   "pub_date": "2026-12-30T14:37:00+09:00",
+   "stage": "2차",
+   "reason": "단순 수주 실적 홍보 기사",
+   "section": "industry"
+  },
+  {
+   "title": "해외직접투자 규제국 50% 급증… “핵심공정 국내 유지·병행투자 유도해야”",
+   "url": "https://www.mtnews.net/news/articleView.html?idxno=26985",
+   "press": "기계신문",
+   "pub_date": "2026-12-30T14:56:00+09:00",
+   "stage": "2차",
+   "reason": "해외직접투자 정책 보고서 해설",
+   "section": "industry"
+  },
+  {
+   "title": "'회삿돈 11억 부당 대여 의혹' 빗썸 전·현직 대표 재판행",
+   "url": "https://www.newspim.com/news/view/20261230001021",
+   "press": "뉴스핌",
+   "pub_date": "2026-12-30T16:51:00+09:00",
+   "stage": "2차",
+   "reason": "비상장 가상자산거래소 대표 개인 배임",
+   "section": "industry"
+  },
+  {
+   "title": "[CEO로 읽는 2026 건설]③ GS건설 허윤홍, 정비 11조 새 기록…새 먹거리 데이터센터",
+   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197207",
+   "press": "위키리크스한국",
+   "pub_date": "2026-12-30T16:46:00+09:00",
+   "stage": "2차",
+   "reason": "대기업 건설사 대표 배임 고발 건",
+   "section": "industry"
+  },
+  {
+   "title": "주연테크, 관리종목 지정 사유 변경",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313825",
+   "press": "톱스타뉴스",
+   "pub_date": "2026-12-30T16:50:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(405자)",
+   "section": "industry"
+  },
+  {
+   "title": "2027년 중소·벤처기업계 화두는 ‘균형 성장’",
+   "url": "https://www.ekn.kr/web/view.php?key=20261230029109257",
+   "press": "에너지경제신문",
+   "pub_date": "2026-12-30T08:30:00+09:00",
+   "stage": "2차",
+   "reason": "정부 경제정책 및 업계 일반 동향 기사",
+   "section": "industry"
+  },
+  {
+   "title": "[2026 자본시장 결산①] 상장사는 바뀌어도 선수는 그대로…반복된 M&A의 공식",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=359053",
+   "press": "녹색경제신문",
+   "pub_date": "2026-12-30T14:36:00+09:00",
+   "stage": "2차",
+   "reason": "M&A 자본시장 결산 기획 기사",
+   "section": "industry"
+  },
+  {
+   "title": "공소청 직접수사 오늘 종료…'노태우 비자금' '반도체 부품 담합' 중수청으로(종합)",
+   "url": "https://www.newsis.com/view/NISX20261230_0003929849",
+   "press": "뉴시스",
+   "pub_date": "2026-12-30T16:44:00+09:00",
+   "stage": "2차",
+   "reason": "수사기관 이송 일반 기사로 기술유출 단신",
+   "section": "industry"
+  },
+  {
+   "title": "제이알글로벌리츠 정상화 갈수록 난항, 벨기에 빌딩 투자금 회수 어려워...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455583",
+   "press": "비즈니스포스트",
+   "pub_date": "2026-12-30T15:30:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(0자)",
+   "section": "industry"
+  },
+  {
+   "title": "9000피 신기록 뒤 43% 추락… 10종목 중 7개는 마이너스 [2027 증시 결산]",
+   "url": "https://www.etoday.co.kr/news/view/2667034",
+   "press": "이투데이",
+   "pub_date": "2026-12-30T16:24:00+09:00",
+   "stage": "2차",
+   "reason": "단순 연간 증시 결산 시황 기사",
+   "section": "industry"
+  },
+  {
+   "title": "[새해 달라지는 것들] STO·IMA 새 먹거리 확대…증권업계 사업·규제 지형 바뀐다",
+   "url": "http://www.paxetv.com/news/articleView.html?idxno=290648",
+   "press": "팍스경제TV",
+   "pub_date": "2026-12-30T17:08:00+09:00",
+   "stage": "2차",
+   "reason": "증권업계 새해 전망 종합 기사로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "적자 에스콰이아서 받을 돈 200억 육박에…형지엘리트, 신용등급도 하락",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=231826",
+   "press": "청년일보",
+   "pub_date": "2026-12-31T08:02:00+09:00",
+   "stage": "2차",
+   "reason": "의류업체 실적 및 계열사 재무 분석 기사",
+   "section": "industry"
+  },
+  {
+   "title": "빗썸 전·현직 대표, '사택 지원금 유용 의혹' 불구속 기소",
+   "url": "https://www.newsis.com/view/NISX20261230_0003929635",
+   "press": "뉴시스",
+   "pub_date": "2026-12-30T15:35:00+09:00",
+   "stage": "2차",
+   "reason": "가상자산 거래소 임원 배임 사건으로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "회삿돈 11억 배임... 빗썸 전·현직 대표 재판行",
+   "url": "https://www.chosun.com/national/national_general/2026/12/30/N5ICLLIM6ZDG3FD3HGAHBJDMUM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "press": "조선일보",
+   "pub_date": "2026-12-30T16:05:00+09:00",
+   "stage": "2차",
+   "reason": "가상자산 거래소 임원 배임 사건으로 제외",
+   "section": "industry"
+  },
+  {
+   "title": "빗썸 전·현직 대표, 회삿돈 11억 빼돌려 반포 아파트 잔금치렀다",
+   "url": "https://www.mk.co.kr/article/12246134",
+   "press": "매일경제",
+   "pub_date": "2026-12-30T16:27:00+09:00",
+   "stage": "2차",
+   "reason": "비상장 가상자산거래소 대표 배임 사건",
+   "section": "industry"
+  },
+  {
+   "title": "코인 회사 임원 회사 돈 11억 빼돌린 이유…개인 대출 갚으려 했다 [세상&]",
+   "url": "https://biz.heraldcorp.com/article/10984326?ref=naver",
+   "press": "헤럴드경제",
+   "pub_date": "2026-12-30T16:46:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(440자)",
+   "section": "industry"
+  },
+  {
+   "title": "빗썸 전·현 대표 2명 기소…사택 보증금 11억, 분양 잔금에 쓰였다",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=856303",
+   "press": "제민일보",
+   "pub_date": "2026-12-30T16:18:00+09:00",
+   "stage": "2차",
+   "reason": "비상장 가상자산거래소 대표 배임 사건",
+   "section": "industry"
+  },
+  {
+   "title": "빗썸 전·현직 대표 불구속 기소… 11억원 배임 혐의",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004488",
+   "press": "IT조선",
+   "pub_date": "2026-12-30T16:42:00+09:00",
+   "stage": "2차",
+   "reason": "비상장 가상자산거래소 대표 배임 사건",
+   "section": "industry"
+  },
+  {
+   "title": "빗썸 전·현직 대표 기소…회사 자금 11억원 부당 대여 혐의",
+   "url": "https://www.yna.co.kr/view/AKR20261230132500004?input=1195m",
+   "press": "연합뉴스",
+   "pub_date": "2026-12-30T15:46:00+09:00",
+   "stage": "2차",
+   "reason": "비상장 가상자산거래소 대표 배임 사건",
+   "section": "industry"
+  },
+  {
+   "title": "공소청 검사 수사권 사라져…‘노태우 비자금’ 등 중수청 이송",
+   "url": "https://www.donga.com/news/Society/article/all/20261230/135292186/1",
+   "press": "동아일보",
+   "pub_date": "2026-12-30T20:20:00+09:00",
+   "stage": "2차",
+   "reason": "공소청 수사권 만료 및 사건 이송 종합",
+   "section": "industry"
+  },
+  {
+   "title": "에이엔피, 관리종목 지정 사유 일부 변경",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313824",
+   "press": "톱스타뉴스",
+   "pub_date": "2026-12-30T16:50:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(437자)",
+   "section": "industry"
+  },
+  {
+   "title": "골드앤에스, 상장폐지 사유 해소로 거래재개",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313919",
+   "press": "톱스타뉴스",
+   "pub_date": "2026-12-30T17:58:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(429자)",
+   "section": "industry"
+  },
+  {
+   "title": "신라에스지, 주권매매거래정지 해제 예정",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16314071",
+   "press": "톱스타뉴스",
+   "pub_date": "2026-12-30T19:24:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(392자)",
+   "section": "industry"
+  },
+  {
+   "title": "티케이지애강, 상장폐지 사유 해소로 주권매매거래정지 해제",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313899",
+   "press": "톱스타뉴스",
+   "pub_date": "2026-12-30T17:44:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(405자)",
+   "section": "industry"
+  },
+  {
+   "title": "바른손이앤에이, 주권매매거래정지 해제 예고",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16314054",
+   "press": "톱스타뉴스",
+   "pub_date": "2026-12-30T19:20:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(410자)",
+   "section": "industry"
+  },
+  {
+   "title": "에이에프더블류, 회생절차 개시신청으로 주권매매거래정지 기간변경",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16314051",
+   "press": "톱스타뉴스",
+   "pub_date": "2026-12-30T19:20:00+09:00",
+   "stage": "2차",
+   "reason": "본문 내용 부족(412자)",
+   "section": "industry"
+  },
+  {
+   "title": "“목욕탕·마트마다 온통 주식 얘기였는데” ‘포모’에 뛰어들고 ‘빚투’에 주저앉고",
+   "url": "https://biz.heraldcorp.com/article/10984293?ref=naver",
+   "press": "헤럴드경제",
+   "pub_date": "2026-12-30T15:27:00+09:00",
+   "stage": "2차",
+   "reason": "증시 일반 시황 및 빚투 현황 기사",
+   "section": "industry"
+  },
+  {
+   "title": "[마켓H] 삼천스닥 외쳤지만 '천스닥'도 흔들…코스닥의 굴욕",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899881",
+   "press": "한스경제",
+   "pub_date": "2026-12-30T16:08:00+09:00",
+   "stage": "2차",
+   "reason": "코스닥 시장 동향 및 정책 회고 기사",
+   "section": "industry"
+  },
+  {
+   "title": "[2026 코스닥 결산②] 서른 살 된 '한국판 나스닥'…성장보다 생존이 급했다",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=761264",
+   "press": "프라임경제",
+   "pub_date": "2026-12-30T11:34:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 코스닥 15곳 ‘결산 비상’…분기마다 상폐 고비"
+  },
+  {
+   "title": "관리종목 벗어나는 제약바이오…새해 상장폐지 부담도 완화",
+   "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172794&ref=naverpc",
+   "press": "메디칼타임즈",
+   "pub_date": "2026-12-30T11:16:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 코스닥 15곳 ‘결산 비상’…분기마다 상폐 고비"
+  },
+  {
+   "title": "대전중수청, '스마트팜 제어기술 무단 탈취' 중견기업 등 압수수색",
+   "url": "https://www.newsis.com/view/NISX20261230_0003930163",
+   "press": "뉴시스",
+   "pub_date": "2026-12-30T18:20:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안: 대전중수청, 스마트팜 기술 탈취 의혹 중견기업 압수수색"
+  }
+ ],
+ "removed": []
+}
