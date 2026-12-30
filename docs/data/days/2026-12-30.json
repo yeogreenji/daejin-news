@@ -150,26 +150,6 @@
    "cluster_size": 1
   },
   {
-   "id": "9d74ca6ca1ab",
-   "title": "기보, 기술유출 피해기업 구제 나서",
-   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670840",
-   "press": "한국금융경제신문",
-   "reporter": "양지훈",
-   "pub_date": "2026-12-29T11:20:00+09:00",
-   "date_label": "26.12.29",
-   "section": "industry",
-   "subsection": "tech_leak",
-   "importance": 4,
-   "kind": "news",
-   "must_include": false,
-   "summary": "기술보증기금은 수원지방중대범죄수사청, 대·중소기업·농어업협력재단과 기술유출 예방 및 피해기업 구제 업무협약을 23일 체결했다. **이번 협약의 핵심은 수사 단계부터 전문적인 손해액 산정이 가능해져 피해 입증 부담을 낮춘 점이다.** 기보는 지원 대상으로 선정된 기업의 기술침해 손해액을 산정하고 향후 자금지원 등 후속 지원사업을 연계한다.",
-   "reason": "기술유출 수사 손해액 산정 연계 지원제도",
-   "tags": [],
-   "series": null,
-   "lang": "ko",
-   "cluster_size": 1
-  },
-  {
    "id": "6d9f0a47c075",
    "title": "마이크로디지탈 “대표이사 등 횡령배임 혐의로 고소”",
    "url": "https://www.edaily.co.kr/News/Read?newsId=04136086645683440&mediaCodeNo=257",
@@ -254,15 +234,6 @@
    "pub_date": "2026-12-29T13:26:00+09:00",
    "stage": "2차",
    "reason": "노사 노동위 분쟁 및 고용 갈등 중심",
-   "section": "industry"
-  },
-  {
-   "title": "마이크로디지탈 “대표이사 등 횡령배임 혐의로 고소”",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=04136086645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "press": "이데일리",
-   "pub_date": "2026-12-29T15:38:00+09:00",
-   "stage": "2차",
-   "reason": "본문 내용 부족(243자)",
    "section": "industry"
   },
   {
@@ -678,6 +649,15 @@
    "section": "industry",
    "stage": "수동",
    "reason": "용어 해설 기사, 상장폐지 제도 개편은 12.24·12.28에 나간 사안"
+  },
+  {
+   "title": "기보, 기술유출 피해기업 구제 나서",
+   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670840",
+   "press": "한국금융경제신문",
+   "pub_date": "2026-12-29T11:20:00+09:00",
+   "section": "industry",
+   "stage": "수동",
+   "reason": "같은 사안: 전자신문 기사로 대표 교체"
   }
  ],
  "removed": []
