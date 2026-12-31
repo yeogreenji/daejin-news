@@ -1,0 +1,52 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "id": "b5e245862679",
+   "title": "日, 또 네이버 저격 “라인야후서 지분 빼야”",
+   "url": "https://www.fnnews.com/news/202612311736397316",
+   "press": "파이낸셜뉴스",
+   "press_name": "파이낸셜뉴스",
+   "reporter": "",
+   "pub_date": "2026-12-31T17:38:00+09:00",
+   "date_label": "26.12.31",
+   "section": "ref",
+   "subsection": "라인야후",
+   "importance": 5,
+   "event": "2026년 11월 19일 일본 중의원 총무위원회에서 네이버의 라인야후 지분 정리 및 외국 자본 규제 요구 제기",
+   "summary": "일본 정치권에서 네이버의 라인야후 지분 정리를 요구하며 통신사업자에 대한 외국 자본 규제 필요성을 다시 제기했다. **요코타 미쓰히로 의원은 중의원 총무위원회에서 라인야후의 보안 문제를 거론하며 지분 관계 정리를 주장했다.** 현재 네이버와 소프트뱅크는 A홀딩스 지분을 각각 50%씩 보유하고 있다. 사이토 알렉스 총무부대신은 자본관계 재검토가 보안 관리를 위한 수단 중 하나로 총무성이 반드시 이행을 요구한 것은 아니라고 밝혔다.",
+   "reason": "라인야후 지배구조 및 외국 자본 규제 관련 일본 정치권 움직임 보도",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [],
+ "window": {
+  "from": "2026-12-31T08:30+09:00",
+  "to": "2027-01-01T08:30+09:00"
+ },
+ "stats": {
+  "collected": 276,
+  "new": 117,
+  "candidates": 1,
+  "ai": {
+   "calls": 6,
+   "ok": 2,
+   "parse_fail": 0,
+   "rate_wait": 0,
+   "quota_day": 1,
+   "errors": [
+    "503 서버 오류",
+    "503 서버 오류",
+    "503 서버 오류",
+    "429 하루 한도: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on t"
+   ],
+   "seconds": 10,
+   "exhausted": [
+    "gemini-flash-latest"
+   ]
+  }
+ },
+ "generated_at": "2027-01-01T08:47+09:00"
+}

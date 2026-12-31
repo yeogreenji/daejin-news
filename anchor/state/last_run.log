@@ -1,1 +1,47 @@
-16:43:37 오늘 분은 이미 처리됨 — 건너뜀
+23:44:53 수집 범위 2026-12-31 08:30:00+09:00 ~ 2027-01-01 08:30:00+09:00
+23:44:56   네이버 앵커PE                2건
+23:44:57   네이버 앵커에쿼티파트너스           0건
+23:44:58   네이버 앵커에퀴티파트너스           0건
+23:44:59   네이버 룽고엔터테인먼트            0건
+23:45:01   네이버 룽고                  1건
+23:45:02   네이버 라인게임즈              29건
+23:45:04   네이버 룽고 라인야후             0건
+23:45:05   네이버 앵커 카카오게임즈           1건
+23:45:06   네이버 앵커 라인게임즈            0건
+23:45:07   네이버 앵커 라인야후             0건
+23:45:09   네이버 라인야후               21건
+23:45:12   네이버 카카오게임즈            170건
+23:45:13   네이버 풋옵션 소송              6건
+23:45:14   네이버 풋옵션 분쟁              5건
+23:45:16   네이버 주주간계약 소송           56건
+23:45:17   네이버 주주간계약 분쟁           31건
+23:45:18   네이버 재무적투자자 풋옵션          7건
+23:45:20   네이버 사모펀드 풋옵션            3건
+23:45:21   네이버 주식매수청구권 소송 투자자      3건
+23:45:22   네이버 경업금지 주주간계약          0건
+23:45:22   google 앵커PE                0건
+23:45:23   google 룽고엔터테인먼트            0건
+23:45:23   google 룽고 라인야후             0건
+23:45:23   google 앵커PE 카카오게임즈         0건
+23:45:23   google 앵커에쿼티파트너스 라인게임즈     0건
+23:45:23   bing 앵커PE                0건
+23:45:24   bing 룽고엔터테인먼트            0건
+23:45:24   bing 룽고 라인야후             1건
+23:45:24   bing 앵커PE 카카오게임즈         1건
+23:45:24   bing 앵커에쿼티파트너스 라인게임즈     0건
+23:45:42 본문 요청 오류 https://n.news.naver.com/mnews/article/018/0006433431?sid=101: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)
+23:45:42 본문 미확보(0자): https://news.dealsitetv.com/articles/180783
+23:45:43 본문 미확보(0자): https://dealsite.co.kr/articles/175655
+23:45:50 본문 요청 오류 https://n.news.naver.com/mnews/article/092/0002451526?sid=105: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)
+23:45:50 본문 요청 오류 https://n.news.naver.com/mnews/article/366/0001215135?sid=105: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)
+23:45:53 본문 요청 오류 https://n.news.naver.com/mnews/article/138/0002253885?sid=105: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)
+23:45:54 본문 요청 오류 https://n.news.naver.com/mnews/article/009/0005785221?sid=105: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)
+23:45:59 본문 요청 오류 https://n.news.naver.com/mnews/article/018/0006433431?sid=101: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)
+23:46:10 본문 요청 오류 https://n.news.naver.com/mnews/article/138/0002253885?sid=105: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)
+23:46:13 수집 276건 → 신규 117건 → 관련 회사가 함께 나온 기사 1건
+23:46:50 모델 gemini-flash-latest 서버 과부하 지속 → 다른 모델로 시도
+23:46:52 AI 판정(5건씩): 남은 기사 0건
+23:46:52 AI 판정(1건씩): 남은 기사 0건
+23:46:55 모델 gemini-flash-latest 오늘 한도 소진 → 다른 모델로 전환
+23:47:01 AI 호출 {'calls': 6, 'ok': 2, 'parse_fail': 0, 'rate_wait': 0, 'quota_day': 1, 'seconds': 10, 'exhausted': ['gemini-flash-latest']}
+23:47:01 게재 1건, 중복 0건, 제외 0건, 판정 실패 0건
