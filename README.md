@@ -49,3 +49,6 @@ GitHub 예약 실행은 늦어지는 날이 있습니다. 제시간에 돌리려
 ## 참고
 - 저장소가 Public이라 `config/criteria.md`와 검색어도 누구나 볼 수 있습니다. 대응 전략 등 내부 정보는 이 저장소에 적지 마세요. 사이트 자체는 검색엔진에 노출되지 않게 설정돼 있지만(noindex), 주소를 아는 사람은 볼 수 있습니다.
 - 요약은 기사 본문에 있는 내용만 씁니다. 혐의·의혹은 기사에 쓰인 수준 그대로 옮기고, 본문과 대조해 근거 없는 문장은 자동으로 지웁니다.
+
+## 앵커PE 모니터링(anchor 폴더)
+같은 저장소에서 따로 도는 두 번째 사이트입니다. 화면은 `anchor/docs`, 검색어·매체 순위는 `anchor/config/settings.yaml`, 넣고 빼는 기준은 `anchor/config/criteria.md`에 있습니다. Daily monitor가 끝나면 `anchor.yml`이 이어서 실행됩니다. `anchor/backfill.txt`의 날짜를 바꿔 올리면 그날부터 지난 기사를 채웁니다.

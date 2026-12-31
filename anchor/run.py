@@ -1,0 +1,337 @@
+"""앵커PE 데일리 모니터링: 수집 → 관련성 규칙 → 본문 판정·요약(AI) → 같은 사안 1건만 → 저장.
+
+  python -m anchor.run                      매일 실행(전날 08:30 ~ 오늘 08:30, 이미 처리한 날은 건너뜀)
+  python -m anchor.run --since 2026-03-01   지난 기사 채우기(발행일 날짜에 넣음)
+검색·본문 읽기·AI 호출은 monitor 폴더의 코드를 같이 쓴다.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import re
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta
+from pathlib import Path
+
+from monitor import common
+
+HERE = Path(__file__).resolve().parent
+common.CONFIG_DIR = HERE / "config"      # AI 기준·설정을 앵커용으로 바꿔 읽는다
+
+from monitor import llm, sources  # noqa: E402
+from monitor.common import KST, date_label, now_kst, read_json, settings, url_id, write_json  # noqa: E402
+from monitor.fetch import fetch_article  # noqa: E402
+from monitor.press import press_from_domain  # noqa: E402
+from monitor.run_daily import ensure_one_bold, plain_style, to_curly_quotes, trim_long_summaries, verify_summaries  # noqa: E402
+from monitor.textutil import _bigrams, _norm_title, _sim, rule_excluded  # noqa: E402
+
+log = logging.getLogger("anchor")
+DATA = HERE / "docs" / "data"
+DAYS = DATA / "days"
+STATE = HERE / "state" / "state.json"
+SECTIONS = {"lungo": "룽고-라인야후", "kakao": "앵커-카카오게임즈"}
+
+# ── 관련성 규칙 ─────────────────────────────────
+FUND = re.compile(r"앵커\s?(?:PE|EP|PEF|프라이빗|에쿼티|에퀴티|이쿼티|파트너스)|Anchor\s+Equity|룽고|Lungo\s+Ent", re.I)
+LINE = re.compile(r"라인야후|라인\s?게임즈|LY\s?(?:주식회사|코퍼레이션|Corp)|(?:Z|제트)\s?(?:중간|인터미디어트)", re.I)
+LINEGAMES = re.compile(r"라인\s?게임즈")
+KAKAO = re.compile(r"카카오\s?게임즈|카겜")
+DEAL = re.compile(r"유상증자|풋옵션|주식매수청구|주주간\s?계약|지분|최대주주|소송|변론|항소|IPO|기업공개|상장|자본잠식|합병|통합|매각|인수|"
+                  r"투자금|재무적\s?투자자|감사보고서|감사의견|대표이사|구조조정")
+
+
+def relevant(text: str) -> str | None:
+    """본문까지 본 관련성. strong = 앵커·룽고와 상대 회사가 함께 나옴, weak = 라인게임즈 지분·재편 이야기, None = 무관."""
+    if FUND.search(text) and (LINE.search(text) or KAKAO.search(text)):
+        return "strong"
+    if LINEGAMES.search(text) and DEAL.search(text):
+        return "weak"
+    return None
+
+
+def collect(cfg: dict, since: datetime, until: datetime, backfill: bool) -> list[dict]:
+    found: dict[str, dict] = {}
+
+    def add(it: dict, q: str):
+        if not it.get("url") or it["pub_date"] > until.isoformat() or rule_excluded(it["title"]):
+            return
+        cur = found.setdefault(it["url"], it)
+        cur.setdefault("queries", []).append(q)
+
+    ok = 0
+    for q in cfg["backfill_queries" if backfill else "queries"]:
+        try:
+            res = sources.naver_search(q, since, 1000 if backfill else cfg["per_query_limit"])
+            ok += 1
+        except Exception as e:  # noqa: BLE001
+            log.error("네이버 검색 실패 %s: %s", q, e)
+            continue
+        for it in res:
+            add(it, q)
+        log.info("  네이버 %-16s %4d건", q, len(res))
+    if not ok:
+        raise SystemExit("네이버 검색이 모두 실패해 저장하지 않고 끝냅니다.")
+    for name, fn in sources.WEB_ENGINES.items():
+        for q in cfg["web_queries"]:
+            try:
+                res = fn(q, since)
+            except Exception as e:  # noqa: BLE001
+                log.error("외부 검색 실패 %s %s: %s", name, q, e)
+                continue
+            for it in res:
+                add(it, f"{name}:{q}")
+            log.info("  %s %-16s %4d건", name, q, len(res))
+    items = list(found.values())
+    if backfill:   # 기간이 길면 양이 많아, 검색 요약문에 회사 이름이 보이는 기사만 본문을 읽는다
+        items = [it for it in items if re.search(FUND.pattern + "|" + LINEGAMES.pattern, it["title"] + " " + it.get("description", ""), re.I)]
+    for it in items:
+        it["id"] = url_id(it["url"])
+    return items
+
+
+def merge_same_title(items: list[dict], cfg: dict) -> list[dict]:
+    """제목이 거의 같은 기사(전재·같은 기사의 다른 주소)를 먼저 1건으로. 사흘 안의 기사끼리만 본다."""
+    items.sort(key=lambda it: press_rank(it, cfg))
+    kept: list[dict] = []
+    for it in items:
+        sig, day = _bigrams(_norm_title(it["title"])), datetime.fromisoformat(it["pub_date"])
+        for k in kept:
+            if abs((datetime.fromisoformat(k["pub_date"]) - day).days) <= 3 and _sim(sig, _bigrams(_norm_title(k["title"]))) >= 0.6:
+                k["also"].append(ref(it))
+                break
+        else:
+            it["also"] = []
+            kept.append(it)
+    return kept
+
+
+def press_name(it: dict) -> str:
+    google = it.get("press") if "news.google.com" in it["url"] else None
+    return (google or press_from_domain(it["url"]) or it.get("press") or "").split("|")[0].strip()
+
+
+def ref(it: dict) -> dict:
+    return {"press": it.get("press_name") or press_name(it), "url": it["url"], "title": it["title"]}
+
+
+def press_rank(it: dict, cfg: dict) -> tuple:
+    p = (it.get("press_name") or press_name(it)).replace(" ", "")
+    major = cfg["major_press"]
+    return (major.index(p) if p in major else len(major), 1 if "news.google.com" in it["url"] else 0,
+            -len(it.get("body") or ""), it["pub_date"])
+
+
+# ── AI 판정·요약 ────────────────────────────────
+REVIEW_SCHEMA = {"type": "object", "properties": {"results": {"type": "array", "items": {
+    "type": "object",
+    "properties": {
+        "id": {"type": "string"},
+        "keep": {"type": "boolean"},
+        "reason": {"type": "string", "description": "판정 근거 40자 이내"},
+        "section": {"type": "string", "enum": list(SECTIONS)},
+        "importance": {"type": "integer", "description": "1~5. 소송·지분 변동을 직접 다루면 5, 배경으로 다루면 3"},
+        "event": {"type": "string", "description": "이 기사가 다룬 사건을 날짜와 함께 한 줄로"},
+        "summary": {"type": "string", "description": "keep=true일 때만. 180~230자, 굵은 문장 1개"},
+    },
+    "required": ["id", "keep", "reason", "section", "importance", "event"]}}}, "required": ["results"]}
+REVIEW_GUIDE = """[작업] 기사마다 본문을 읽고 기준 2·3장에 따라 넣을지(keep) 정하고, 넣으면 기준 4장대로 요약한다.
+- 요약의 모든 문장은 본문에 근거가 있어야 한다. 시스템이 본문과 대조해 근거 없는 문장은 지운다.
+- 이름만 나오거나 지나가는 한 줄 언급이면 keep=false.
+- 입력된 모든 id에 대해 답한다."""
+
+
+def review(items: list[dict], cfg: dict) -> None:
+    bs = cfg["review_batch_size"]
+
+    def ask(batch: list[dict]) -> dict:
+        docs = [{"id": it["id"], "제목": it["title"], "언론사": it["press_name"], "발행": it["pub_date"][:10],
+                 "본문": (it.get("body") or it.get("description") or "")[:cfg["max_body_chars"]]} for it in batch]
+        try:
+            out = llm.call_json("review", REVIEW_GUIDE, json.dumps(docs, ensure_ascii=False), REVIEW_SCHEMA, 1200 * len(batch) + 500)
+            return {r["id"]: r for r in out.get("results", []) if r.get("id")}
+        except Exception as e:  # noqa: BLE001
+            log.error("AI 판정 실패(%d건): %s", len(batch), e)
+            return {}
+
+    for size in (bs, 1):                       # 묶음으로 한 번, 빠진 기사는 1건씩 한 번 더
+        todo = [it for it in items if not it.get("review")]
+        for i in range(0, len(todo), size):
+            batch = todo[i:i + size]
+            res = ask(batch)
+            for it in batch:
+                it["review"] = res.get(it["id"])
+    for it in items:
+        if it.get("review"):
+            continue
+        # AI가 응답하지 않아도 제목에 앵커·룽고가 나온 기사는 놓치지 않는다(본문 첫 문장들로 대신)
+        if it["scope"] == "strong" and FUND.search(it["title"]):
+            lead = re.split(r"(?<=다\.)\s+", (it.get("body") or it.get("description") or "").strip())
+            it["review"] = {"keep": True, "reason": "AI 미판정(규칙으로 포함)", "importance": 4, "event": it["title"], "no_ai": True,
+                            "section": "kakao" if KAKAO.search(it["title"]) else "lungo", "summary": " ".join(lead[:3])[:260]}
+
+
+# ── 같은 사안은 1건만 ───────────────────────────
+DUP_SCHEMA = {"type": "object", "properties": {"groups": {"type": "array", "items": {
+    "type": "object", "properties": {"topic": {"type": "string"}, "ids": {"type": "array", "items": {"type": "string"}}},
+    "required": ["topic", "ids"]}}}, "required": ["groups"]}
+DUP_GUIDE = """[작업] 같은 내용을 다룬 기사끼리 묶는다. 묶음마다 1건만 싣는다.
+- 같은 변론기일·같은 판결·같은 공시·같은 발표·같은 의혹 제기를 다루면 매체, 제목, 강조점, 발행일이 며칠 달라도 한 묶음이다.
+- 변론 전 예고 기사와 그 변론의 결과 기사도 한 묶음이다. 같은 변론을 며칠 뒤 다시 정리한 기사도 한 묶음이다.
+- 1차 변론과 2차 변론, 1심 판결과 항소, 유상증자와 변론처럼 사건이 다르면 묶지 않는다.
+- 앞 기사에 없던 새 사실(새 결정·새 공시·새로 드러난 문건)이 중심인 기사는 따로 둔다. 배경 설명만 겹치는 것은 중복이 아니다.
+- 2건 이상인 묶음만 적는다. 한 id는 한 묶음에만 넣는다."""
+
+
+def dedupe(new: list[dict], old: list[dict], cfg: dict) -> tuple[list[dict], list[tuple[dict, str]]]:
+    """new 가운데 실을 기사와 (뺀 기사, 대표 제목). old(이미 실린 기사)와 겹치면 old를 남긴다."""
+    if not new or len(new) + len(old) < 2:
+        return new, []
+    by_id = {x["id"]: x for x in old + new}
+    old_ids = {x["id"] for x in old}
+    rows = [{"id": x["id"], "발행": x["pub_date"][:10], "제목": x["title"], "사건": x.get("event", ""), "요약": x["summary"][:230]}
+            for x in sorted(by_id.values(), key=lambda x: x["pub_date"])]
+    groups: list[list[str]] = []
+    try:
+        out = llm.call_json("dedupe", DUP_GUIDE, json.dumps(rows, ensure_ascii=False), DUP_SCHEMA, 3000)
+        groups = [g.get("ids", []) for g in out.get("groups", [])]
+    except Exception as e:  # noqa: BLE001
+        log.error("같은 사안 묶기 실패: %s", e)
+    drop: dict[str, dict] = {}
+    used: set = set()
+    for ids in groups:
+        ms = [by_id[i] for i in dict.fromkeys(ids) if i in by_id and i not in used]
+        used |= {m["id"] for m in ms}
+        if len(ms) < 2:
+            continue
+        ms.sort(key=lambda m: (m["id"] not in old_ids, press_rank(m, cfg)))
+        best = ms[0]
+        for m in ms[1:]:
+            if m["id"] in old_ids:
+                continue
+            drop[m["id"]] = best
+            best.setdefault("also", []).extend([ref(m)] + m.get("also", []))
+    return [x for x in new if x["id"] not in drop], [(x, drop[x["id"]]["title"]) for x in new if x["id"] in drop]
+
+
+# ── 저장 ────────────────────────────────────────
+def to_record(it: dict) -> dict:
+    r = it["review"]
+    tags = ["AI 미판정"] if r.get("no_ai") else ([] if it.get("body_ok") else ["본문 미확보"])
+    return {"id": it["id"], "title": to_curly_quotes(it["title"]), "url": it["url"], "press": it["press_name"], "press_name": it["press_name"],
+            "reporter": it.get("reporter", ""), "pub_date": it["pub_date"], "date_label": date_label(datetime.fromisoformat(it["pub_date"])),
+            "section": r["section"], "subsection": r["section"], "importance": r.get("importance", 3), "event": r.get("event", ""),
+            "summary": to_curly_quotes(ensure_one_bold(plain_style((r.get("summary") or it.get("description") or "").strip()))),
+            "reason": r.get("reason", ""), "tags": tags, "series": None, "also": it.get("also", [])}
+
+
+def ex(it: dict, stage: str, reason: str) -> dict:
+    return {"title": it["title"], "url": it["url"], "press": it.get("press_name") or press_name(it), "pub_date": it["pub_date"],
+            "section": (it.get("review") or {}).get("section") or it.get("section") or "lungo", "stage": stage, "reason": reason}
+
+
+def day_file(day: str) -> dict:
+    return read_json(DAYS / f"{day}.json", {"date": day, "items": [], "excluded": []})
+
+
+def save_day(data: dict) -> None:
+    order = list(SECTIONS)
+    data["items"].sort(key=lambda r: (order.index(r["section"]), -r["importance"], r["pub_date"]))
+    data["generated_at"] = now_kst().isoformat(timespec="minutes")
+    write_json(DAYS / f"{data['date']}.json", data)
+
+
+def update_index(cfg: dict) -> None:
+    files = sorted((p for p in DAYS.glob("*.json") if re.fullmatch(r"\d{4}-\d\d-\d\d", p.stem)), reverse=True)
+    recent = (now_kst() - timedelta(days=14)).strftime("%Y-%m-%d")     # 기사 없는 옛날 날짜는 목록에서 뺀다
+    files = [p for p in files if p.stem >= recent or read_json(p, {}).get("items")]
+    write_json(DATA / "index.json", {"dates": [p.stem for p in files], "counts": {p.stem: len(read_json(p, {}).get("items", [])) for p in files},
+                                     "updated": now_kst().isoformat(timespec="minutes"), "sections": SECTIONS, "keywords": cfg["keywords"]})
+
+
+def main(argv=None) -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--since", help="YYYY-MM-DD부터 지난 기사 채우기")
+    a = ap.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S")
+    cfg, state, now = settings(), read_json(STATE, {"seen": {}}), now_kst()
+    h, m = map(int, cfg["cutoff_time"].split(":"))
+    if a.since:
+        since, until = datetime.fromisoformat(a.since).replace(tzinfo=KST), now
+    else:
+        until = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        if until > now:
+            until -= timedelta(days=1)
+        last = state.get("last_window_end")
+        if last and datetime.fromisoformat(last) >= until:
+            log.info("오늘 분은 이미 처리됨 — 건너뜀")
+            return
+        since = datetime.fromisoformat(last) if last else until - timedelta(days=1)
+    day = until.strftime("%Y-%m-%d")
+    log.info("수집 범위 %s ~ %s", since, until)
+
+    files = sorted(DAYS.glob("????-??-??.json"))
+    published = [r for p in files for r in read_json(p, {}).get("items", [])]
+    known = {r["url"] for r in published} | {x["url"] for r in published for x in r.get("also", [])}
+    known |= {e["url"] for p in files for e in read_json(p, {}).get("excluded", []) if e.get("stage") == "담당자"}
+    items = collect(cfg, since - timedelta(hours=0 if a.since else cfg["lookback_hours"]), until, bool(a.since))
+    n_all = len(items)
+    items = [it for it in items if it["url"] not in known and (a.since or it["url"] not in state["seen"])]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        list(pool.map(fetch_article, items))
+    for it in items:
+        it["press_name"] = press_name(it)
+        it["scope"] = relevant(" ".join([it["title"], it.get("description", ""), it.get("body", "")]))
+    cands = merge_same_title([it for it in items if it["scope"]], cfg)
+    log.info("수집 %d건 → 신규 %d건 → 관련 회사가 함께 나온 기사 %d건", n_all, len(items), len(cands))
+    llm.DEADLINE[0] = None
+    review(cands, cfg)
+    failed = [it for it in cands if not it.get("review")]
+    verify_summaries([it for it in cands if it.get("review")], cfg)
+    trim_long_summaries([it for it in cands if it.get("review")], cfg)
+    records = [to_record(it) for it in cands if (it.get("review") or {}).get("keep")]
+    excluded = [ex(it, "판정", it["review"].get("reason", "")) for it in cands if it.get("review") and not it["review"].get("keep")]
+    excluded += [ex(it, "판정", "AI 응답 없음 — 다음 실행 때 다시 판정") for it in failed]
+
+    cut = (since - timedelta(days=cfg["repeat_days"])).strftime("%Y-%m-%d")
+    old = [r for r in published if r["pub_date"][:10] >= cut]
+    before = {r["id"]: len(r.get("also", [])) for r in old}
+    records, dups = dedupe(records, old, cfg)
+    excluded += [ex(r, "중복", "같은 내용: " + t[:60]) for r, t in dups]
+    log.info("게재 %d건, 중복 %d건, 제외 %d건, 판정 실패 %d건", len(records), len(dups), len(excluded) - len(dups), len(failed))
+
+    def slot(x: dict) -> str:
+        return x["pub_date"][:10] if a.since else day
+
+    touched = {slot(x) for x in records + excluded} | (set() if a.since else {day})
+    for d in sorted(touched):
+        data = day_file(d)
+        data["items"] += [r for r in records if slot(r) == d]
+        have = {e["url"] for e in data["excluded"]}
+        data["excluded"] += [e for e in excluded if slot(e) == d and e["url"] not in have]
+        if not a.since:
+            data["window"] = {"from": since.isoformat(timespec="minutes"), "to": until.isoformat(timespec="minutes")}
+            data["stats"] = {"collected": n_all, "new": len(items), "candidates": len(cands), "ai": dict(llm.STATS)}
+        save_day(data)
+    grown = {r["id"]: r["also"] for r in old if len(r.get("also", [])) > before[r["id"]]}   # 이미 실린 기사에 같은 내용 보도 덧붙이기
+    for p in files:
+        data = read_json(p, {})
+        if any(r["id"] in grown for r in data.get("items", [])):
+            for r in data["items"]:
+                r["also"] = grown.get(r["id"], r.get("also", []))
+            write_json(p, data)
+
+    bad = {it["url"] for it in failed}
+    stamp = now.strftime("%Y-%m-%d")
+    state["seen"].update({it["url"]: stamp for it in items if it["url"] not in bad})
+    keep_from = (now - timedelta(days=cfg["seen_retention_days"])).strftime("%Y-%m-%d")
+    state["seen"] = {u: d for u, d in state["seen"].items() if d >= keep_from}
+    state["last_run"] = now.isoformat(timespec="seconds")
+    if not a.since:
+        state["last_window_end"] = until.isoformat(timespec="minutes")
+    write_json(STATE, state)
+    update_index(cfg)
+
+
+if __name__ == "__main__":
+    main()

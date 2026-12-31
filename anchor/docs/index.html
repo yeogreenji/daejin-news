@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>앵커PE 데일리 뉴스 모니터링</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=20261231a">
+</head>
+<body>
+<!--BODY-->
+<header class="mast">
+  <div class="wrap">
+    <div>
+      <h1>앵커PE 데일리 뉴스 모니터링</h1>
+      <p class="sub">룽고-라인야후 · 앵커-카카오게임즈</p>
+    </div>
+    <span class="updated" id="updated"></span>
+    <p class="sample-note" id="sampleNote" hidden>미리보기: 샘플 화면입니다. 실제 운영 시 매일 아침 자동으로 채워집니다.</p>
+  </div>
+</header>
+
+<section class="kw" id="kw" aria-label="모니터링 키워드" hidden>
+  <div class="wrap" id="kwBody"></div>
+</section>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="seg" id="mode" role="group" aria-label="보기 방식">
+      <button type="button" data-mode="day" aria-pressed="true">일간</button>
+      <button type="button" data-mode="range" aria-pressed="false">기간</button>
+    </div>
+    <span class="range" id="rangeBox" hidden>
+      <input type="date" id="from" aria-label="시작일"> ~ <input type="date" id="to" aria-label="종료일">
+    </span>
+    <div class="seg" id="tabs" role="group" aria-label="목록" hidden>
+      <button type="button" data-tab="news" aria-pressed="true">클리핑</button>
+      <button type="button" data-tab="excluded" aria-pressed="false">제외된 기사</button>
+    </div>
+    <input class="search" id="q" type="search" placeholder="제목·매체·요약 검색" aria-label="검색">
+    <span class="spacer"></span>
+    <button class="btn" type="button" id="trashBtn" hidden>삭제한 기사</button>
+    <button class="btn" type="button" id="pickAll">전체 선택</button>
+    <button class="btn" type="button" id="pickNone">선택 해제</button>
+    <label class="chk"><input type="checkbox" id="withHeader" checked> 머리말·섹션명 포함</label>
+    <button class="btn" type="button" id="titleBtn" disabled title="인사말 + 섹션 구분 + 제목(링크)·매체·날짜 + 요약을 복사합니다">메일 본문 복사</button>
+    <button class="btn" type="button" id="emlBtn" disabled title="제목과 요약을 넣은 본문에 엑셀 목록 파일을 첨부한 아웃룩 메일 파일을 만듭니다">아웃룩 메일 만들기</button>
+    <button class="btn" type="button" id="signBtn" title="아웃룩 메일 파일에 넣을 받는 사람·참조와 서명을 이 브라우저에 저장합니다">메일 설정</button>
+    <button class="btn" type="button" id="xlsxBtn" disabled title="체크한 기사 목록을 엑셀 파일로 저장">엑셀로 내보내기</button>
+    <button class="btn" type="button" id="wordBtn" disabled title="체크한 기사를 워드 파일로 저장">워드로 내보내기</button>
+    <button class="btn primary" type="button" id="copyBtn" disabled>기사를 체크하면 복사할 수 있어요</button>
+  </div>
+</div>
+
+<div class="wrap grid">
+  <aside class="rail">
+    <div>
+      <h2>날짜</h2>
+      <ul class="days" id="days"></ul>
+    </div>
+    <div class="toc-box">
+      <h2>섹션</h2>
+      <ul class="toc" id="toc"></ul>
+    </div>
+  </aside>
+  <div class="col">
+    <p class="period" id="period"></p>
+    <main id="main" aria-live="polite">
+      <p class="empty">불러오는 중…</p>
+    </main>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<!--/BODY-->
+<script src="app.js?v=20261231a"></script>
+<dialog id="signDlg" class="sign-dlg">
+  <h2>메일 설정</h2>
+  <p>‘아웃룩 메일 만들기’로 만드는 메일에 들어갑니다. 이 브라우저에만 저장됩니다.</p>
+  <label class="sign-lab" for="rcptBox">받는 사람</label>
+  <textarea id="rcptBox" class="sign-box rcpt-box" rows="4" placeholder="이름 &lt;주소&gt;; 이름 &lt;주소&gt; 형태로 붙여넣기"></textarea>
+  <label class="sign-lab" for="ccBox">참조</label>
+  <textarea id="ccBox" class="sign-box rcpt-box" rows="3" placeholder="이름 &lt;주소&gt;; 이름 &lt;주소&gt; 형태로 붙여넣기"></textarea>
+  <label class="sign-lab" for="signBox">서명</label>
+  <div id="signBox" class="sign-box" contenteditable="true" aria-label="메일 서명"></div>
+  <div class="sign-act">
+    <button class="btn" type="button" id="signBackup" title="받는 사람·참조·서명을 내 컴퓨터에 파일로 보관">설정 파일로 보관</button>
+    <button class="btn" type="button" id="signRestore" title="보관해 둔 설정 파일에서 되살리기">설정 파일 불러오기</button>
+    <input type="file" id="signFile" accept=".json,application/json" hidden>
+    <span style="flex:1"></span>
+    <button class="btn" type="button" id="signCancel">취소</button>
+    <button class="btn primary" type="button" id="signSave">저장</button>
+  </div>
+</dialog>
+</body>
+</html>

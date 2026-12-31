@@ -1,0 +1,39 @@
+# 앵커PE 데일리 뉴스 모니터링 설정
+site_title: "앵커PE 데일리 뉴스 모니터링"
+cutoff_time: "08:30"        # 전날 08:30 ~ 오늘 08:30
+lookback_hours: 24          # 늦게 검색에 올라온 기사도 잡도록 하루 더 거슬러 검색(이미 처리한 기사는 제외)
+seen_retention_days: 30
+repeat_days: 14             # 최근 며칠 게재분과 같은 사안인지 비교할지
+
+queries: [앵커PE, 앵커에쿼티파트너스, 앵커에퀴티파트너스, 룽고엔터테인먼트, 룽고, 라인게임즈,
+          룽고 라인야후, 앵커 카카오게임즈, 앵커 라인게임즈, 앵커 라인야후, 라인야후, 카카오게임즈]
+per_query_limit: 200
+web_queries: [앵커PE, 룽고엔터테인먼트, 룽고 라인야후, 앵커PE 카카오게임즈, 앵커에쿼티파트너스 라인게임즈]
+# 지난 기사 채우기 때 쓰는 검색어
+backfill_queries: [룽고엔터테인먼트, 룽고 라인야후, 룽고 라인게임즈, 앵커PE, 앵커에쿼티파트너스, 앵커에퀴티파트너스,
+                   앵커 라인게임즈, 앵커 라인야후, 앵커 카카오게임즈, 라인게임즈 유상증자, 라인게임즈 풋옵션, 라인게임즈 카카오게임즈]
+
+# 사이트 위쪽에 보여 줄 키워드
+keywords:
+  - section: 룽고-라인야후
+    words: [앵커PE, 룽고엔터테인먼트, 룽고, 라인게임즈, 라인야후, 룽고+라인야후]
+  - section: 앵커-카카오게임즈
+    words: [카카오게임즈, 앵커+카카오게임즈]
+
+ai_provider: gemini
+models:
+  gemini:
+    review: "gemini-flash-latest"
+    dedupe: "gemini-flash-latest"
+call_interval_sec: 5
+review_batch_size: 5
+max_body_chars: 5000
+summary_len: {news: [180, 230], long: [180, 230]}
+summary_len_tolerance: 30
+ground_min_coverage: 0.55
+
+# 같은 내용이면 앞에 있는 매체 기사를 대표로 남긴다
+major_press: [연합뉴스, 조선일보, 중앙일보, 동아일보, 한국경제, 매일경제, 한겨레, 경향신문, 한국일보, 서울신문,
+              국민일보, 세계일보, 문화일보, 서울경제, 머니투데이, 헤럴드경제, 아시아경제, 파이낸셜뉴스, 이데일리,
+              뉴시스, 뉴스1, 연합인포맥스, 조선비즈, 전자신문, 디지털타임스, 아주경제, 이투데이, 인베스트조선, 더벨,
+              KBS, MBC, SBS, JTBC, YTN, 한국경제TV, 머니S, 뉴스핌, 비즈워치, 블로터, 디지털데일리, 지디넷코리아]
