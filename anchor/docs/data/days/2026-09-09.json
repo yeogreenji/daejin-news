@@ -126,6 +126,25 @@
    "tags": [],
    "series": null,
    "also": []
+  },
+  {
+   "id": "ad9d23519802",
+   "title": "손 바뀐 카카오게임즈, ‘전략적 투자’ 달라진 기조…백엔드엑스와 협업",
+   "url": "https://www.fetv.co.kr/news/articleView.html?idxno=309845",
+   "press": "FETV",
+   "press_name": "FETV",
+   "reporter": "이신형",
+   "pub_date": "2026-09-09T07:00:00+09:00",
+   "date_label": "26.09.09",
+   "section": "ref",
+   "subsection": "카카오게임즈",
+   "importance": 4,
+   "event": "카카오게임즈, 최대주주 변경 후 백엔드엑스에 전략적 투자 단행",
+   "summary": "**카카오게임즈는 최대주주가 카카오에서 라인야후 측 자본이 참여한 엘트리플에이인베스트먼트(LAAA)로 변경됐다.** 이후 한상우 대표와 장재문 기타비상무이사가 물러나고 김태환·이시우 공동대표 체제로 전환하는 등...",
+   "reason": "카카오게임즈의 최대주주 변경 후 투자 기조 변화 다룸",
+   "tags": [],
+   "series": null,
+   "also": []
   }
  ],
  "excluded": [
@@ -139,5 +158,5 @@
    "reason": "카카오게임즈 최대주주 변경 후 투자 기조 변화 다룬 기사"
   }
  ],
- "generated_at": "2026-12-31T14:31+09:00"
+ "generated_at": "2026-12-31T14:36+09:00"
 }
