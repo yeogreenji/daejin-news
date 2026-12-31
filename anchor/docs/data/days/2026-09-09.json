@@ -2,31 +2,6 @@
  "date": "2026-09-09",
  "items": [
   {
-   "id": "0065cdaa45d0",
-   "title": "[게임사 구조조정]라인게임즈, 가시밭 속 출구모색",
-   "url": "https://news.bizwatch.co.kr/article/mobile/2026/09/07/0033",
-   "press": "비즈워치",
-   "press_name": "비즈워치",
-   "reporter": "",
-   "pub_date": "2026-09-09T07:50:00+09:00",
-   "date_label": "26.09.09",
-   "section": "lungo",
-   "subsection": "lungo",
-   "importance": 5,
-   "event": "2026년 9월 라인게임즈의 구조조정과 룽고엔터와의 갈등 심화",
-   "summary": "라인게임즈가 실적 부진과 재무 악화 속에 희망퇴직 등 구조조정을 단행하며 사모펀드 운용사 앵커에쿼티파트너스가 설립한 룽고엔터테인먼트와의 갈등이 더욱 깊어졌다. **최대주주인 제트인터미디어트글로벌과 룽고 엔터는 2235억원 규모의 주식매매대금 청구 소송 항소심을 진행 중이다.** 라인게임즈가 유상증자를 강행하면서 룽고 엔터의 지분율은 크게 희석됐고, 새 대표 체제 아래 신작 흥행과 조직 효율화가 반등의 열쇠가 될 전망이다.",
-   "reason": "라인게임즈 유상증자와 룽고엔터의 지분율 희석, 소송 과정을 다룸",
-   "tags": [],
-   "series": null,
-   "also": [
-    {
-     "press": "비즈워치",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zcnVjV2k3d1hnckF3a0puNlVZTUVIYWh5VkppVWlUeWtNUWFVM0RkOUlLNzREdGN3ZE5LSkV4QjYtQUJPaFpFM2tSeWpSM2hJN2FTcTBvQmVmMG1nUWJOMFZ4Wmo0eW5ZZ2c?oc=5",
-     "title": "[게임사 구조조정]라인게임즈, 가시밭 속 출구모색"
-    }
-   ]
-  },
-  {
    "id": "76150001211d",
    "title": "‘2000억대 주식대금’ 소송전 2R…룽고 “중대 위반 없어도 풋옵션 행사 가능”[시그널]",
    "url": "https://www.sedaily.com/article/20088819?ref=naver",
@@ -149,7 +124,16 @@
    "section": "lungo",
    "stage": "중복",
    "reason": "같은 내용: ‘2000억대 주식대금’ 소송전 2R…룽고 “중대 위반 없어도 풋옵션 행사 가능”[시그널]"
+  },
+  {
+   "title": "[게임사 구조조정]라인게임즈, 가시밭 속 출구모색",
+   "url": "https://news.bizwatch.co.kr/article/mobile/2026/09/07/0033",
+   "press": "비즈워치",
+   "pub_date": "2026-09-09T07:50:00+09:00",
+   "section": "lungo",
+   "stage": "담당자",
+   "reason": "구조조정 중심 기사"
   }
  ],
- "generated_at": "2026-12-31T13:10+09:00"
+ "generated_at": "2026-12-31T13:14+09:00"
 }

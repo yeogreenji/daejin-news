@@ -18,9 +18,15 @@
    "reason": "카카오게임즈와 라인게임즈의 엇갈린 행보와 앵커PE 소송 다룸",
    "tags": [],
    "series": null,
-   "also": []
+   "also": [
+    {
+     "press": "비즈워치",
+     "url": "https://news.bizwatch.co.kr/article/mobile/2026/09/17/0016",
+     "title": "‘한지붕 두가족’ 카카오게임즈·라인게임즈 엇갈린 행보"
+    }
+   ]
   }
  ],
  "excluded": [],
- "generated_at": "2026-12-31T13:10+09:00"
+ "generated_at": "2026-12-31T13:14+09:00"
 }

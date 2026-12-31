@@ -51,6 +51,18 @@ def relevant(text: str) -> str | None:
     return None
 
 
+# 제목이 이 조건이면 AI 판정과 관계없이 싣는다(라인게임즈 지분·자금·소송 소식은 앵커PE가 안 나와도 필수)
+MUST = re.compile(r"유상\s?증자|유증|증자|풋옵션|지분|\d대\s?주주|최대주주|투자\s?유치|투자받|억\s?원?\s?투자|억\s?원?\s?투입|수혈|소송|항소|변론|증인|합병|매각|차입금|자본잠식")
+NOT_MUST = re.compile(r"퍼블리싱|판권|\[게임뉴스\]|소식 외|이벤트|업데이트|주간|종합|특징주|목표가")
+
+
+def must(it: dict) -> bool:
+    t = it["title"]
+    if NOT_MUST.search(t) or len(it.get("body") or it.get("description") or "") < 80:
+        return False
+    return bool((FUND.search(t) and (LINE.search(t) or KAKAO.search(t))) or (LINEGAMES.search(t) and MUST.search(t)))
+
+
 def on_topic(it: dict) -> bool:
     """앵커·룽고가 안 나오는 기사는 라인게임즈 이야기가 제목에 드러난 것만 본다(실적·신작 기사의 한 줄 언급 제외)."""
     if it["scope"] == "strong":
@@ -74,7 +86,7 @@ def collect(cfg: dict, since: datetime, until: datetime, backfill: bool) -> list
     found: dict[str, dict] = {}
 
     def add(it: dict, q: str):
-        if not it.get("url") or it["pub_date"] > until.isoformat() or rule_excluded(it["title"]):
+        if not it.get("url") or it["pub_date"] > until.isoformat() or rule_excluded(it["title"]) or "공개된 기사입니다" in it["title"]:
             return
         cur = found.setdefault(it["url"], it)
         cur.setdefault("queries", []).append(q)
@@ -126,7 +138,7 @@ def merge_same_title(items: list[dict], cfg: dict) -> list[dict]:
     return kept
 
 
-PRESS_FIX = {"investchosun.com": "인베스트조선", "fomos.kr": "포모스", "biz.chosun.com": "조선비즈"}
+PRESS_FIX = {"investchosun.com": "인베스트조선", "fomos.kr": "포모스", "biz.chosun.com": "조선비즈", "bizwatch.co.kr": "비즈워치", "thebell.co.kr": "더벨"}
 
 
 def press_name(it: dict) -> str:
@@ -170,11 +182,11 @@ REVIEW_GUIDE = """[작업] 기사마다 본문을 읽고 기준 2·3장에 따�
 def review(items: list[dict], cfg: dict) -> None:
     bs = cfg["review_batch_size"]
 
-    def ask(batch: list[dict]) -> dict:
+    def ask(batch: list[dict], note: str = "") -> dict:
         docs = [{"id": it["id"], "제목": it["title"], "언론사": it["press_name"], "발행": it["pub_date"][:10],
                  "본문": (it.get("body") or it.get("description") or "")[:cfg["max_body_chars"]]} for it in batch]
         try:
-            out = llm.call_json("review", REVIEW_GUIDE, json.dumps(docs, ensure_ascii=False), REVIEW_SCHEMA, 1200 * len(batch) + 500)
+            out = llm.call_json("review", REVIEW_GUIDE + note, json.dumps(docs, ensure_ascii=False), REVIEW_SCHEMA, 1200 * len(batch) + 500)
             return {r["id"]: r for r in out.get("results", []) if r.get("id")}
         except Exception as e:  # noqa: BLE001
             log.error("AI 판정 실패(%d건): %s", len(batch), e)
@@ -188,11 +200,17 @@ def review(items: list[dict], cfg: dict) -> None:
                 for it in batch:
                     it["review"] = res.get(it["id"])
         log.info("AI 판정(%d건씩): 남은 기사 %d건", size, sum(1 for it in items if not it.get("review")))
+    # 꼭 실을 기사인데 빠졌으면 요약만 다시 받는다
+    for it in [x for x in items if x.get("review") and not x["review"].get("keep") and must(x)]:
+        why = it["review"].get("reason", "")
+        r = ask([it], "\n- 담당자가 싣기로 정한 기사다. keep=true로 두고 요약을 쓴다.").get(it["id"])
+        it["review"] = dict(r, keep=True, reason="필수 주제(제목 기준)") if r and r.get("summary") else None
+        log.info("필수 주제라 되살림: %s (AI 사유: %s)", it["title"][:40], why)
     for it in items:
         if it.get("review"):
             continue
         # AI가 응답하지 않아도 제목에 앵커·룽고가 나온 기사는 놓치지 않는다(본문 첫 문장들로 대신)
-        if it["scope"] == "strong" and FUND.search(it["title"]):
+        if must(it) or (it["scope"] == "strong" and FUND.search(it["title"])):
             lead = re.split(r"(?<=다\.)\s+", (it.get("body") or it.get("description") or "").strip())
             it["review"] = {"keep": True, "reason": "AI 미판정(규칙으로 포함)", "importance": 4, "event": it["title"], "no_ai": True,
                             "section": "kakao" if KAKAO.search(it["title"]) else "lungo", "summary": " ".join(lead[:3])[:260]}
@@ -206,7 +224,7 @@ DUP_GUIDE = """[작업] 같은 내용을 다룬 기사끼리 묶는다. 묶음�
 묶는 것:
 - 같은 날의 같은 변론기일·같은 판결·같은 공시·같은 발표를 다룬 기사. 매체, 제목, 강조점, 발행일이 며칠 달라도 묶는다.
 - 변론 예고 기사와 그 변론의 결과 기사, 같은 변론을 며칠 뒤 다시 정리한 기사.
-- 같은 투자·증자 공시의 단신과 그 배경을 풀어 쓴 해설 기사.
+- 같은 투자·증자 공시의 단신과, 그 배경·이유·기대 효과를 며칠에 걸쳐 풀어 쓴 해설 기사.
 묶지 않는 것(반드시 따로 둔다):
 - 변론 차수가 다른 기사(1차 변론과 2차 변론, 2차와 3차).
 - 재판에서 새로 정해진 일(증인 채택, 문서 제출, 다음 기일 지정, 판결)을 전하는 기사와 이전 변론 기사.
