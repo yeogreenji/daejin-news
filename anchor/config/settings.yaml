@@ -3,7 +3,7 @@ site_title: "앵커PE 데일리 뉴스 모니터링"
 cutoff_time: "08:30"        # 전날 08:30 ~ 오늘 08:30
 lookback_hours: 24          # 늦게 검색에 올라온 기사도 잡도록 하루 더 거슬러 검색(이미 처리한 기사는 제외)
 seen_retention_days: 30
-repeat_days: 14             # 최근 며칠 게재분과 같은 사안인지 비교할지
+repeat_days: 10             # 최근 며칠 게재분과 같은 사안인지 비교할지
 
 queries: [앵커PE, 앵커에쿼티파트너스, 앵커에퀴티파트너스, 룽고엔터테인먼트, 룽고, 라인게임즈,
           룽고 라인야후, 앵커 카카오게임즈, 앵커 라인게임즈, 앵커 라인야후, 라인야후, 카카오게임즈]
@@ -27,6 +27,7 @@ models:
     dedupe: "gemini-flash-latest"
 call_interval_sec: 5
 review_batch_size: 5
+ai_minutes: 20              # AI 판정에 쓸 최대 시간(분)
 max_body_chars: 5000
 summary_len: {news: [180, 230], long: [180, 230]}
 summary_len_tolerance: 30

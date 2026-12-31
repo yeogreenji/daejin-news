@@ -10,6 +10,7 @@ import argparse
 import json
 import logging
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -48,6 +49,25 @@ def relevant(text: str) -> str | None:
     if LINEGAMES.search(text) and DEAL.search(text):
         return "weak"
     return None
+
+
+def on_topic(it: dict) -> bool:
+    """앵커·룽고가 안 나오는 기사는 라인게임즈 이야기가 제목에 드러난 것만 본다(실적·신작 기사의 한 줄 언급 제외)."""
+    if it["scope"] == "strong":
+        return True
+    return it["scope"] == "weak" and bool(LINEGAMES.search(it["title"]))
+
+
+def fetch(it: dict) -> None:
+    """본문 읽기. 원문 페이지에서 엉뚱한 제목·매체명을 가져오면 검색 결과 값으로 되돌린다."""
+    title, press = it["title"], it.get("press")
+    fetch_article(it)
+    new = (it.get("title") or "").strip("\ufeff ")
+    if not new or _sim(_bigrams(_norm_title(new)), _bigrams(_norm_title(title))) < 0.35:
+        new = title
+    it["title"] = re.sub(r"^\[더벨\]\s*", "", new.strip("\ufeff "))
+    if "news.google.com" in it["url"]:
+        it["press"] = press
 
 
 def collect(cfg: dict, since: datetime, until: datetime, backfill: bool) -> list[dict]:
@@ -106,7 +126,13 @@ def merge_same_title(items: list[dict], cfg: dict) -> list[dict]:
     return kept
 
 
+PRESS_FIX = {"investchosun.com": "인베스트조선", "fomos.kr": "포모스", "biz.chosun.com": "조선비즈"}
+
+
 def press_name(it: dict) -> str:
+    for dom, name in PRESS_FIX.items():
+        if dom in it["url"]:
+            return name
     google = it.get("press") if "news.google.com" in it["url"] else None
     return (google or press_from_domain(it["url"]) or it.get("press") or "").split("|")[0].strip()
 
@@ -156,11 +182,12 @@ def review(items: list[dict], cfg: dict) -> None:
 
     for size in (bs, 1):                       # 묶음으로 한 번, 빠진 기사는 1건씩 한 번 더
         todo = [it for it in items if not it.get("review")]
-        for i in range(0, len(todo), size):
-            batch = todo[i:i + size]
-            res = ask(batch)
-            for it in batch:
-                it["review"] = res.get(it["id"])
+        batches = [todo[i:i + size] for i in range(0, len(todo), size)]
+        with ThreadPoolExecutor(max_workers=3) as pool:      # 호출 1건이 40초 안팎이라 3개씩 동시에
+            for batch, res in zip(batches, pool.map(ask, batches)):
+                for it in batch:
+                    it["review"] = res.get(it["id"])
+        log.info("AI 판정(%d건씩): 남은 기사 %d건", size, sum(1 for it in items if not it.get("review")))
     for it in items:
         if it.get("review"):
             continue
@@ -176,11 +203,17 @@ DUP_SCHEMA = {"type": "object", "properties": {"groups": {"type": "array", "item
     "type": "object", "properties": {"topic": {"type": "string"}, "ids": {"type": "array", "items": {"type": "string"}}},
     "required": ["topic", "ids"]}}}, "required": ["groups"]}
 DUP_GUIDE = """[작업] 같은 내용을 다룬 기사끼리 묶는다. 묶음마다 1건만 싣는다.
-- 같은 변론기일·같은 판결·같은 공시·같은 발표·같은 의혹 제기를 다루면 매체, 제목, 강조점, 발행일이 며칠 달라도 한 묶음이다.
-- 변론 전 예고 기사와 그 변론의 결과 기사도 한 묶음이다. 같은 변론을 며칠 뒤 다시 정리한 기사도 한 묶음이다.
-- 1차 변론과 2차 변론, 1심 판결과 항소, 유상증자와 변론처럼 사건이 다르면 묶지 않는다.
-- 앞 기사에 없던 새 사실(새 결정·새 공시·새로 드러난 문건)이 중심인 기사는 따로 둔다. 배경 설명만 겹치는 것은 중복이 아니다.
-- 2건 이상인 묶음만 적는다. 한 id는 한 묶음에만 넣는다."""
+묶는 것:
+- 같은 날의 같은 변론기일·같은 판결·같은 공시·같은 발표를 다룬 기사. 매체, 제목, 강조점, 발행일이 며칠 달라도 묶는다.
+- 변론 예고 기사와 그 변론의 결과 기사, 같은 변론을 며칠 뒤 다시 정리한 기사.
+- 같은 투자·증자 공시의 단신과 그 배경을 풀어 쓴 해설 기사.
+묶지 않는 것(반드시 따로 둔다):
+- 변론 차수가 다른 기사(1차 변론과 2차 변론, 2차와 3차).
+- 재판에서 새로 정해진 일(증인 채택, 문서 제출, 다음 기일 지정, 판결)을 전하는 기사와 이전 변론 기사.
+- 증자 공시 기사와, 그 증자가 앵커PE·룽고 소송에 미치는 영향이나 주주 반발처럼 별개의 쟁점이 중심인 기사.
+- 유상증자 결정과 유상증자 철회처럼 다른 결정. 소송 기사와 회사 실적·구조조정 기사.
+배경 설명(소송 경위, 지분율)이 겹치는 것만으로는 묶지 않는다. 기사마다 ‘사건’에 적힌 날짜와 내용을 비교한다.
+2건 이상인 묶음만 적는다. 한 id는 한 묶음에만 넣는다."""
 
 
 def dedupe(new: list[dict], old: list[dict], cfg: dict) -> tuple[list[dict], list[tuple[dict, str]]]:
@@ -212,6 +245,45 @@ def dedupe(new: list[dict], old: list[dict], cfg: dict) -> tuple[list[dict], lis
             drop[m["id"]] = best
             best.setdefault("also", []).extend([ref(m)] + m.get("also", []))
     return [x for x in new if x["id"] not in drop], [(x, drop[x["id"]]["title"]) for x in new if x["id"] in drop]
+
+
+def dedupe_by_week(records: list[dict], old: list[dict], cfg: dict):
+    """발행일 순서로 일주일씩(최대 30건) 비교한다. 기간을 길게 한꺼번에 묶으면 다른 사건까지 합쳐지기 때문."""
+    records.sort(key=lambda r: r["pub_date"])
+    kept, dups, i = [], [], 0
+    while i < len(records):
+        end = datetime.fromisoformat(records[i]["pub_date"]) + timedelta(days=7)
+        j = i
+        while j < len(records) and j - i < 30 and datetime.fromisoformat(records[j]["pub_date"]) < end:
+            j += 1
+        cut = (datetime.fromisoformat(records[i]["pub_date"]) - timedelta(days=cfg["repeat_days"])).isoformat()
+        near = [r for r in old + kept if r["pub_date"] >= cut]
+        ok, ng = dedupe(records[i:j], near, cfg)
+        kept += ok
+        dups += ng
+        i = j
+    return kept, dups
+
+
+def lengthen(records: list[dict], src: dict, cfg: dict) -> None:
+    """실을 기사 가운데 요약이 너무 짧은 것은 한 번 더 써서, 더 충실하고 근거가 있으면 바꾼다."""
+    short = [r for r in records if len(r["summary"]) < 165 and len(src[r["id"]].get("body") or "") > 600]
+    for i in range(0, len(short), 4):
+        part = short[i:i + 4]
+        docs = [{"id": r["id"], "제목": r["title"], "본문": src[r["id"]]["body"][:cfg["max_body_chars"]]} for r in part]
+        guide = REVIEW_GUIDE + "\n- 이 기사들은 이미 싣기로 했다. keep=true로 두고 요약만 다시 쓴다. 요약은 네 문장, 최소 180자, 최대 230자."
+        try:
+            out = llm.call_json("review", guide, json.dumps(docs, ensure_ascii=False), REVIEW_SCHEMA, 1200 * len(part) + 500)
+        except Exception as e:  # noqa: BLE001
+            log.error("요약 다시 쓰기 실패: %s", e)
+            continue
+        res = {x.get("id"): x for x in out.get("results", [])}
+        for r in part:
+            tmp = dict(src[r["id"]], review={"keep": True, "summary": (res.get(r["id"]) or {}).get("summary") or ""})
+            verify_summaries([tmp], cfg)
+            new = to_curly_quotes(ensure_one_bold(plain_style(tmp["review"]["summary"].strip()))) if tmp["review"]["summary"] else ""
+            if len(r["summary"]) < len(new) <= 290:
+                r["summary"] = new
 
 
 # ── 저장 ────────────────────────────────────────
@@ -278,13 +350,13 @@ def main(argv=None) -> None:
     n_all = len(items)
     items = [it for it in items if it["url"] not in known and (a.since or it["url"] not in state["seen"])]
     with ThreadPoolExecutor(max_workers=8) as pool:
-        list(pool.map(fetch_article, items))
+        list(pool.map(fetch, items))
     for it in items:
         it["press_name"] = press_name(it)
         it["scope"] = relevant(" ".join([it["title"], it.get("description", ""), it.get("body", "")]))
-    cands = merge_same_title([it for it in items if it["scope"]], cfg)
+    cands = merge_same_title([it for it in items if on_topic(it)], cfg)
     log.info("수집 %d건 → 신규 %d건 → 관련 회사가 함께 나온 기사 %d건", n_all, len(items), len(cands))
-    llm.DEADLINE[0] = None
+    llm.DEADLINE[0] = time.time() + cfg["ai_minutes"] * 60     # 넘으면 판정된 것까지만 저장하고 나머지는 다음 실행 때
     review(cands, cfg)
     failed = [it for it in cands if not it.get("review")]
     verify_summaries([it for it in cands if it.get("review")], cfg)
@@ -296,8 +368,11 @@ def main(argv=None) -> None:
     cut = (since - timedelta(days=cfg["repeat_days"])).strftime("%Y-%m-%d")
     old = [r for r in published if r["pub_date"][:10] >= cut]
     before = {r["id"]: len(r.get("also", [])) for r in old}
-    records, dups = dedupe(records, old, cfg)
+    llm.DEADLINE[0] = time.time() + 480
+    records, dups = dedupe_by_week(records, old, cfg)
+    lengthen(records, {it["id"]: it for it in cands}, cfg)
     excluded += [ex(r, "중복", "같은 내용: " + t[:60]) for r, t in dups]
+    log.info("AI 호출 %s", {k: v for k, v in llm.STATS.items() if k != "errors"})
     log.info("게재 %d건, 중복 %d건, 제외 %d건, 판정 실패 %d건", len(records), len(dups), len(excluded) - len(dups), len(failed))
 
     def slot(x: dict) -> str:
