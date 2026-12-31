@@ -1,0 +1,47 @@
+{
+ "date": "2026-09-15",
+ "items": [
+  {
+   "id": "f5dc1fd2e189",
+   "title": "라인게임즈, 300억원 규모 유상증자 철회…“라인야후-룽고 소송과는 무관”",
+   "url": "https://www.newsis.com/view/NISX20260915_0003790867",
+   "press": "뉴시스",
+   "press_name": "뉴시스",
+   "reporter": "이주영",
+   "pub_date": "2026-09-15T18:02:00+09:00",
+   "date_label": "26.09.15",
+   "section": "lungo",
+   "subsection": "lungo",
+   "importance": 5,
+   "event": "2026년 9월 15일, 라인게임즈가 300억 원 규모의 유상증자 계획을 철회함.",
+   "summary": "라인게임즈는 운영자금 확보를 위해 추진했던 약 300억 원 규모의 주주배정 유상증자 계획을 전면 철회했다. 회사는 내외부 시장 상황을 고려한 결정이라며 현재 진행 중인 라인야후와 룽고엔터테인먼트 간 소송과는 무관하다고 밝혔다. **룽고는 과거 라인게임즈 투자와 관련해 풋옵션을 행사하고 2235억 원 규모의 주식매매대금 청구소송 항소심을 진행 중이다.** 라인게임즈는 이번 결정과 해당 소송 사이에 연관성이 없다는 입장을 보였다.",
+   "reason": "라인게임즈 유상증자 철회 및 룽고 소송 관련",
+   "tags": [],
+   "series": null,
+   "also": [
+    {
+     "press": "전자신문",
+     "url": "https://www.etnews.com/20260915000452",
+     "title": "라인게임즈, 300억원 유상증자 철회... “라인야후·룽고 소송과 무관”"
+    },
+    {
+     "press": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DX0tabEpYNXUzT2w4bTNNYWo5SGhKRy1tWFVsUTF2TlNDQzNPbXJGMkxpTzlnQ1dKTTBRWlpsamZybXBMV2t4VHR1Wjhadw?oc=5",
+     "title": "라인게임즈, 300억원 유상증자 철회... “라인야후·룽고 소송과 무관”"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "title": "라인게임즈, 주주배정 유상증자 철회…\"시장 상황 종합 고려\"",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=700817",
+   "press": "디지털투데이",
+   "pub_date": "2026-09-15T17:58:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "라인게임즈의 단순 유상증자 철회 기사로 관련성 낮음"
+  }
+ ],
+ "generated_at": "2026-12-31T13:10+09:00"
+}

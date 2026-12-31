@@ -1,0 +1,25 @@
+{
+ "date": "2026-09-28",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 라인게임즈 및 액토즈소프트 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=61080",
+   "press": "게임뷰",
+   "pub_date": "2026-09-28T19:08:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "게임 신작 출시 및 이벤트 관련 단신으로 무관함"
+  },
+  {
+   "title": "[Game & Now] ‘도깨비의세계’ 캐릭터명 선점 흥행…라인게임즈 신작 공개 검증",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1725897",
+   "press": "EBN",
+   "pub_date": "2026-09-28T17:12:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "카카오게임즈와 라인게임즈의 신작 및 게임 이벤트 소식"
+  }
+ ],
+ "generated_at": "2026-12-31T13:10+09:00"
+}
