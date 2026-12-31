@@ -9,6 +9,7 @@ on:
   schedule:               # 앞 작업이 안 돈 날 대비(이미 처리한 날은 바로 끝남)
     - cron: "10 1 * * *"  # 10:10 KST
     - cron: "10 4 * * *"  # 13:10 KST
+    - cron: "40 8 * * *"  # 17:40 KST(무료 AI 한도가 17시에 초기화된 뒤 남은 기사 재판정)
   push:
     branches: [main]
     paths: ["anchor/backfill.txt"]   # 이 파일의 날짜부터 지난 기사를 채운다

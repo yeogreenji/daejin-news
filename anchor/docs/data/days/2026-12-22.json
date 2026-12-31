@@ -1,36 +1,16 @@
 {
  "date": "2026-12-22",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "718216bd63dd",
    "title": "[단독] 칼라일에 투썸플레이스 가맹점주들 반기… 세 번째 돈 빼가기 제동",
    "url": "https://biz.chosun.com/distribution/food/2026/12/22/FBEYX4IRN5E3TOZ6M22YQUSQXU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "press": "조선비즈",
-   "press_name": "조선비즈",
-   "reporter": "",
    "pub_date": "2026-12-22T07:00:00+09:00",
-   "date_label": "26.12.22",
    "section": "ref",
-   "subsection": "앵커PE",
-   "importance": 5,
-   "event": "2026년 12월 투썸플레이스 가맹점주들이 칼라일의 유상감자에 이의 제기",
-   "summary": "사모펀드 운용사 칼라일그룹이 유상감자를 통해 투썸플레이스 투자금 694억원을 회수하려던 계획이 가맹점주들의 이의 제기로 제동이 걸렸다. **투썸플레이스 가맹점주 측은 최근 본사가 추진하는 유상감자에 채권자 자격으로 이의를 제기했다.** 상법상 유상감자를 추진하는 기업은 이의를 제기한 채권자에게 채무를 변제하거나 상당한 담보를 제공하는 등의 조치를 해야 한다. 이번 감자까지 마무리되면 칼라일의 누적 회수액은 1274억원에 달한다.",
-   "reason": "칼라일의 투썸플레이스 유상감자 및 가맹점주 이의 제기",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "라인게임즈 '엠버 앤 블레이드', 4개 액트와 신규 무기 앞세워 1월 출격",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63427",
-   "press": "게임뷰",
-   "pub_date": "2026-12-22T11:20:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 신작 게임 출시 안내로 제외"
-  }
- ],
- "generated_at": "2026-12-31T14:42+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

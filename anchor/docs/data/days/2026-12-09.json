@@ -2,44 +2,6 @@
  "date": "2026-12-09",
  "items": [
   {
-   "id": "2f334a4e4d13",
-   "title": "조직 슬림화 마친 라인게임즈, 2027년 PC·콘솔 신작 실적 검증",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63039",
-   "press": "게임뷰",
-   "press_name": "게임뷰",
-   "reporter": "박상범",
-   "pub_date": "2026-12-09T21:18:00+09:00",
-   "date_label": "26.12.09",
-   "section": "ref",
-   "subsection": "라인게임즈",
-   "importance": 3,
-   "event": "2026-12-09 라인게임즈 2026년 실적 정리 및 2027년 신작 계획 공개",
-   "summary": "라인게임즈는 올해 조직 슬림화와 비용 효율화를 거쳐 PC·콘솔 중심으로 포트폴리오를 재정비했다. **내년 상반기부터 ‘엠버 앤 블레이드’를 비롯한 PC와 콘솔 신작들이 순차적으로 상업화 시험대에 오른다.** 기존 주력 IP의 해외 권역을 넓히고 유통 채널을 통합한 가운데, 신작들의 초기 관심이 실질적인 매출로 이어질지가 핵심 과제로 꼽힌다.",
-   "reason": "라인게임즈 체질 개선 및 신작 계획",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "bac7868b0a66",
-   "title": "SK, 6000억 넣은 시그넷 700억에 손절…5년 수업료",
-   "url": "https://biz.sbs.co.kr/article_hub/20000351642?division=NAVER",
-   "press": "SBS",
-   "press_name": "SBS",
-   "reporter": "",
-   "pub_date": "2026-12-09T10:48:00+09:00",
-   "date_label": "26.12.09",
-   "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 5,
-   "event": "2026년 12월 SK일렉링크의 SK시그넷 흡수합병 결정",
-   "summary": "SK㈜가 2021년 인수한 전기차 충전기 업체 SK시그넷을 사모펀드 앵커PE가 최대주주인 SK일렉링크에 매각한다. **9일 금융감독원 전자공시시스템에 따르면 SK시그넷은 이사회에서 SK일렉링크와의 합병을 결의했다.** SK일렉링크가 지분을 사들인 뒤 내년 2월 합병을 마무리할 예정이다.",
-   "reason": "앵커PE가 최대주주인 SK일렉링크의 SK시그넷 인수 및 합병",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
    "id": "efce38397eb7",
    "title": "앵커PE, SK일렉링크·시그넷 합병…전기차 충전사업 볼트온 ‘가속’",
    "url": "https://www.etoday.co.kr/news/view/2658656",
@@ -58,299 +20,11 @@
    "series": null,
    "also": [
     {
-     "press": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OTVZ3bUJtUXBEZkdwT1dMZ0wxd0c5M3E0NGdoTnVBbXNvX1hsTTdudFpnZDdXam8wczNQTXQzZ1VvdDJ5OTJjMThxX3NWYy1saWhybQ?oc=5",
-     "title": "앵커PE, SK일렉링크·시그넷 합병…전기차 충전사업 볼트온 '가속'"
+     "press": "SBS",
+     "url": "https://biz.sbs.co.kr/article_hub/20000351642?division=NAVER",
+     "title": "SK, 6000억 넣은 시그넷 700억에 손절…5년 수업료"
     }
    ]
-  },
-  {
-   "id": "7fd02b2b3efa",
-   "title": "민희진 vs 하이브 ‘255억 풋옵션’ 재대결…1심 선고 300일 만",
-   "url": "https://news.tf.co.kr/read/life/2398557.htm",
-   "press": "더팩트",
-   "press_name": "더팩트",
-   "reporter": "정예은",
-   "pub_date": "2026-12-09T00:01:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026년 12월 9일, 서울고법에서 하이브와 민희진 전 대표 간 주식 매매대금 청구 소송 항소심 첫 변론기일이 열림.",
-   "summary": "하이브와 민희진 전 어도어 대표가 255억 원대 풋옵션 대금을 두고 벌이는 소송의 항소심 첫 변론기일이 진행됐다. **서울고법 민사12-3부는 민 전 대표가 하이브를 상대로 낸 주식 매매대금 청구 소송 첫 변론기일을 열고 양측의 입장을 들었다.** 앞서 1심 재판부는 주주 간 계약 해지 사유가 없다고 보고 하이브가 민 전 대표 등에게 풋옵션 대금을 지급하라고 판결했다. 하이브는 1심 판결에 불복해 항소했으며, 항소심에서는 계약 해지를 정당화할 중대한 위반 행위가 있었는지가 핵심 쟁점이 될 전망이다.",
-   "reason": "하이브와 민희진 전 대표 255억 풋옵션 소송 항소심",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "01669b502460",
-   "title": "뉴진스 완전체 컴백은 없는데…민희진VS하이브, 오늘(9일) 255억 풋옵션 2라운드 [MD투데이]",
-   "url": "https://www.mydaily.co.kr/page/view/2026120816522648637",
-   "press": "마이데일리",
-   "press_name": "마이데일리",
-   "reporter": "강다윤",
-   "pub_date": "2026-12-09T01:00:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "서울고법, 민희진 전 어도어 대표 대 하이브 풋옵션 소송 항소심 변론기일 개최",
-   "summary": "청구 소송의 항소심 첫 변론기일을 연다. **지난 2월 1심 판결 이후 약 10개월 만이다.** 앞서 민 전 대표는 지난 2024년 11월 하이브에 자신이 보유한 어도어 주식에 대한 풋옵션 행사를 통보했다. 그러나 하이브는 이미 주주...",
-   "reason": "풋옵션 및 주주간계약 관련 분쟁 소송 기사로 업계 판례/분쟁 참고 대상",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "28c1af72a584",
-   "title": "갈라진 뉴진스…민희진 vs 하이브 ‘225억 풋옵션’ 항소심 오늘 시작",
-   "url": "https://www.mt.co.kr/society/2026/12/09/2026120906072533241",
-   "press": "머니투데이",
-   "press_name": "머니투데이",
-   "reporter": "",
-   "pub_date": "2026-12-09T06:35:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026년 12월 9일, 민희진 전 어도어 대표와 하이브 간 255억원 풋옵션 소송 항소심 시작",
-   "summary": "민희진 전 어도어 대표와 연예기획사 하이브 간 255억원 상당의 풋옵션 소송 항소심 첫 변론기일이 9일 열렸다. 하이브는 민 전 대표가 계약을 위반해 주주 간 계약이 해지됐고 풋옵션 지급 의무가 없다고 주장했다. 반면 민 전 대표는 계약이 해지되지 않은 상태에서 풋옵션을 행사했기 때문에 대금 청구권이 있다고 반박했다. **1심 재판부는 하이브는 민 전 대표에게 255억원 상당을 지급하라고 판결했으나 하이브는 불복해 항소했다.**",
-   "reason": "풋옵션 및 주주간계약 관련 분쟁 항소심",
-   "tags": [],
-   "series": null,
-   "also": [
-    {
-     "press": "뉴시스",
-     "url": "https://www.newsis.com/view/NISX20261208_0003900823",
-     "title": "민희진 vs 하이브 '225억 풋옵션' 소송 항소심 오늘 시작"
-    },
-    {
-     "press": "",
-     "url": "http://www.stoo.com/article.php?aid=110285415325",
-     "title": "민희진vs하이브 '255억' 풋옵션 소송 항소심, 오늘(9일) 시작"
-    }
-   ]
-  },
-  {
-   "id": "5f41d3c111fa",
-   "title": "반토막 난 뉴진스 두고…민희진, 하이브와 255억 풋옵션 항소심",
-   "url": "https://www.sportschosun.com/entertainment/2026-12-09/202612090100054930004160",
-   "press": "스포츠조선",
-   "press_name": "스포츠조선",
-   "reporter": "백지은",
-   "pub_date": "2026-12-09T07:54:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026-12-09 민희진 전 어도어 대표의 풋옵션 소송 항소심 첫 변론기일 열림",
-   "summary": "**민희진 전 어도어 대표가 하이브를 상대로 제기한 주식매매대금 청구소송 항소심 첫 변론기일이 열렸다.** 민 전 대표는 2024년 하이브를 떠나면서 풋옵션 행사를 통보했으나, 하이브는 주주간 계약이 해지되어 대금 지급 의무가 없다고 맞섰다. 앞서 재판부는 하이브가 민 전 대표에게 약 255억원의 풋옵션 대금을 지급하라고 판결했으나 하이브가 항소했다.",
-   "reason": "풋옵션 주식매매대금 청구소송 항소심 변론기일 진행",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "454384ef8d6d",
-   "title": "뉴진스 완전체 불발 속..민희진vs하이브, ‘255억’ 풋옵션 소송 오늘(9일) 2심",
-   "url": "https://www.starnewskorea.com/star/2026/12/09/2026120908160139549",
-   "press": "스타뉴스",
-   "press_name": "스타뉴스",
-   "reporter": "최혜진",
-   "pub_date": "2026-12-09T08:29:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026년 12월 9일 민희진 전 어도어 대표와 하이브의 255억 원 규모 풋옵션 소송 항소심 첫 변론기일 진행",
-   "summary": "**하이브와 민희진 전 어도어 대표(현 오케이 레코즈 대표)가 255억 원 규모의 풋옵션 대금을 두고 벌이는 소송의 항소심이 진행된다.** 9일 오전 10시 10분 서울고법 민사12-3부(서승렬 장석조 함상훈 부장판사)는 민 전 대표가...",
-   "reason": "투자자와 대주주 간 풋옵션 소송 항소심 진행을 다룬 업계 분쟁 관련 기사",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "a4f81e3521b1",
-   "title": "민희진-하이브 ‘255억 풋옵션’ 2심 시작…‘뉴진스 탬퍼링’ 공방 재점화",
-   "url": "https://www.newsis.com/view/NISX20261209_0003901787",
-   "press": "뉴시스",
-   "press_name": "뉴시스",
-   "reporter": "이승주",
-   "pub_date": "2026-12-09T11:56:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026-12-09 민희진-하이브 255억 풋옵션 소송 2심 변론기일",
-   "summary": "민희진 전 어도어 대표와 하이브 간 255억원 상당의 풋옵션 주식매매대금 청구 소송 항소심 첫 변론기일이 열렸다. 하이브 측은 민 전 대표의 탬퍼링 행위가 주주간 계약 중대한 위반이라고 주장했다. **민 전 대표 측은 하이브가 풋옵션 행사 사유로 삼지도 않은 경영권 찬탈 주장을 하고 있다고 반박했다.** 재판부는 주주 간 계약의 성격과 권리관계 부담 등에 대해 항소심에서 판단하겠다고 밝혔다.",
-   "reason": "풋옵션 소송 항소심 진행 관련 업계 판례 참고 기사",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "354747ae52cd",
-   "title": "하이브·민희진 ‘225억 풋옵션’ 2심…“1심 잘못”vs“뉴진스 빼가기 실체 없어”",
-   "url": "https://www.news1.kr/society/court-prosecution/6381105",
-   "press": "뉴스1",
-   "press_name": "뉴스1",
-   "reporter": "장시온",
-   "pub_date": "2026-12-09T13:13:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026-12-09 민희진 전 어도어 대표와 하이브의 풋옵션 소송 항소심 첫 변론기일",
-   "summary": "**민희진 전 어도어 대표와 하이브가 255억 원대 풋옵션 대금 소송 항소심에서 민 전 대표 손을 들어준 1심 판단을 두고 충돌했다.** 하이브 측은 1심이 객관적 증거를 외면한 채 민 전 대표에게 유리한 일부 증거만을 토대로...",
-   "reason": "풋옵션 관련 주주간계약 분쟁 항소심 진행",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "f3d75ba27861",
-   "title": "하이브 “새 증거 확보” vs 민희진 “음모” ‘255억 풋옵션’ 항소심 격돌",
-   "url": "http://www.celuvmedia.com/article.php?aid=1796789057532306007",
-   "press": "셀럽미디어",
-   "press_name": "셀럽미디어",
-   "reporter": "신아람",
-   "pub_date": "2026-12-09T13:20:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026년 12월 9일, 민희진 전 어도어 대표와 하이브의 255억 원 상당 풋옵션 대금 청구 소송 항소심 첫 변론기일 개최",
-   "summary": "민희진 전 어도어 대표와 하이브가 255억 원 상당의 풋옵션 대금을 둘러싼 항소심 첫 변론기일부터 팽팽하게 맞섰다. 서울고등법원 민사12-3부는 9일 민 전 대표 등 3명이 하이브를 상대로 낸 주식매매대금 청구 소송 항소심 첫 변론기일을 진행했다. 하이브 측은 뉴진스 성과 독차지를 위한 탬퍼링 실행이 주주 간 계약 중대한 위반에 해당한다고 주장한 반면, 민 전 대표 측은 풋옵션 행사 요건이 갖춰졌으며 하이브의 계약 해지가 부당하다고 반박했다. **재판부는 주주 간 계약의 법적 성격과 개별 조항의 해석을 항소심의 주요 쟁점으로 짚었으며, 다음 변론기일은 내년 1월 13일에 열린다.**",
-   "reason": "하이브와 민희진 255억 풋옵션 항소심 첫 변론",
-   "tags": [],
-   "series": null,
-   "also": [
-    {
-     "press": "데일리안",
-     "url": "https://www.dailian.co.kr/news/view/1725246/?sc=Naver",
-     "title": "255억 풋옵션 항소심 첫 변론…하이브 “새 증거 확보” vs 민희진 “실체 없는 음모”"
-    },
-    {
-     "press": "일간스포츠",
-     "url": "https://isplus.com/article/view/isp202612090079",
-     "title": "하이브 “탬퍼링 새 증거 확보” vs 민희진 “음모론”, ‘255억 풋옵션’ 항소심 격돌"
-    }
-   ]
-  },
-  {
-   "id": "cc6237936f18",
-   "title": "하이브 “민희진, 뉴진스 계약 해지 주도한 증거 확보”…255억 풋옵션 항소심 공방",
-   "url": "https://www.slist.kr/news/articleView.html?idxno=788455",
-   "press": "싱글리스트",
-   "press_name": "싱글리스트",
-   "reporter": "강보라",
-   "pub_date": "2026-12-09T15:14:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026년 12월 9일 하이브-민희진 255억원 풋옵션 항소심 첫 변론기일 개최",
-   "summary": "서울고등법원은 9일 민희진 전 어도어 대표 등이 하이브를 상대로 제기한 255억원 규모의 주식매매대금 청구 소송 항소심 첫 변론기일을 열었다. **하이브는 민 전 대표가 뉴진스 전속계약 해지 과정에 관여했다는 새로운 자료를 확보했다고 주장했다.** 반면 민 전 대표 측은 멤버들의 자발적 판단이며 탬퍼링 주장을 반박했고, 재판부는 주주 간 계약의 법적 성격을 심리한다.",
-   "reason": "풋옵션 대금 소송 항소심 공방",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "f657c89d6bea",
-   "title": "‘풋옵션’ 2심서 하이브 “뉴진스 빼가기 증거 확보” VS 민희진 “멤버들 결정”",
-   "url": "https://news.jtbc.co.kr/article/NB12332150?influxDiv=NAVER",
-   "press": "JTBC",
-   "press_name": "JTBC",
-   "reporter": "터뉴스팀",
-   "pub_date": "2026-12-09T16:58:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026년 12월 하이브와 민희진 전 대표 간 풋옵션 소송 항소심",
-   "summary": "하이브와 민희진 전 어도어 대표가 255억 원 규모의 풋옵션을 두고 법정에서 공방을 벌였다. **서울고법은 9일 민 전 대표 등이 하이브를 상대로 제기한 주식매매대금 청구 소송의 항소심 첫 변론기일을 열었다.** 하이브 측은 새로운 증거를 확보했다고 주장했고, 민 전 대표 측은 탬퍼링 의혹을 반박했다.",
-   "reason": "풋옵션 및 주주간계약 관련 주요 소송 2심 변론기일 보도",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "6fca4bacfcba",
-   "title": "하이브-민희진, ‘풋옵션’ 2심서 ‘뉴진스 계약 해지’ 공방",
-   "url": "https://www.ytn.co.kr/_ln/0103_202612091721559816",
-   "press": "YTN",
-   "press_name": "YTN",
-   "reporter": "",
-   "pub_date": "2026-12-09T17:21:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026년 12월 9일 하이브-민희진 풋옵션 소송 2심 변론기일 개최",
-   "summary": "하이브와 민희전 전 어도어 대표 사이 255억 원 규모 풋옵션 소송 항소심에서 뉴진스 전속계약 해지 과정을 두고 양측이 공방을 벌였다. 서울고등법원은 민희진 전 대표 등 3명이 하이브를 상대로 낸 주식 매매대금 청구 소송 항소심 첫 변론기일을 열었다. 하이브 측은 민 전 대표가 뉴진스의 전속계약 해지를 주도했다는 증거를 확보했다고 주장했다. **민 전 대표 측은 계약 해지는 뉴진스 멤버들이 스스로 내린 결정이라고 반박했다.**",
-   "reason": "풋옵션 및 주주 간 계약 관련 소송 항소심 기사",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "19f2af952830",
-   "title": "‘새 증거’ 하이브VS‘음모론’ 민희진...255억원 풋옵션 항소심 공방 [MTN 현장+]",
-   "url": "https://news.mtn.co.kr/article/2026120911301972125",
-   "press": "MTN",
-   "press_name": "MTN",
-   "reporter": "",
-   "pub_date": "2026-12-09T17:34:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026년 12월 9일 서울고등법원, 민희진 전 대표가 제기한 주식 매매대금 청구 소송 항소심 첫 변론기일 개최",
-   "summary": "서울고등법원은 9일 민희진 전 대표가 하이브를 상대로 낸 주식 매매대금 청구 소송의 첫 변론기일을 열고 양측의 공방을 들었다. **하이브 측은 뉴진스 전속계약 해지 설계와 관련된 새로운 증거를 확보했다고 주장했으며, 민 전 대표 측은 계약 해지 이후의 사정을 끌어모은 음모론에 불과하다고 반박했다.** 재판부는 주주간계약의 성격과 개별 조항의 해석이 주요 쟁점이라고 설명했다. 다음 변론기일은 내년 1월 13일 열릴 예정이다.",
-   "reason": "하이브와 민희진 전 대표 간의 255억 풋옵션 항소심 공방",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "200af67e736a",
-   "title": "민희진 ‘255억 풋옵션’ 2심 시작…하이브, 주식 양도 청구 반소",
-   "url": "https://www.etoday.co.kr/news/view/2658765",
-   "press": "이투데이",
-   "press_name": "이투데이",
-   "reporter": "조소현",
-   "pub_date": "2026-12-09T12:28:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 4,
-   "event": "2026-12-09 민희진 전 어도어 대표와 하이브 간 255억 원 풋옵션 소송 항소심 진행",
-   "summary": "민희진 전 어도어 대표가 하이브를 상대로 낸 255억 원 규모의 주식매매대금 청구 소송 항소심 첫 변론기일이 9일 서울고법에서 열렸다. 하이브는 항소심에서 콜옵션 행사에 따른 어도어 주식 양도를 요구하는 반소를 제기했다. **하이브 측은 계약 해지에 필요한 신뢰관계 파괴 요건에 관한 1심 판단이 대법원 판례에 반한다고 주장했다.** 이에 민 전 대표 측은 템퍼링 주장은 실체가 없으며 풋옵션이 적법하게 행사됐다고 반박했다.",
-   "reason": "풋옵션 및 주주간계약 위반 관련 소송 판례 참고용",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "101191100b21",
-   "title": "하이브, 뉴진스 탬퍼링 새 증거 꺼냈다…민희진 255억 풋옵션 항소심",
-   "url": "https://www.sportschosun.com/entertainment/2026-12-09/202612090100057480004371",
-   "press": "스포츠조선",
-   "press_name": "스포츠조선",
-   "reporter": "백지은",
-   "pub_date": "2026-12-09T14:32:00+09:00",
-   "date_label": "26.12.09",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 4,
-   "event": "2026-12-09 하이브-민희진 어도어 풋옵션 항소심 1차 변론기일 개최",
-   "summary": "**9일 서울고등법원에서 민 전 대표와 어도어 전 임원 두 명이 하이브를 상대로 제기한 주식매매대금 청구소송 항소심 1차 변론기일이 열렸다.** 1심 재판부는 2월 하이브가 민 전 대표에게 약 255억원의 풋옵션 대금을 지급하라고 판결했으나 하이브는 판결에 불복했다. 하이브 측은 민 전 대표의 뉴진스 빼내기가 주주간계약의 중대한 위반사항이었다고 주장했다. 반면 민 전 대표 측은 풋옵션 행사 요건이 갖춰졌기 때문에 하이브의 계약 해지가 적법했는지가 주요 쟁점이라고 맞섰다.",
-   "reason": "하이브와 민희진 전 대표 간 어도어 풋옵션 항소심 1차 변론기일",
-   "tags": [],
-   "series": null,
-   "also": []
   },
   {
    "id": "2815855105ea",
@@ -371,114 +45,113 @@
    "series": null,
    "also": [
     {
-     "press": "매일경제",
-     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235399",
-     "title": "하이브·민희진 '풋옵션' 2심…하이브 \"뉴진스 빼가기 새 증거 확보\""
+     "press": "셀럽미디어",
+     "url": "http://www.celuvmedia.com/article.php?aid=1793777072530349007",
+     "title": "민희진 256억원 풋옵션 소송, 12월 항소심 시작"
     },
     {
-     "press": "매일경제",
-     "url": "https://www.mk.co.kr/article/12229960",
-     "title": "하이브, 민희진과 ‘255억 풋옵션’ 2심서 반격…“뉴진스 빼가기 새 증거 확보”"
+     "press": "뉴스1",
+     "url": "https://www.news1.kr/society/court-prosecution/6377194",
+     "title": "‘민희진 VS 하이브’ 풋옵션 소송 2라운드 시작[주목, 이주의 재판]"
     },
     {
-     "press": "TV조선",
-     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990198.html",
-     "title": "하이브, 민희진 '풋옵션' 2심서 \"'뉴진스 빼가기' 새 증거 확보\""
+     "press": "news.tvchosun.com",
+     "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/06/2026120690008.html",
+     "title": "민희진-하이브 ‘255억 풋옵션’ 항소심 9일 시작"
+    },
+    {
+     "press": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261205042500004?input=1195m",
+     "title": "민희진-하이브 풋옵션소송 2라운드…尹 ‘호주 도피’ 2심 첫 공판"
+    },
+    {
+     "press": "법률방송뉴스",
+     "url": "https://www.lawtv.kr/news/articleView.html?idxno=61656",
+     "title": "하이브 vs 민희진 2라운드... ‘255억 풋옵션’ 항소심 막 올라"
+    },
+    {
+     "press": "더팩트",
+     "url": "https://news.tf.co.kr/read/life/2398557.htm",
+     "title": "민희진 vs 하이브 ‘255억 풋옵션’ 재대결…1심 선고 300일 만"
+    },
+    {
+     "press": "마이데일리",
+     "url": "https://www.mydaily.co.kr/page/view/2026120816522648637",
+     "title": "뉴진스 완전체 컴백은 없는데…민희진VS하이브, 오늘(9일) 255억 풋옵션 2라운드 [MD투데이]"
+    },
+    {
+     "press": "머니투데이",
+     "url": "https://www.mt.co.kr/society/2026/12/09/2026120906072533241",
+     "title": "갈라진 뉴진스…민희진 vs 하이브 ‘225억 풋옵션’ 항소심 오늘 시작"
+    },
+    {
+     "press": "스포츠조선",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-09/202612090100054930004160",
+     "title": "반토막 난 뉴진스 두고…민희진, 하이브와 255억 풋옵션 항소심"
+    },
+    {
+     "press": "스타뉴스",
+     "url": "https://www.starnewskorea.com/star/2026/12/09/2026120908160139549",
+     "title": "뉴진스 완전체 불발 속..민희진vs하이브, ‘255억’ 풋옵션 소송 오늘(9일) 2심"
+    },
+    {
+     "press": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901787",
+     "title": "민희진-하이브 ‘255억 풋옵션’ 2심 시작…‘뉴진스 탬퍼링’ 공방 재점화"
+    },
+    {
+     "press": "뉴스1",
+     "url": "https://www.news1.kr/society/court-prosecution/6381105",
+     "title": "하이브·민희진 ‘225억 풋옵션’ 2심…“1심 잘못”vs“뉴진스 빼가기 실체 없어”"
+    },
+    {
+     "press": "셀럽미디어",
+     "url": "http://www.celuvmedia.com/article.php?aid=1796789057532306007",
+     "title": "하이브 “새 증거 확보” vs 민희진 “음모” ‘255억 풋옵션’ 항소심 격돌"
+    },
+    {
+     "press": "싱글리스트",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=788455",
+     "title": "하이브 “민희진, 뉴진스 계약 해지 주도한 증거 확보”…255억 풋옵션 항소심 공방"
+    },
+    {
+     "press": "JTBC",
+     "url": "https://news.jtbc.co.kr/article/NB12332150?influxDiv=NAVER",
+     "title": "‘풋옵션’ 2심서 하이브 “뉴진스 빼가기 증거 확보” VS 민희진 “멤버들 결정”"
+    },
+    {
+     "press": "YTN",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612091721559816",
+     "title": "하이브-민희진, ‘풋옵션’ 2심서 ‘뉴진스 계약 해지’ 공방"
+    },
+    {
+     "press": "MTN",
+     "url": "https://news.mtn.co.kr/article/2026120911301972125",
+     "title": "‘새 증거’ 하이브VS‘음모론’ 민희진...255억원 풋옵션 항소심 공방 [MTN 현장+]"
+    },
+    {
+     "press": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2658765",
+     "title": "민희진 ‘255억 풋옵션’ 2심 시작…하이브, 주식 양도 청구 반소"
+    },
+    {
+     "press": "스포츠조선",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-09/202612090100057480004371",
+     "title": "하이브, 뉴진스 탬퍼링 새 증거 꺼냈다…민희진 255억 풋옵션 항소심"
     }
    ]
   }
  ],
  "excluded": [
   {
-   "title": "하이브·민희진 255억 풋옵션 항소심…\"뉴진스 관련 새 증거 확보\"",
-   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091672",
-   "press": "전남일보",
-   "pub_date": "2026-12-09T15:12:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "하이브와 민희진 풋옵션 소송 건"
-  },
-  {
-   "title": "하이브·민희진 '255억 풋옵션' 2심…\"뉴진스 빼가기 새 증거 확보\" vs \"실체 없는 주장\" [MD이슈]",
-   "url": "https://www.mydaily.co.kr/page/view/2026120915073251745",
-   "press": "마이데일리",
-   "pub_date": "2026-12-09T15:17:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "하이브와 민희진의 소송으로 앵커PE와 무관함"
-  },
-  {
-   "title": "하이브 \"뉴진스 복귀 후 탬퍼링 설계 증거 확보\"vs 민희진 측 \"멤버에 조언한 것뿐\"…풋옵션 2심 격돌",
-   "url": "http://www.stoo.com/article.php?aid=110292523312",
-   "press": "Stoo",
-   "pub_date": "2026-12-09T12:54:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "하이브와 민희진 풋옵션 소송 건으로 앵커PE와 무관"
-  },
-  {
-   "title": "라인게임즈 ‘어메이징 슬롯 서바이버’, 뱀서라이크X슬롯머신...도파민 ‘팡팡’",
-   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371550",
-   "press": "파이낸셜투데이",
-   "pub_date": "2026-12-09T14:04:00+09:00",
+   "title": "조직 슬림화 마친 라인게임즈, 2027년 PC·콘솔 신작 실적 검증",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63039",
+   "press": "게임뷰",
+   "pub_date": "2026-12-09T21:18:00+09:00",
    "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 신작 게임 출시 리뷰 기사"
-  },
-  {
-   "title": "하이브, '255억 풋옵션' 2심서 \"뉴진스 템퍼링 새 증거\"⋯민희진 측 \"음모론\" : 조이뉴스24",
-   "url": "http://www.joynews24.com/view/2035623",
-   "press": "조이뉴스24",
-   "pub_date": "2026-12-09T15:20:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "하이브와 민희진 전 어도어 대표 간 풋옵션 소송 기사"
-  },
-  {
-   "title": "뉴진스는 쪼개지고..민희진vs하이브, 255억 풋옵션 갈등 새 증거?[스타이슈]",
-   "url": "https://www.starnewskorea.com/music/2026/12/09/2026120914563193107",
-   "press": "스타뉴스",
-   "pub_date": "2026-12-09T15:05:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "민희진 풋옵션 관련 소송으로 앵커PE 무관"
-  },
-  {
-   "title": "[리뷰] 라인게임즈의 뱀서라이크 '어메이징 슬롯 서바이버'",
-   "url": "https://www.greened.kr/news/articleView.html?idxno=356976",
-   "press": "녹색경제신문",
-   "pub_date": "2026-12-09T18:59:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 리뷰 및 출시 기사"
-  },
-  {
-   "title": "민희진·하이브, 255억 풋옵션 소송 2심 시작…오늘(9일) 첫 변론",
-   "url": "http://www.celuvmedia.com/article.php?aid=1796774814532288007",
-   "press": "셀럽미디어",
-   "pub_date": "2026-12-09T09:08:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "하이브와 민희진 풋옵션 소송으로 앵커PE와 무관"
-  },
-  {
-   "title": "'뉴진스 완전체 무산' 하루 만…민희진·하이브, '255억 풋옵션' 2심 본격화",
-   "url": "https://www.xportsnews.com/article/2227343",
-   "press": "엑스포츠뉴스",
-   "pub_date": "2026-12-09T07:26:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  },
-  {
-   "title": "민희진 '255억 풋옵션' vs 하이브 '콜옵션'…계약 해석에 달린 승패",
-   "url": "https://dealsite.co.kr/articles/174365",
-   "press": "딜사이트",
-   "pub_date": "2026-12-09T15:02:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "generated_at": "2026-12-31T14:42+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

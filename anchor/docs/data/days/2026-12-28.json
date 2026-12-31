@@ -1,131 +1,43 @@
 {
  "date": "2026-12-28",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "16320747998a",
    "title": "카카오게임즈, 최대주주 변경 반년…새해 실적 반등 기대감",
    "url": "https://zdnet.co.kr/view/?no=20261228110748",
    "press": "지디넷코리아",
-   "press_name": "지디넷코리아",
-   "reporter": "",
    "pub_date": "2026-12-28T11:16:00+09:00",
-   "date_label": "26.12.28",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 5,
-   "event": "2026년 6월 카카오게임즈 최대주주가 라인야후 출자 SPC로 변경된 이후 미투온 인수와 신작 출시 등 실적 반등 추진",
-   "summary": "카카오게임즈가 최대주주 변경 이후 인수합병과 신작 출시를 통해 실적 반등 기반을 다졌다. 지난 6월 카카오게임즈 최대주주는 라인야후가 출자한 특수목적법인 엘트리플에이인베스트먼트로 변경됐다. 새 경영진은 미투온 인수를 통해 수익원 다변화를 꾀하고 새해 1분기 흑자 전환을 목표로 세웠다. **카카오게임즈는 미투온 인수와 신작 도깨비의세계 흥행을 바탕으로 실적 개선에 나선다.**",
-   "reason": "카카오게임즈 최대주주 변경 및 실적 관련 내용",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "84846ad1f4d7",
-   "title": "한 지붕 카카오·라인게임즈, 투자로 협력 확대···새해 신작 승부",
-   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426045",
-   "press": "시사저널E",
-   "press_name": "시사저널E",
-   "reporter": "장민영",
-   "pub_date": "2026-12-28T14:14:00+09:00",
-   "date_label": "26.12.28",
-   "section": "ref",
-   "subsection": "라인게임즈",
-   "importance": 5,
-   "event": "2026년 12월 28일 카카오게임즈의 라인게임즈 유상증자 참여",
-   "summary": "카카오게임즈는 269억원 규모의 유상증자에 참여해 라인게임즈 지분 40.4%를 보유한 2대 주주가 된다. **양사는 IP 사업 협력과 PC·콘솔 신작 공동 개발을 통해 글로벌 시장 공략에 나선다.**",
-   "reason": "카카오게임즈와 라인게임즈의 지분 투자 및 협력",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "240fd6d5ce12",
    "title": "‘1조 흥행’ 후속작 온다…카카오게임즈, ‘오딘Q’로 2년 적자 끊어낼까",
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518349",
    "press": "핀포인트뉴스",
-   "press_name": "핀포인트뉴스",
-   "reporter": "손예지",
    "pub_date": "2026-12-28T15:34:00+09:00",
-   "date_label": "26.12.28",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026-12-28 카카오게임즈 ‘오딘Q’ 사전예약 일정 및 실적 반등 계획 발표",
-   "summary": "카카오게임즈가 8개 분기 연속 영업적자를 기록한 가운데, 신작 ‘오딘Q: 발키리스콜’의 사전예약과 출시 준비에 돌입했다. **전작 ‘오딘’의 세계관을 이은 하드코어 MMORPG ‘오딘Q’를 내달 26일 출시해 적자 행진에 마침표를 찍을 계획이다.** ‘도깨비의세계’와 ‘POE 2’에 이어 신작 흥행으로 실적 반등에 나선다.",
-   "reason": "카카오게임즈 신작 출시 및 실적 관련 내용",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "5e4a368d976f",
    "title": "[게임스토커] ‘흑자전환 기대감’ 카카오게임즈↑, ‘조정 장기화’ 썸에이지↓",
    "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311759",
    "press": "경향게임스",
-   "press_name": "경향게임스",
-   "reporter": "윤아름",
    "pub_date": "2026-12-28T16:02:00+09:00",
-   "date_label": "26.12.28",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "카카오게임즈 주가 상승 및 흑자전환 목표 발표",
-   "summary": "**특히 카카오게임즈는 기존 신작의 흥행 성과와 미투온 인수에 따른 사업 다각화, 신규 타이틀 출시 등을 기반으로 내년 1분기 영업이익 흑자전환을 목표로 하고 있다.** 이달 중순 조정을 받았던 주가 역시 점진적인...",
-   "reason": "카카오게임즈 흑자전환 및 실적 개선 기대감",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "ff62f469f049",
-   "title": "통매각 접은 카카오엔터, 스토리 떼고 새판 짠다",
-   "url": "https://news.bizwatch.co.kr/article/mobile/2026/12/24/0025",
-   "press": "비즈워치",
-   "press_name": "비즈워치",
-   "reporter": "",
-   "pub_date": "2026-12-28T07:40:00+09:00",
-   "date_label": "26.12.28",
-   "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 4,
-   "event": "2026-12-28 카카오엔터테인먼트 스토리 사업 부문 물적분할 및 매각",
-   "summary": "카카오엔터테인먼트는 스토리 사업부문을 물적분할해 신설법인을 설립하고 지분 전량을 카카오픽코마에 3100억원에 매각하기로 의결했다. **이번 사업 재편은 누적된 자본 조달 부담을 덜고 재무 구조를 개선하기 위한 전략이다.**",
-   "reason": "앵커PE가 주요 주주인 카카오엔터 스토리 사업 부문 매각",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "987a2235a668",
    "title": "[2026 재계결산②] SK, 하이닉스 초호황·에너지 계열사는 재편",
    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451397",
    "press": "연합인포맥스",
-   "press_name": "연합인포맥스",
-   "reporter": "한종화",
    "pub_date": "2026-12-28T08:10:00+09:00",
-   "date_label": "26.12.28",
    "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 4,
-   "event": "2026년 10월 SK㈜, SK시그넷을 앵커PE에 매각 발표",
-   "summary": "SK㈜는 전기차 충전기 제조업체 SK시그넷을 완전자회사로 편입한 뒤 SK일렉링크에 매각한다고 발표했다. **SK는 내년 1분기 SK시그넷을 글로벌 사모펀드 운용사 앵커PE에 매각할 예정이다.** SK시그넷은 매년 적자를 기록하고 있으며 안진회계법인은 2028년 상각 전 영업이익이 마이너스일 것으로 전망했다.",
-   "reason": "앵커PE의 SK시그넷 인수를 내용으로 포함",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "라인게임즈 '창세기전 모바일', 이제 '창세기전 3'로 향한다",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63544",
-   "press": "게임뷰",
-   "pub_date": "2026-12-28T14:04:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 업데이트 및 로드맵 공개 기사"
-  }
- ],
- "generated_at": "2026-12-31T14:42+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

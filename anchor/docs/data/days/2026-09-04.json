@@ -10,47 +10,17 @@
    "reporter": "",
    "pub_date": "2026-09-04T08:22:00+09:00",
    "date_label": "26.09.04",
-   "section": "ref",
-   "subsection": "기타",
+   "section": "anchor",
+   "subsection": "앵커PE",
    "importance": 5,
    "event": "카카오엔터테인먼트 인적분할 및 앵커PE 리파이낸싱 작업 진행 언급",
-   "summary": "카카오엔터테인먼트 리스트럭쳐링과 관련해 현재 진행 중인 앵커PE의 리파이낸싱 작업이 종료되면 이전보다 낮아진 기업가치가 나올 것이라는 전망이 나왔다. **시장 관계자는 앵커PE의 리파이낸싱 작업이 끝난 이후에야 매각 등 후속 작업이 원활해질 수 있다고 내다봤다.** 이번 조치는 향후 카카오엔터테인먼트의 기업공개(IPO) 밸류에이션과도 밀접하게 연관되어 있는 것으로 전해졌다. 업계에서는 앵커PE의 투자금 회수 전략과 리파이낸싱 결과에 촉각을곤두세우고 있다.",
+   "summary": "**앵커PE의 카카오엔터테인먼트 인수금융 리파이낸싱이 끝나면 이전보다 낮아진 기업가치가 나올 것이라는 전망이 제기됐다.** 시장 관계자는 이 작업이 마무리된 뒤에야 매각 등 후속 작업이 원활해질 수 있다고 내다봤다.",
    "reason": "앵커PE 리파이낸싱 및 기업가치 관련 언급",
-   "tags": [
-    "본문 미확보"
-   ],
+   "tags": [],
    "series": null,
    "also": []
   }
  ],
- "excluded": [
-  {
-   "title": "[카카오 리스트럭쳐링] 카카오엔터테인먼트, 인적분할에 IPO 밸류...",
-   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202609010955370960109251",
-   "press": "더벨",
-   "pub_date": "2026-09-04T08:22:00+09:00",
-   "section": "anchor",
-   "stage": "판정",
-   "reason": "지나가는 한 줄 언급"
-  },
-  {
-   "title": "[게임뉴스] 라인게임즈 및 엠게임 소식 외",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=60592",
-   "press": "게임뷰",
-   "pub_date": "2026-09-04T18:08:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "신작 게임 테스트 및 출시 단순 소식"
-  },
-  {
-   "title": "[Game & Now] 카카오게임즈, AI 개발사 투자…스마일게이트 미래 인재 육성",
-   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1722715",
-   "press": "EBN",
-   "pub_date": "2026-09-04T14:46:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "카카오게임즈의 AI 기업 전략적 투자 및 스마일게이트 인재 육성"
-  }
- ],
- "generated_at": "2026-12-31T14:36+09:00"
+ "excluded": [],
+ "generated_at": "2026-12-31T14:46+09:00"
 }

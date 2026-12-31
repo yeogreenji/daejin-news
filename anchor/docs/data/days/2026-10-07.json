@@ -1,74 +1,34 @@
 {
  "date": "2026-10-07",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "8ea1b12dd698",
    "title": "카카오게임즈 ‘도깨비의세계’, 김태환‧이시우 ‘경영 시험대’",
    "url": "https://www.g-enews.com/view.php?ud=20261007155720632338169980b3_1",
    "press": "글로벌이코노믹",
-   "press_name": "글로벌이코노믹",
-   "reporter": "김진태",
    "pub_date": "2026-10-07T17:30:00+09:00",
-   "date_label": "26.10.07",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 4,
-   "event": "2026-10-07 카카오게임즈, 최대주주 변경 후 첫 신작 출시",
-   "summary": "카카오게임즈가 최대주주 변경 이후 새 경영체제에서 선보이는 첫 신작 MMORPG를 출시한다. **카카오는 일부 지분을 매각하고 신규 투자를 유치하면서 LAAA 유한회사가 지분 33.43%로 최대주주 지위에 올랐다.**",
-   "reason": "카카오게임즈 최대주주 변경 및 신작 출시",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "f61bdb42117d",
    "title": "카카오게임즈 ‘도깨비의세계’ 출격 D-1…7분기 연속적자 탈출하나",
    "url": "https://www.ceoscoredaily.com/page/view/2026100710503654996",
    "press": "CEOSCOREDAILY",
-   "press_name": "CEOSCOREDAILY",
-   "reporter": "이예림",
    "pub_date": "2026-10-07T15:04:00+09:00",
-   "date_label": "26.10.07",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026년 10월 7일, 카카오게임즈가 신작 도깨비의세계를 앞세워 7분기 연속 적자 탈출을 시도한다고 보도함",
-   "summary": "카카오게임즈가 신작 MMORPG 도깨비의세계를 앞세워 7분기 연속 이어진 영업적자 탈출에 나선다. 정식 출시를 앞둔 도깨비의세계는 사전 다운로드만으로 애플 앱스토어 인기순위 1위에 올랐다. **회사는 신작 성과와 미투온 인수를 통해 하반기 실적 반등을 모색하고 있다.**",
-   "reason": "카카오게임즈의 신작 출시와 실적 부진 관련 보도",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "afd9f0ed2e1d",
    "title": "‘도깨비의세계’에 쏠린 눈… 슈퍼캣·카겜, 적자 벗어날까",
    "url": "https://it.chosun.com/news/articleView.html?idxno=2023092171558",
    "press": "IT조선",
-   "press_name": "IT조선",
-   "reporter": "천선우",
    "pub_date": "2026-10-07T15:40:00+09:00",
-   "date_label": "26.10.07",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026년 10월 8일, 슈퍼캣과 카카오게임즈가 신작 MMORPG '도깨비의세계'를 출시했다.",
-   "summary": "슈퍼캣이 개발하고 카카오게임즈가 서비스하는 PC·모바일 신작 MMORPG ‘도깨비의세계’가 두 회사의 영업적자 탈출을 가늠할 시험대에 올랐다. ‘도깨비의세계’는 출시 전 사전 다운로드 6시간 만에 앱스토어 인기 1위에 오르는 등 초기 관심을 받았다. **두 회사는 확률형 소환권 판매를 배제하고 멤버십과 외형 아이템 중심의 과금 모델을 채택해 이용자 부담을 낮췄다.** 영업적자를 기록 중인 슈퍼캣과 카카오게임즈가 과금 부담을 낮춘 이번 신작으로 안정적인 매출을 확보하고 실적 회복의 계기를 마련할 수 있을지 주목된다.",
-   "reason": "카카오게임즈 신작 출시 관련 실적 반등 분석",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "카카오게임즈, 4분기 신작 3종 '몰아치기'··· '적자 터널' 돌파 시동 건다",
-   "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=307617",
-   "press": "그린포스트코리아",
-   "pub_date": "2026-10-07T16:40:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  }
- ],
- "generated_at": "2026-12-31T14:37+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

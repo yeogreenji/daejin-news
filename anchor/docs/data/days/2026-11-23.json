@@ -2,63 +2,6 @@
  "date": "2026-11-23",
  "items": [
   {
-   "id": "ba2badbbb605",
-   "title": "라인게임즈, 위플레이 엑스포 첫 참가서 PC 신작 5종 시연…3000명 부스 찾았다",
-   "url": "https://www.wikitree.co.kr/articles/1177077",
-   "press": "위키트리",
-   "press_name": "위키트리",
-   "reporter": "정우진",
-   "pub_date": "2026-11-23T18:58:00+09:00",
-   "date_label": "26.11.23",
-   "section": "ref",
-   "subsection": "라인게임즈",
-   "importance": 3,
-   "event": "2026년 11월 라인게임즈 위플레이 엑스포 참가 및 신작 공개",
-   "summary": "라인게임즈는 중국 상하이에서 열린 ‘위플레이 엑스포 2026’에 처음 참가해 PC 신작 5종을 시연하고 약 3000명의 방문객을 맞았다. **자체 개발작 ‘엠버 앤 블레이드’는 내년 1월 8일 얼리 액세스로 출시될 예정이다.**",
-   "reason": "라인게임즈의 글로벌 게임쇼 참가 및 신작 출시 소식",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "0874f8923efc",
-   "title": "2대주주 TPG, 카카오에 1.5조 국제소송…인적분할 여파는?",
-   "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=46512",
-   "press": "파이낸셜리뷰",
-   "press_name": "파이낸셜리뷰",
-   "reporter": "박영주",
-   "pub_date": "2026-11-23T11:24:00+09:00",
-   "date_label": "26.11.23",
-   "section": "industry",
-   "subsection": "주주간계약·투자 분쟁",
-   "importance": 5,
-   "event": "2026년 11월 TPG가 카카오와 카카오모빌리티 상대로 1.5조원 국제소송 제기",
-   "summary": "소송은 카카오와 TPG 사이에 체결된 주주 간 계약 등에 따라, 카카오모빌리티의 미국 주식예탁증서(ADR) 상장 추진과 관련한 의무를 카카오가 위반했다는 것이 골자다. **카카오모빌리티의 2대 주주인 TPG는 투자금...**",
-   "reason": "카카오모빌리티 2대주주 TPG의 1.5조원 국제소송 제기",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "f2dc1ebcb322",
-   "title": "카카오, 카카오모빌리티 美 상장으로 FI와 갈등 … 1.5조 국제중재 분쟁 휘말려",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/23/2026112350226.html",
-   "press": "뉴데일리",
-   "press_name": "뉴데일리",
-   "reporter": "곽예지",
-   "pub_date": "2026-11-23T13:58:00+09:00",
-   "date_label": "26.11.23",
-   "section": "industry",
-   "subsection": "주주간계약·투자 분쟁",
-   "importance": 5,
-   "event": "2026년 10월 29일, TPG 측이 카카오모빌리티 미국 상장 갈등으로 ICC에 1조5000억원 규모의 국제중재를 신청했다.",
-   "summary": "카카오가 자회사 카카오모빌리티의 미국 증시 상장 문제로 주요 재무적 투자자인 글로벌 사모펀드 운용사 TPG와 1조5000억원 규모의 국제중재 분쟁에 휘말렸다. TPG 측 투자회사는 카카오가 주주간계약에 따른 미국 ADR 상장 의무를 위반했다고 주장하며 지난 10월 ICC 국제중재법원에 중재를 신청했다. **TPG는 비금전적 청구를 포함해 약 11억달러 이상의 청구 가치를 통지했으나, 카카오는 주주간계약 위반 주장을 전면 부인하며 적극적인 대응에 나설 방침이다.** 양측은 상장 추진과 관련한 계약상 책임을 놓고 대립하고 있다.",
-   "reason": "카카오모빌리티 미국 상장 관련 FI와의 국제중재 분쟁",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
    "id": "bc5b4a5fe909",
    "title": "카카오T 2대 주주 TPG, 美상장 반대한 카카오에 1.5조 소송",
    "url": "https://www.donga.com/news/Economy/article/all/20261123/135075976/1",
@@ -75,147 +18,60 @@
    "reason": "카카오모빌리티 주주 TPG의 국제중재 제기",
    "tags": [],
    "series": null,
-   "also": []
-  },
-  {
-   "id": "f4255e0f727b",
-   "title": "카카오, 모빌리티 미국 상장 두고 사모펀드와 1.5조 분쟁",
-   "url": "https://www.hankookilbo.com/news/article/A2026112318190001869?did=NA",
-   "press": "한국일보",
-   "press_name": "한국일보",
-   "reporter": "",
-   "pub_date": "2026-11-23T18:52:00+09:00",
-   "date_label": "26.11.23",
-   "section": "industry",
-   "subsection": "주주간계약·투자 분쟁",
-   "importance": 5,
-   "event": "2026년 11월 23일 TPG 카카오 상대로 1.5조원 손해배상 청구",
-   "summary": "카카오모빌리티의 2대 주주인 사모펀드 TPG가 카카오를 상대로 국제상업회의소 국제중재법원에 1조 5,000억 원 규모의 손해배상 청구를 제기했다. TPG는 카카오가 주주 간 계약에 따른 미국 주식예탁증서 상장 추진 의무를 저버렸다고 주장했다. 카카오는 이사회가 일반 주주 이익을 감안해 상장에 반대했다고 밝혔다. **카카오는 TPG가 일방적으로 산정한 추산 금액이라며 향후 중재 절차에서 적극 대응하겠다고 전했다.**",
-   "reason": "카카오모빌리티 사모펀드 분쟁",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "75d54b153678",
-   "title": "카카오모빌리티 2대주주 TPG, 카카오에 1.5조원 국제 소송",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611230190&t=NN",
-   "press": "한국경제TV",
-   "press_name": "한국경제TV",
-   "reporter": "",
-   "pub_date": "2026-11-23T23:07:00+09:00",
-   "date_label": "26.11.23",
-   "section": "industry",
-   "subsection": "주주간계약·투자 분쟁",
-   "importance": 4,
-   "event": "2026년 11월 23일 TPG가 카카오를 상대로 1조5천억 원대 ICC 국제중재 제기",
-   "summary": "카카오가 카카오모빌리티의 미국 증시 상장을 둘러싸고 2대 주주인 글로벌 사모펀드 운용사 TPG와 1조5천억 원대 국제중재 분쟁에 휘말렸다. 카카오는 TPG 측 투자회사 2곳이 카카오와 카카오모빌리티를 상대로 국제상업회의소 국제중재법원에 중재를 신청했다고 밝혔다. **TPG는 카카오가 주주간 계약에 따른 미국 주식예탁증서 상장 추진 의무를 위반했다며 손해배상 등을 청구하는 중재를 제기했다.** 카카오는 TPG 측의 청구 및 금액의 타당성을 다투고 있으며 적극 대응할 예정이다.",
-   "reason": "카카오모빌리티 주주간 계약 관련 국제소송 발생",
-   "tags": [],
-   "series": null,
-   "also": []
+   "also": [
+    {
+     "press": "파이낸셜리뷰",
+     "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=46512",
+     "title": "2대주주 TPG, 카카오에 1.5조 국제소송…인적분할 여파는?"
+    },
+    {
+     "press": "뉴데일리",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/23/2026112350226.html",
+     "title": "카카오, 카카오모빌리티 美 상장으로 FI와 갈등 … 1.5조 국제중재 분쟁 휘말려"
+    },
+    {
+     "press": "한국일보",
+     "url": "https://www.hankookilbo.com/news/article/A2026112318190001869?did=NA",
+     "title": "카카오, 모빌리티 미국 상장 두고 사모펀드와 1.5조 분쟁"
+    },
+    {
+     "press": "한국경제TV",
+     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611230190&t=NN",
+     "title": "카카오모빌리티 2대주주 TPG, 카카오에 1.5조원 국제 소송"
+    },
+    {
+     "press": "뉴스웨이",
+     "url": "https://www.newsway.co.kr/news/view?ud=2026111116323442336",
+     "title": "카카오모빌리티 상장 막힌 TPG, 카카오에 국제중재…9년 투자금 회수 갈..."
+    },
+    {
+     "press": "금융소비자뉴스",
+     "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=82980",
+     "title": "카카오모빌 美상장 막은 카카오, 2대주주와 1.5조 국제분쟁"
+    },
+    {
+     "press": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261204119000017?input=1195m",
+     "title": "주주보호 위해 자회사 美상장 막은 카카오…1.5조 국제분쟁 역풍"
+    },
+    {
+     "press": "시사저널",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=397484",
+     "title": "정부 ‘주주가치 보호’ 지켰다가 1.5조 원 중재에 직면한 카카오"
+    }
+   ]
   }
  ],
  "excluded": [
   {
-   "title": "라인게임즈, 중국 '위플레이 엑스포 2026'서 PC 신작 5종 선보여",
-   "url": "https://zdnet.co.kr/view/?no=20261123162513",
-   "press": "지디넷코리아",
-   "pub_date": "2026-11-23T16:33:00+09:00",
+   "title": "라인게임즈, 위플레이 엑스포 첫 참가서 PC 신작 5종 시연…3000명 부스 찾았다",
+   "url": "https://www.wikitree.co.kr/articles/1177077",
+   "press": "위키트리",
+   "pub_date": "2026-11-23T18:58:00+09:00",
    "section": "ref",
-   "stage": "판정",
-   "reason": "게임 행사 참가 결과 기사로 제외"
-  },
-  {
-   "title": "라인게임즈, 中 위플레이 엑스포 첫 참가…PC 신작 5종에 3000명 몰려",
-   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599072214194",
-   "press": "메가경제",
-   "pub_date": "2026-11-23T16:46:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 해외 게임 전시회 참가 소식으로 제외"
-  },
-  {
-   "title": "카카오, 사모펀드 TPG로부터 1.5조 소송 당했다…“일방적 추산액, 부당성 다툴것”",
-   "url": "https://www.ceoscoredaily.com/page/view/2026112316303236595",
-   "press": "CEOSCOREDAILY",
-   "pub_date": "2026-11-23T16:50:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "카카오모빌리티 TPG 중재 신청으로 앵커PE 무관"
-  },
-  {
-   "title": "카카오모빌리티 2대 주주 TPG와 1조5천억 국제중재 : TPG '상장 추진 의무 위반' 주장에 카카오는 '모두 부인'",
-   "url": "https://www.huffingtonpost.kr/article/262319",
-   "press": "허프포스트코리아",
-   "pub_date": "2026-11-23T17:46:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "카카오모빌리티와 TPG 간의 분쟁으로 앵커PE와 무관"
-  },
-  {
-   "title": "라인게임즈, 첫 참가 '위플레이 엑스포 2026' 성료… '엠버 앤 블레이드'·'콰이어트'로 중국 이용자 눈도장",
-   "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=227982",
-   "press": "게임조선",
-   "pub_date": "2026-11-23T18:20:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 해외 게임쇼 참가 및 신작 소개 기사로 제외"
-  },
-  {
-   "title": "라인게임즈, 위플레이 엑스포 마쳐...현장 관람객 3천명 소통",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=886209",
-   "press": "한스경제",
-   "pub_date": "2026-11-23T17:40:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 행사 참여 기사"
-  },
-  {
-   "title": "라인게임즈, 중국 '위플레이 엑스포 2026' 전시 성료…3000명 방문",
-   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=92497",
-   "press": "워크투데이",
-   "pub_date": "2026-11-23T15:50:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 전시 및 신작 소개 기사로 제외"
-  },
-  {
-   "title": "라인게임즈, 상하이서 PC·콘솔 신작 5종 공개…글로벌 공략 시동",
-   "url": "https://thetracker.co.kr/View.aspx?No=4324987",
-   "press": "더트래커",
-   "pub_date": "2026-11-23T14:34:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "신작 게임 소개 및 행사 참가 기사로 제외 대상임"
-  },
-  {
-   "title": "라인게임즈, 中 '위플레이 엑스포 2026' 첫 참가... 현장 시연자 3000명 넘어",
-   "url": "https://gamefocus.co.kr/detail.php?number=180703",
-   "press": "게임포커스",
-   "pub_date": "2026-11-23T12:16:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임쇼 참가 결과 보도로 제외"
-  },
-  {
-   "title": "라인게임즈, '위플레이 엑스포 2026' 성료",
-   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1024897",
-   "press": "CNB뉴스",
-   "pub_date": "2026-11-23T16:20:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  },
-  {
-   "title": "사모펀드 TPG, 카카오·카카오모빌리티 상대 1.5조 규모 국제중재 제기",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452601",
-   "press": "비즈니스포스트",
-   "pub_date": "2026-11-23T10:18:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "generated_at": "2026-12-31T14:40+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

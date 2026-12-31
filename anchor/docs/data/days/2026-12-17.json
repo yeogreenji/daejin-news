@@ -14,11 +14,17 @@
    "subsection": "앵커-카카오게임즈",
    "importance": 5,
    "event": "2026년 12월 14일, 라인게임즈의 카카오게임즈 대상 제3자배정 유상증자 결정",
-   "summary": "라인게임즈는 14일 카카오게임즈를 상대로 269억원 규모의 제3자배정 유상증자를 결정해 카카오게임즈가 2대 주주에 오른다. 양사는 합병 가능성에 선을 그었으나 대규모 지분 확보와 퍼블리싱 협력을 통해 실질적 통합 효과를 노리고 있다. 한편 앵커PE의 투자목적회사인 룽고엔터테인먼트가 제기한 2235억원 규모의 주식매매대금 청구 소송 항소심이 진행 중이다. **카카오게임즈의 지분 인수로 양사의 자본 결합이 본격화된 가운데 룽고와의 소송 항소심 결과가 향후 통합의 주요 변수로 작용할 전망이다.**",
+   "summary": "카카오게임즈가 라인게임즈의 269억원 규모 유상증자에 참여해 지분 40.36%를 확보하고 2대 주주에 오른다. **라인야후 측 Z중간글로벌은 지분 50.00%를 유지하고, 카카오게임즈는 라인게임즈의 완전자본잠식과 2235억원 소송 부담을 분리했다.** 김태환 공동대표는 앞서 합병 계획이 없다고 밝힌 바 있다. 내년 신작 성과와 룽고의 항소심 판결이 향후 통합의 분수령으로 꼽혔다.",
    "reason": "카카오게임즈의 라인게임즈 지분 인수와 룽고 소송 영향 다룸",
    "tags": [],
    "series": null,
-   "also": []
+   "also": [
+    {
+     "press": "한스경제 on MSN",
+     "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%ED%95%A9%EB%B3%91-%EC%97%86%EB%8B%A4-%EB%8D%98-%EC%B9%B4%EC%B9%B4%EC%98%A4%EA%B2%8C%EC%9E%84%EC%A6%88-%EB%9D%BC%EC%9D%B8%EA%B2%8C%EC%9E%84%EC%A6%88-%EC%A7%80%EB%B6%84-40-%ED%92%88%EB%8A%94%EB%8B%A4/ar-AA2jJ5f5",
+     "title": "“합병 없다”던 카카오게임즈, 라인게임즈 지분 40% 품는다"
+    }
+   ]
   },
   {
    "id": "761c115aa886",
@@ -33,48 +39,8 @@
    "subsection": "룽고-라인야후",
    "importance": 5,
    "event": "라인게임즈 증자가 앵커PE와 라인야후의 항소심 새 변수로 부상",
-   "summary": "**현재 앵커PE의 투자목적법인 룽고엔터테인먼트가 일본 라인야후를 상대로 제기한 주식매매대금 청구 소송에서 청구한 금액은 2235억원이다.** 이는 2018년 투자 원금 1250억원에도 미치지 못하는 수준에서 이번 발행가가 결정된 것과 관련이 있다.",
+   "summary": "**라인게임즈가 카카오게임즈를 상대로 진행하는 제3자배정 유상증자가 앵커PE와 라인야후 간 소송 항소심의 새로운 변수로 떠올랐다.** 피고 측은 이번 증자가 풋옵션 행사 당시의 청구원인과 무관하다고 선을 그었다. 반면 룽고 측은 기존 증자의 발행가액 등이 계약상 권리를 침해했다고 주장하며 맞서고 있다.",
    "reason": "앵커PE와 라인야후 간 소송 및 라인게임즈 유상증자 영향 다룸",
-   "tags": [
-    "본문 미확보"
-   ],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "edf5ef6f3ad8",
-   "title": "카카오게임즈, 자본잠식 관계사에 269억 투자…주주들 “신뢰 잃었다”",
-   "url": "https://www.ppss.kr/news/articleView.html?idxno=327071",
-   "press": "ㅍㅍㅅㅅ PPSS",
-   "press_name": "ㅍㅍㅅㅅ PPSS",
-   "reporter": "이주환",
-   "pub_date": "2026-12-17T10:58:00+09:00",
-   "date_label": "26.12.17",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 5,
-   "event": "라인게임즈의 카카오게임즈 대상 제3자 배정 유상증자 결정",
-   "summary": "카카오게임즈(공동대표 김태환·이시우) 주가가 신작 흥행에도 라인게임즈 지분 투자 논란 속에 이틀째 하락하고 있다. **17일 오전 9시 30분 기준 카카오게임즈는 전 거래일보다 3.51%(380원) 내린 1만450원에 거래됐다....**",
-   "reason": "라인게임즈 유상증자 및 카카오게임즈 지분 투자 관련 기사",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "56a760abdfc3",
-   "title": "하이브vs민희진, ‘255억 풋옵션’ 이어 또…오늘(17일) 주주 간 계약 해지 항소심 [MD투데이]",
-   "url": "https://www.mydaily.co.kr/page/view/2026121612425996996",
-   "press": "마이데일리",
-   "press_name": "마이데일리",
-   "reporter": "강다윤",
-   "pub_date": "2026-12-17T01:00:00+09:00",
-   "date_label": "26.12.17",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "하이브와 민희진 전 어도어 대표의 주주 간 계약 해지 확인 소송 항소심 변론기일 (2026-12-17)",
-   "summary": "서울고등법원은 17일 하이브가 민희진 전 어도어 대표를 상대로 제기한 주주 간 계약 해지 확인 소송의 항소심 첫 변론기일을 연다. **앞서 1심 재판부는 하이브의 청구를 기각하고 민 전 대표가 제기한 주식 매매대금 청구 소송에서 하이브에 255억원을 지급하라고 판결했다.** 하이브는 판결에 불복해 항소했으며, 항소심에서는 주주 간 계약 해지 및 풋옵션 효력을 두고 공방을 이어가고 있다.",
-   "reason": "풋옵션 및 주주간계약 관련 소송 항소심 진행",
    "tags": [],
    "series": null,
    "also": []
@@ -98,178 +64,23 @@
    "series": null,
    "also": [
     {
-     "press": "데일리안",
-     "url": "https://www.dailian.co.kr/news/view/1728801/?sc=Naver",
-     "title": "하이브·민희진, 주주 간 계약 해지 2심서 '뉴진스 빼가기' 공방"
+     "press": "마이데일리",
+     "url": "https://www.mydaily.co.kr/page/view/2026121612425996996",
+     "title": "하이브vs민희진, ‘255억 풋옵션’ 이어 또…오늘(17일) 주주 간 계약 해지 항소심 [MD투데이]"
+    },
+    {
+     "press": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261217155700004?input=1195m",
+     "title": "하이브-민희진 주주 간 계약해지 2심…중대 위반 vs 억지 해지"
+    },
+    {
+     "press": "전남일보",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094772",
+     "title": "하이브·민희진 주주 간 계약 해지 2심…뉴진스 전속계약 해지 공방"
     }
    ]
-  },
-  {
-   "id": "1a0b119297a4",
-   "title": "하이브-민희진 주주 간 계약해지 2심…중대 위반 vs 억지 해지",
-   "url": "https://www.yna.co.kr/view/AKR20261217155700004?input=1195m",
-   "press": "연합뉴스",
-   "press_name": "연합뉴스",
-   "reporter": "김빛나",
-   "pub_date": "2026-12-17T16:32:00+09:00",
-   "date_label": "26.12.17",
-   "section": "industry",
-   "subsection": "주주간계약·투자 분쟁",
-   "importance": 4,
-   "event": "2026년 12월 17일 하이브-민희진 주주 간 계약 해지 소송 항소심 첫 변론 열림",
-   "summary": "**하이브는 민 전 대표의 공소청 송치를 근거로 계약 위반을 주장했으나, 민 전 대표 측은 하이브가 이익 배분을 피하려고 임의 해지했다고 반박했다.**",
-   "reason": "주주간계약 해지 확인 소송 2심 다룸",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "25d565c6e7f2",
-   "title": "하이브·민희진 주주 간 계약 해지 2심…뉴진스 전속계약 해지 공방",
-   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094772",
-   "press": "전남일보",
-   "press_name": "전남일보",
-   "reporter": "김현수",
-   "pub_date": "2026-12-17T17:52:00+09:00",
-   "date_label": "26.12.17",
-   "section": "industry",
-   "subsection": "주주간계약·투자 분쟁",
-   "importance": 4,
-   "event": "2026-12-17 하이브·민희진 주주 간 계약 해지 소송 항소심 첫 변론기일 개최",
-   "summary": "**하이브와 민희진 전 어도어 대표가 주주 간 계약 해지 소송 항소심에서 뉴진스의 전속계약 해지 결정 관여 여부를 두고 공방을 벌였다.** 서울고법은 하이브가 민 전 대표를 상대로 낸 주주 간 계약 해지 확인 소송의 첫 변론기일을 열었다. 하이브는 민 전 대표가 뉴진스의 전속계약 해지 결정에 관여한 혐의로 송치된 점을 들어 계약 해지가 정당하다고 주장했다. 반면 민 전 대표 측은 하이브가 어도어의 가치 상승에 따른 이익을 배분하지 않기 위해 계약을 해지했다고 반박했다.",
-   "reason": "하이브와 민희진의 주주 간 계약 해지 및 풋옵션 소송 항소심 공방",
-   "tags": [],
-   "series": null,
-   "also": []
   }
  ],
- "excluded": [
-  {
-   "title": "하이브·민희진, 주주 간 계약 해지 항소심 첫 변론… ‘뉴진스 이탈’ 공방",
-   "url": "https://biz.chosun.com/topics/law_firm/2026/12/17/4AMRJ4Z3XVBLVOCKZ5XLSAZU6Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "press": "조선비즈",
-   "pub_date": "2026-12-17T17:11:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "하이브와 민희진 소송으로 앵커PE와 무관"
-  },
-  {
-   "title": "라인게임즈 ‘코드 엑시트’, 인디게임 축제 ‘비버롹스 2026’ 참가",
-   "url": "https://www.ddaily.co.kr/page/view/2026121716383065990",
-   "press": "디지털데일리",
-   "pub_date": "2026-12-17T16:45:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "인디게임 축제 참가 및 데모 시연"
-  },
-  {
-   "title": "라인게임즈, 협동 SF 호러 신작 'CODE EXIT' 비버롹스 2026 출품",
-   "url": "https://zdnet.co.kr/view/?no=20261217121840",
-   "press": "지디넷코리아",
-   "pub_date": "2026-12-17T15:12:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 행사 출품 기사"
-  },
-  {
-   "title": "라인게임즈, 협동 SF 호러 신작 ‘코드 엑시트’로 ‘비버롹스 2026’ 참가",
-   "url": "https://www.metroseoul.co.kr/article/20261217500407",
-   "press": "메트로신문",
-   "pub_date": "2026-12-17T14:08:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 게임 행사 참가 단신"
-  },
-  {
-   "title": "[2027 게임업계 전망②] 신작 출시에 엇갈린 희비...컴투스·카겜, 실적 반등 시험대",
-   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372240",
-   "press": "파이낸셜투데이",
-   "pub_date": "2026-12-17T08:32:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임업계 전반의 2027년 실적 전망 기사"
-  },
-  {
-   "title": "지스타 피드백으로 한층 진화했다! 라인게임즈 '코드 엑시트' 비버롹스 2026서 최신 빌드 공개",
-   "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229179",
-   "press": "게임조선",
-   "pub_date": "2026-12-17T16:46:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 신작 데모 빌드 공개 및 행사 참가 홍보 기사"
-  },
-  {
-   "title": "라인게임즈 공포 신작 코드 엑시트, 비버롹스 2026 출품",
-   "url": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785830",
-   "press": "게임메카",
-   "pub_date": "2026-12-17T12:49:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 신작 게임 행사 출품 기사"
-  },
-  {
-   "title": "라인게임즈, 비버롹스 2026서 '코드 엑시트' 최신 빌드 공개",
-   "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945506",
-   "press": "스포츠한국",
-   "pub_date": "2026-12-17T16:40:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 신작 행사 참가 보도"
-  },
-  {
-   "title": "라인게임즈, 신작 협동 SF 호러 게임 'CODE EXIT'로 '비버롹스 2026' 참가... 출시 전까지 완성도 높인다",
-   "url": "https://gamefocus.co.kr/detail.php?number=181392",
-   "press": "게임포커스",
-   "pub_date": "2026-12-17T14:06:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 출시 및 이벤트 관련 기사"
-  },
-  {
-   "title": "하이브·민희진 '주주 간 계약해지' 항소심 첫 변론부터 격돌...\"뉴진스 전속계약 파기 종용\" vs \"템퍼링 NO\"",
-   "url": "http://www.starnewsk.com/news/articleView.html?idxno=62349",
-   "press": "케이스타뉴스",
-   "pub_date": "2026-12-17T17:36:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "앵커PE 관련 내용 없음"
-  },
-  {
-   "title": "라인게임즈, '코드 엑시트'로 '비버롹스 2026' 참가…최신 데모 공개",
-   "url": "https://www.fomos.kr/redirect/news_view?news_cate_id=2&entry_id=158303",
-   "press": "포모스",
-   "pub_date": "2026-12-17T11:50:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 데모 공개 및 행정 참가 기사로 제외"
-  },
-  {
-   "title": "라인게임즈 'CODE EXIT', 비버롹스 2026서 최신 데모 공개",
-   "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311497",
-   "press": "경향게임스",
-   "pub_date": "2026-12-17T11:28:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  },
-  {
-   "title": "하이브 민희진과 주주 간 계약 항소심 시작, '뉴진스 빼가기' 놓고 다시...",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454783",
-   "press": "비즈니스포스트",
-   "pub_date": "2026-12-17T17:52:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  },
-  {
-   "title": "하이브, '뉴진스 지분 제공 의혹' 꺼냈다…255억 풋옵션 뒤집을까",
-   "url": "https://dealsite.co.kr/articles/174882",
-   "press": "딜사이트",
-   "pub_date": "2026-12-17T18:32:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  }
- ],
- "generated_at": "2026-12-31T14:42+09:00"
+ "excluded": [],
+ "generated_at": "2026-12-31T14:46+09:00"
 }

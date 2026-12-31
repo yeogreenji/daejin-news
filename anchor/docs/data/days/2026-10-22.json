@@ -1,36 +1,16 @@
 {
  "date": "2026-10-22",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "6eb9df0b8b4e",
    "title": "미래에셋증권 “카카오게임즈, 신작 흥행에 체질 개선까지…내년 흑자전환 기대”",
    "url": "https://www.ekn.kr/web/view.php?key=20261022028149675",
    "press": "에너지경제신문",
-   "press_name": "에너지경제신문",
-   "reporter": "김태환",
    "pub_date": "2026-10-22T09:52:00+09:00",
-   "date_label": "26.10.22",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "미래에셋증권, 카카오게임즈 흑자전환 전망 (2026-10-22)",
-   "summary": "**미래에셋증권은 22일 카카오게임즈에 대해 신작 출시와 비용 구조 개선에 힘입어 내년 실적 턴어라운드가... 캐주얼 게임 사업 확대와 개발사 인수도 성장 기반을 강화할 요인으로 꼽았다.** 임희석 미래에셋증권...",
-   "reason": "카카오게임즈 실적 및 체질 개선 전망",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "[캐리해볼까] NHN·라이엇게임즈·라인게임즈",
-   "url": "http://www.newsprime.co.kr/news/article.html?no=751999",
-   "press": "프라임경제",
-   "pub_date": "2026-10-22T14:48:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임업계 일반 행사 및 데모 공개 기사로 대상 아님"
-  }
- ],
- "generated_at": "2026-12-31T14:37+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

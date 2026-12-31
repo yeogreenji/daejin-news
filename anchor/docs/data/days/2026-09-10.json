@@ -18,13 +18,7 @@
    "reason": "앵커PE 룽고와 라인야후 간 주식매매대금 소송 항소심 진행",
    "tags": [],
    "series": null,
-   "also": [
-    {
-     "press": "스포츠경향",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUYkpKczd5U2l1TGo5SllfdWhQX2hxTTEyTnZTWWN4YzA3dlFGeXZZUnhVRWdZLW1BNm5DcXRpMFhmN1Y0OUF5dDB4cWs5emNaYTJudTNCNHV6TzlRbkHSAWNBVV95cUxNT29BV0JMNExQNzlxZjdIMzlmUlJZS3pFWnhXX3hvcWZvcmtZY2kxOEVzdGVNbS1qWXNqX0d2R2xlV3lHaDJsMGJGUkh2TlNiQ3dEY3lCYXlNR1dnbE1RWS01REk?oc=5",
-     "title": "룽고-라인야후, 2235억 주식매매대금 소송 항소심 재개"
-    }
-   ]
+   "also": []
   },
   {
    "id": "58f06720375a",
@@ -80,22 +74,12 @@
    "summary": "",
    "reason": "AI 미판정(규칙으로 포함)",
    "tags": [
-    "AI 미판정"
+    "본문 미확보"
    ],
    "series": null,
    "also": []
   }
  ],
- "excluded": [
-  {
-   "title": "[단독] 삼성D, TCL CSOT '2조 지분' 풋옵션 포기…현금보다 전략적 동맹",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5061071",
-   "press": "신아일보",
-   "pub_date": "2026-09-10T17:06:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "삼성디스플레이 CSOT 풋옵션 미행사 기사로 대상 아님"
-  }
- ],
- "generated_at": "2026-12-31T14:36+09:00"
+ "excluded": [],
+ "generated_at": "2026-12-31T14:46+09:00"
 }

@@ -1,139 +1,52 @@
 {
  "date": "2026-11-19",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "79ff445a8bc6",
    "title": "‘투썸플레이스’도 공정위 칼날 앞으로…물품가격 4배 불려 강매?",
    "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=46432",
    "press": "파이낸셜리뷰",
-   "press_name": "파이낸셜리뷰",
-   "reporter": "박영주",
    "pub_date": "2026-11-19T12:04:00+09:00",
-   "date_label": "26.11.19",
    "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 4,
-   "event": "2026년 11월 19일 공정거래위원회, 투썸플레이스 가맹점 물품 강매 의혹 조사 착수",
-   "summary": "공정거래위원회가 투썸플레이스의 가맹점 물품 강매 의혹과 관련한 조사에 착수했다. **투썸플레이스는 과거 앵커에쿼티파트너스가 인수했다가 칼라일그룹으로 넘어간 바 있다.** 사모펀드에 인수된 이후 본사 명목매출은 늘었으나 가맹점 연평균 실질매출은 감소하고 원가율이 급격히 늘어 점주들 수익이 줄어들었다는 지적이 제기됐다. 주병기 공정거래위원장은 이례적인 가격 책정에 대해 사실관계를 확인하고 엄정하게 대응하겠다고 밝혔다.",
-   "reason": "과거 앵커PE가 인수했던 투썸플레이스의 가맹점 물품 강매 의혹 및 공정위 조사 보도",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "2b02bf4e8efc",
    "title": "공정위, 투썸 조사 착수…‘권장품목’ 뒤에 숨은 구매 강제 의혹",
    "url": "https://www.e-science.co.kr/news/articleView.html?idxno=140176",
    "press": "이코노미사이언스",
-   "press_name": "이코노미사이언스",
-   "reporter": "이윤수",
    "pub_date": "2026-11-19T10:16:00+09:00",
-   "date_label": "26.11.19",
    "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 3,
-   "event": "2026년 11월 공정위, 투썸플레이스 가맹점 물품·장비 구매 강제 의혹 조사 착수",
-   "summary": "**투썸은 2002년 CJ푸드빌 브랜드로 출발해 2018년 앵커에쿼티파트너스에 인수됐으며 2022년에는 글로벌 사모펀드 칼라일이 지분 100%를 인수했다.** 이후 매장 확대와 본사 외형 성장이 이어진 가운데 가맹점의 비용 부담과...",
-   "reason": "투썸플레이스 공정위 조사 및 과거 앵커PE 인수 이력 포함",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "87621a5667a8",
    "title": "공정위, 투썸플레이스 ‘가맹점 갑질’ 조사...시중가 4배 물품·장비 강매 의혹",
    "url": "https://www.livebiz.today/news/articleView.html?idxno=206672",
    "press": "생생비즈플러스",
-   "press_name": "생생비즈플러스",
-   "reporter": "안현태",
    "pub_date": "2026-11-19T10:46:00+09:00",
-   "date_label": "26.11.19",
    "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 3,
-   "event": "2026년 11월 19일 공정위가 투썸플레이스의 가맹점 갑질 의혹 조사에 착수함",
-   "summary": "**2002년 CJ푸드빌의 브랜드로 시작한 투썸플레이스는 2018년 홍콩계 사모펀드 앵커에쿼티파트너스가 인수했고, 2022년 칼라일이 앵커에쿼티파트너스로부터 지분 100%를 약 8800억원에 사들였다.**",
-   "reason": "투썸플레이스의 과거 앵커에쿼티파트너스 인수 이력이 언급됨",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "0dd622e78412",
    "title": "불경기에도 날아오른 투썸플레이스... 매출 비결은 점주 ‘쥐어짜기?’",
    "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=214136",
    "press": "더퍼스트미디어",
-   "press_name": "더퍼스트미디어",
-   "reporter": "유선이",
    "pub_date": "2026-11-19T15:40:00+09:00",
-   "date_label": "26.11.19",
    "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 3,
-   "event": "2026-11-03 공정위, 투썸플레이스 가맹사업법 위반 의혹 조사 착수",
-   "summary": "투썸플레이스가 가맹점에 시중보다 비싼 장비와 원재료를 공급하고 구매를 강제했다는 의혹으로 공정위 조사를 받고 있다. **사모펀드 체제에서 본사 매출이 급증한 반면 가맹점의 실질매출은 줄고 원가율은 상승해 물품 공급 관행을 둘러싼 논란이 확산하고 있다.** 의원실 자료에 따르면 POS와 키오스크 등 장비와 원재료 공급가가 시중가보다 높은 것으로 나타났다.",
-   "reason": "사모펀드 피인수 기업 투썸플레이스 가맹점 물품 공급 의혹",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "3f9000655e93",
    "title": "투자자의 ‘드래그얼롱’, 창업자 지분까지 팔린다",
    "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38535",
    "press": "중기이코노미",
-   "press_name": "중기이코노미",
-   "reporter": "최철민",
    "pub_date": "2026-11-19T00:00:00+09:00",
-   "date_label": "26.11.19",
    "section": "industry",
-   "subsection": "주주간계약·투자 분쟁",
-   "importance": 4,
-   "event": "2026년 11월 19일 MBK파트너스의 골프존카운티 매각 관련 동반매도청구권 분쟁 분석",
-   "summary": "**대법원은 투자자가 동반매도요구권을 행사하면 상대 주주에게 매각 절차에 협조할 의무가 있다고 본다.** 다만 실제 분쟁의 승패는 계약서에 행사 요건과 절차가 얼마나 구체적으로 적혀 있는지에 달려 있으며 투자계약 단계에서 철저한 점검이 필요하다.",
-   "reason": "투자자 드래그얼롱 및 주주간계약 법리 분석",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "[단독] 투썸플레이스, ‘시중가 최대 4배’ 물품·장비 강매 의혹... 공정위 조사 착수",
-   "url": "https://biz.chosun.com/distribution/food/2026/11/19/S36AHAH6EBH2FAJ2VY6RSPMCQE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "press": "조선비즈",
-   "pub_date": "2026-11-19T06:01:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "투썸플레이스 가맹점 물품 강매 및 공정위 조사"
-  },
-  {
-   "title": "얼라인, JB금융 주식 769억 규모 매각…2대 주주는 그대로",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=679174",
-   "press": "블로터",
-   "pub_date": "2026-11-19T17:14:00+09:00",
-   "section": "anchor",
-   "stage": "판정",
-   "reason": "얼라인파트너스의 JB금융 지분 매각 및 앵커PE는 과거 투자자로만 언급"
-  },
-  {
-   "title": "공정위, 투썸플레이스 조사 착수…시중가 4배에 강매 의혹",
-   "url": "https://www.peoplewatch.co.kr/article/view/ppw202611190003",
-   "press": "피플워치",
-   "pub_date": "2026-11-19T10:34:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "투썸플레이스 공정위 조사 기사"
-  },
-  {
-   "title": "89만원 포스기를 232만원에…투썸플레이스, 가맹점 '고가 강매' 의혹 공정위 조사",
-   "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=5515",
-   "press": "뉴스맵",
-   "pub_date": "2026-11-19T11:00:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  }
- ],
- "generated_at": "2026-12-31T14:40+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

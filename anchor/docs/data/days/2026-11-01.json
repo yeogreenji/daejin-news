@@ -18,28 +18,15 @@
    "reason": "카카오모빌리티 TPG 지분 관련 국제 분쟁 및 풋옵션·주주간계약 이슈",
    "tags": [],
    "series": null,
-   "also": []
+   "also": [
+    {
+     "press": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=05848246645618168&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "title": "[마켓인]“카카오가 ADR 상장 방해”…카모 2대주주 TPG, 국제소송 검토"
+    }
+   ]
   }
  ],
- "excluded": [
-  {
-   "title": "[뉴겜] 라인게임즈, '어메이징 슬롯 서바이버' 11월 13일 스팀 출시 外",
-   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=91292",
-   "press": "워크투데이",
-   "pub_date": "2026-11-01T12:24:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임사 신작 출시 및 테스트 일정 안내 기사"
-  },
-  {
-   "title": "KZ정밀, 영풍·MBK 콜옵션 계약 변경 의혹 제기…영풍 \"문제없다\"",
-   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=622208",
-   "press": "메디컬투데이",
-   "pub_date": "2026-11-01T15:12:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "고려아연 경영권 분쟁 관련으로 앵커PE 및 대상사와 무관"
-  }
- ],
- "generated_at": "2026-12-31T14:38+09:00"
+ "excluded": [],
+ "generated_at": "2026-12-31T14:46+09:00"
 }

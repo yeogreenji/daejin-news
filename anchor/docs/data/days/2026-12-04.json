@@ -1,183 +1,25 @@
 {
  "date": "2026-12-04",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "98f2e7b1a05b",
    "title": "‘기대감 키우는’ 라인게임즈 신작, 에픽게임즈 상위권 올랐다",
    "url": "https://news.bizwatch.co.kr/article/mobile/2026/12/04/0036",
    "press": "비즈워치",
-   "press_name": "비즈워치",
-   "reporter": "",
    "pub_date": "2026-12-04T17:07:00+09:00",
-   "date_label": "26.12.04",
    "section": "ref",
-   "subsection": "라인게임즈",
-   "importance": 3,
-   "event": "2026년 12월 4일 라인게임즈 자체 개발 PC 신작 에픽게임즈 스토어 차트 상위권 기록",
-   "summary": "**라인게임즈는 자체 개발 PC 신작인 ‘엠버 앤 블레이드’와 ‘QUIET’가 글로벌 PC 게임 유통 플랫폼인 에픽게임즈 스토어의 ‘Top Demos’ 차트에서 각각 5위와 7위를 기록했다고 4일 밝혔다.** 이 차트는 다운로드 수와 플레이 지표...",
-   "reason": "라인게임즈 신작 성과 보도",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "917545afbd6d",
    "title": "김·웨딩홀까지…투자 다각화",
    "url": "https://biz.heraldcorp.com/article/10959239?ref=naver",
    "press": "헤럴드경제",
-   "press_name": "헤럴드경제",
-   "reporter": "안효정",
    "pub_date": "2026-12-04T11:28:00+09:00",
-   "date_label": "26.12.04",
    "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 3,
-   "event": "2026년 4월, UCK파트너스의 만전식품 인수 과정에서 앵커PE 언급",
-   "summary": "UCK파트너스는 해농과 만전식품 인수를 통해 K-김 산업에 투자를 확대하고 웨딩홀 운영사인 유모멘트를 인수한 바 있다. **만전식품 인수전에는 앵커PE와 TPG 등 글로벌 대형 PEF 운용사들이 대거 참여했으나 UCK파트너스가 인수에 성공했다.** 또한 디저트 프랜차이즈 설빙의 2차 리캡을 마무리하면서 초기 투입 에쿼티 대부분을 매각 전에 회수하는 성과를 거뒀다.",
-   "reason": "UCK파트너스의 만전식품 인수전 앵커PE 참여",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "02c07965edf9",
-   "title": "카카오모빌 美상장 막은 카카오, 2대주주와 1.5조 국제분쟁",
-   "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=82980",
-   "press": "금융소비자뉴스",
-   "press_name": "금융소비자뉴스",
-   "reporter": "백종국",
-   "pub_date": "2026-12-04T17:28:00+09:00",
-   "date_label": "26.12.04",
-   "section": "industry",
-   "subsection": "주주간계약·투자 분쟁",
-   "importance": 5,
-   "event": "2026년 12월 TPG, 카카오모빌리티 미국 상장 무산 관련 ICC 국제중재 제기",
-   "summary": "**TPG 측은 카카오가 주주 간 계약과 관련 합의서에 따른 ADR 상장 추진 의무를 위반했다고 주장했다.... 자회사 상장을 조건으로 투자를 유치한 다른 기업도 이번 분쟁의 향방에 촉각을 곤두세우고 있다.** 자회사 상장에...",
-   "reason": "사모펀드와 모회사 간 투자금 회수 분쟁 및 국제중재",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "237a11198f50",
-   "title": "주주보호 위해 자회사 美상장 막은 카카오…1.5조 국제분쟁 역풍",
-   "url": "https://www.yna.co.kr/view/AKR20261204119000017?input=1195m",
-   "press": "연합뉴스",
-   "press_name": "연합뉴스",
-   "reporter": "한상용",
-   "pub_date": "2026-12-04T16:12:00+09:00",
-   "date_label": "26.12.04",
-   "section": "industry",
-   "subsection": "주주간계약·투자 분쟁",
-   "importance": 4,
-   "event": "2026년 12월 4일 TPG, 카카오 상대 1.5조원대 국제중재 제기",
-   "summary": "**글로벌 사모펀드 운용사 TPG는 카카오가 카카오모빌리티의 미국 ADR 상장 추진 의무를 위반했다며 국제상업회의소에 11억달러 이상의 국제중재를 제기했다.** 카카오 이사회는 올해 9월 모회사 일반주주 보호를 이유로 해당 상장안을 반대하기로 결의한 바 있다. 카카오는 TPG 측이 산정한 청구 금액이 일방적이라며 중재 절차에서 청구 내용과 금액을 모두 다투겠다고 밝혔다.",
-   "reason": "주주간계약 위반 관련 대규모 국제중재 다룸",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "라인게임즈, ‘어메이징 슬롯 서바이버’ 글로벌 정식 서비스",
-   "url": "https://game.donga.com/125448/",
-   "press": "동아일보",
-   "pub_date": "2026-12-04T17:20:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 퍼블리싱 소식"
-  },
-  {
-   "title": "라인게임즈, 자체 개발 PC 신작 '엠버 앤 블레이드'·'콰이어트' 에픽게임즈 스토어 '톱 데모' 순위 안착",
-   "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228571",
-   "press": "게임조선",
-   "pub_date": "2026-12-04T21:58:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 신작 데모 순위 관련 내용으로 제외"
-  },
-  {
-   "title": "슬롯머신으로 완성하는 나만의 성장 빌드! 라인게임즈 '어메이징 슬롯 서바이버' 정식 출시",
-   "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228528",
-   "press": "게임조선",
-   "pub_date": "2026-12-04T11:50:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 출시 및 이벤트 기사"
-  },
-  {
-   "title": "라인게임즈, PC 신작 2종 글로벌 위시리스트 10만 돌파",
-   "url": "https://gamefocus.co.kr/detail.php?number=181039",
-   "press": "게임포커스",
-   "pub_date": "2026-12-04T16:10:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 출시 및 순위 단신"
-  },
-  {
-   "title": "라인게임즈, 자체 개발 PC 신작 2종 글로벌 시장서 출시 전 검증",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500990",
-   "press": "이뉴스투데이",
-   "pub_date": "2026-12-04T17:26:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 신작 데모 순위 보도"
-  },
-  {
-   "title": "신규 아우터 원 '리리스' 효과! 라인게임즈 '창세기전 모바일', 원스토어 매출 1위 달성",
-   "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228496",
-   "press": "게임조선",
-   "pub_date": "2026-12-04T01:58:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 업데이트 및 이벤트 기사"
-  },
-  {
-   "title": "라인게임즈, PC 신작 '어메이징 슬롯 서바이버' 글로벌 출시",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511248",
-   "press": "핀포인트뉴스",
-   "pub_date": "2026-12-04T15:46:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 단신으로 관련성 낮음"
-  },
-  {
-   "title": "라인게임즈 '엠버 앤 블레이드'·'QUIET', 에픽게임즈 데모 차트 상위권",
-   "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311071",
-   "press": "경향게임스",
-   "pub_date": "2026-12-04T14:36:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 출시 및 이벤트 기사"
-  },
-  {
-   "title": "라인게임즈, 로그라이크 서바이벌 '어메이징 슬롯 서바이버' 출시",
-   "url": "https://www.fomos.kr/redirect/news_view?news_cate_id=2&entry_id=157889",
-   "press": "포모스",
-   "pub_date": "2026-12-04T11:40:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 이벤트 관련 기사"
-  },
-  {
-   "title": "라인게임즈, 슬롯머신 로그라이크 ‘어메이징 슬롯 서바이버’ 글로벌 출시",
-   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371268",
-   "press": "파이낸셜투데이",
-   "pub_date": "2026-12-04T11:22:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 기사로 제외"
-  },
-  {
-   "title": "라인게임즈 '어메이징 슬롯 서바이버' 론칭",
-   "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408403",
-   "press": "더게임스데일리",
-   "pub_date": "2026-12-04T11:20:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 기사는 제외 대상"
-  }
- ],
- "generated_at": "2026-12-31T14:41+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

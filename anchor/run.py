@@ -99,7 +99,7 @@ def solo(it: dict) -> bool:
         return True
     if NOT_MUST.search(t):
         return False
-    return bool(LINEGAMES.search(t) or ((LY.search(t) or KAKAO.search(t)) and EVENT.search(t)))
+    return bool((LINEGAMES.search(t) or LY.search(t) or KAKAO.search(t)) and EVENT.search(t))
 
 
 def topic(it: dict) -> str:
@@ -405,6 +405,21 @@ def update_index(cfg: dict) -> None:
                                      "updated": now_kst().isoformat(timespec="minutes"), "sections": SECTIONS, "keywords": cfg["keywords"]})
 
 
+def take_retry(day: str) -> list[dict]:
+    """오늘 파일에서 AI 판정을 못 받은 기사를 꺼낸다(오후 재실행 때 다시 판정)."""
+    path = DAYS / f"{day}.json"
+    data = read_json(path, {"items": [], "excluded": []})
+    hold = [r for r in data["items"] if "AI 미판정" in r.get("tags", [])]
+    fail = [e for e in data["excluded"] if e.get("reason", "").startswith("AI 응답 없음")]
+    if not hold and not fail:
+        return []
+    data["items"] = [r for r in data["items"] if r not in hold]
+    data["excluded"] = [e for e in data["excluded"] if e not in fail]
+    write_json(path, data)
+    return [{"id": url_id(x["url"]), "title": x["title"], "url": x["url"], "press": x.get("press", ""), "pub_date": x["pub_date"],
+             "description": (x.get("summary") or "").replace("**", ""), "naver_url": None, "lang": "ko", "queries": ["재판정"]} for x in hold + fail]
+
+
 def process(cfg: dict, state: dict, items: list[dict], since: datetime, until: datetime, day: str, backfill: bool) -> None:
     now = now_kst()
     files = sorted(DAYS.glob("????-??-??.json"))
@@ -412,7 +427,7 @@ def process(cfg: dict, state: dict, items: list[dict], since: datetime, until: d
     known = {r["url"] for r in published} | {x["url"] for r in published for x in r.get("also", [])}
     known |= {e["url"] for p in files for e in read_json(p, {}).get("excluded", []) if e.get("stage") == "담당자"}
     n_all = len(items)
-    items = [it for it in items if it["url"] not in known and (backfill or it["url"] not in state["seen"])]
+    items = [it for it in items if it["url"] not in known and (backfill or "재판정" in it["queries"] or it["url"] not in state["seen"])]
     with ThreadPoolExecutor(max_workers=16) as pool:
         list(pool.map(fetch, items))
     for it in items:
@@ -420,6 +435,11 @@ def process(cfg: dict, state: dict, items: list[dict], since: datetime, until: d
         it["scope"] = relevant(" ".join([it["title"], it.get("description", ""), it.get("body", "")]))
     cands = merge_same_title([it for it in items if on_topic(it)], cfg)
     log.info("수집 %d건 → 신규 %d건 → 관련 회사가 함께 나온 기사 %d건", n_all, len(items), len(cands))
+    # 대진 수집과 무료 AI 한도를 같이 쓰므로 판정 건수를 제한한다(자사 → 비슷한 사건·앵커 → 나머지 순)
+    cands.sort(key=lambda it: ({"strong": 0, "peer": 1, "weak": 1}.get(it["scope"], 2), it["pub_date"]))
+    cands, over = cands[:cfg["max_candidates"]], cands[cfg["max_candidates"]:]
+    if over:
+        log.warning("판정 한도(%d건) 초과로 %d건은 제외 목록에만 남김", cfg["max_candidates"], len(over))
     llm.DEADLINE[0] = time.time() + cfg["ai_minutes"] * 60     # 넘으면 판정된 것까지만 저장하고 나머지는 다음 실행 때
     review(cands, cfg)
     failed = [it for it in cands if not it.get("review")]
@@ -428,6 +448,7 @@ def process(cfg: dict, state: dict, items: list[dict], since: datetime, until: d
     records = [to_record(it) for it in cands if (it.get("review") or {}).get("keep")]
     excluded = [ex(it, "판정", it["review"].get("reason", "")) for it in cands if it.get("review") and not it["review"].get("keep")]
     excluded += [ex(it, "판정", "AI 응답 없음 — 다음 실행 때 다시 판정") for it in failed]
+    excluded += [ex(it, "판정", "하루 판정 한도 초과") for it in over]
 
     cut = (since - timedelta(days=cfg["repeat_days"])).strftime("%Y-%m-%d")
     old = [r for r in published if r["pub_date"][:10] >= cut]
@@ -490,7 +511,12 @@ def main(argv=None) -> None:
             until -= timedelta(days=1)
         last = state.get("last_window_end")
         if last and datetime.fromisoformat(last) >= until:
-            log.info("오늘 분은 이미 처리됨 — 건너뜀")
+            again = take_retry(day=until.strftime("%Y-%m-%d"))
+            if not again:
+                log.info("오늘 분은 이미 처리됨 — 건너뜀")
+                return
+            log.info("AI가 응답하지 않아 남은 기사 %d건을 다시 판정", len(again))
+            process(cfg, state, again, until - timedelta(days=1), until, until.strftime("%Y-%m-%d"), False)
             return
         since = datetime.fromisoformat(last) if last else until - timedelta(days=1)
     day = until.strftime("%Y-%m-%d")

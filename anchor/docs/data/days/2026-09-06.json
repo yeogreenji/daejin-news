@@ -1,28 +1,16 @@
 {
  "date": "2026-09-06",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "b1eefb430ece",
    "title": "룽고-라인야후 ‘2235억 소송’ 2심…풋옵션 행사 요건 정면충돌",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Md1p2RlJORS1BR1pVWjk1T29pUjJ1QmE3aGdITDVNdzQzaDlrNldVY3lrekN4RVNoWE0yWVdBRElUYXFuLXE2M2ZoNDhyMldmQk9SamkxNGV0QQ?oc=5",
    "press": "블로그",
-   "press_name": "블로그",
-   "reporter": "",
    "pub_date": "2026-09-06T16:00:00+09:00",
-   "date_label": "26.09.06",
    "section": "own",
-   "subsection": "룽고-라인야후",
-   "importance": 4,
-   "event": "룽고-라인야후 ‘2235억 소송’ 2심…풋옵션 행사 요건 정면충돌",
-   "summary": "",
-   "reason": "AI 미판정(규칙으로 포함)",
-   "tags": [
-    "AI 미판정"
-   ],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [],
- "generated_at": "2026-12-31T14:31+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

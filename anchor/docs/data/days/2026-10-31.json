@@ -1,83 +1,16 @@
 {
  "date": "2026-10-31",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "dd8c2dfc4597",
    "title": "엔씨는 흑자 전환, 카카오게임즈는 적자 확대… 왜?",
    "url": "https://www.ggilbo.com/news/articleView.html?idxno=1189488",
    "press": "금강일보",
-   "press_name": "금강일보",
-   "reporter": "고지연",
    "pub_date": "2026-10-31T16:10:00+09:00",
-   "date_label": "26.10.31",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026-10-31 국내 주요 게임사 3분기 실적 전망 보도",
-   "summary": "반면 카카오게임즈는 적자가 확대되고 넥슨은 영업이익이 감소할 것으로 관측됐다. **국내 상장 게임사... ‘아이온2’와 ‘리니지 리마스터’의 성과에 더해 인수·합병으로 확대된 모바일 캐주얼 사업 부문도 실적에...**",
-   "reason": "카카오게임즈 3분기 실적 전망",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "d4144dd58098",
-   "title": "[주간사모펀드] 홈플러스 이어 골프존까지…MBK, 잇단 엑시트 갈등에 ‘진땀’",
-   "url": "https://news.tf.co.kr/read/economy/2383149.htm",
-   "press": "더팩트",
-   "press_name": "더팩트",
-   "reporter": "박지웅",
-   "pub_date": "2026-10-31T00:01:00+09:00",
-   "date_label": "26.10.31",
-   "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 4,
-   "event": "앵커EP의 SK시그넷 인수 및 MBK파트너스의 골프존카운티 매각 추진 갈등",
-   "summary": "**반면 앵커에쿼티파트너스(앵커EP)는 전기차 충전업체 인수를 통해 사업 확장에 나섰고, PEF업계는 자율규제와 대외 소통 강화를 위한 협회 출범을 추진하고 있다.** ◆ MBK, 골프존카운티 매각에 주주 반발…법적 분쟁...",
-   "reason": "앵커EP의 SK시그넷 인수 등 투자 활동 소식 포함",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "c8f5334d87bb",
-   "title": "KZ정밀, 영풍 콜옵션 해명에 재반박… “계약 변경 경위 공개해야”",
-   "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=361666",
-   "press": "비즈트리뷴",
-   "press_name": "비즈트리뷴",
-   "reporter": "하영건",
-   "pub_date": "2026-10-31T18:32:00+09:00",
-   "date_label": "26.10.31",
-   "section": "industry",
-   "subsection": "풋옵션",
-   "importance": 5,
-   "event": "2026년 10월 31일, KZ정밀이 영풍의 콜옵션 해명에 대해 계약 변경 경위 공개를 재반박함.",
-   "summary": "**KZ정밀이 영풍과 MBK파트너스 간 고려아연 주식 콜옵션 계약을 둘러싼 의혹과 관련해 계약 변경 경위와 의사결정 자료 공개를 요구했다.** 영풍이 콜옵션 현재 행사가격과 배당 수령권, 풋옵션 등을 근거로 계약 조건을 설명했지만, 가격 산정 방식을 변경한 이유는 충분히 밝히지 않았다는 주장이다. 영풍과 KZ정밀 간의 공방은 계속될 전망이다.",
-   "reason": "풋옵션 및 주주간계약 분쟁 관련",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "'영풍 콜옵션 배임 의혹'...\"핵심 내용 빠져\" vs \"정상 계약\"",
-   "url": "https://economist.co.kr/article/view/ecn202610310007",
-   "press": "이코노미스트",
-   "pub_date": "2026-10-31T15:49:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "영풍과 고려아연 관련 기사로 앵커PE 무관"
-  },
-  {
-   "title": "적자 늪 빠진 SK충전 삼형제 쓸어 담은 앵커EP…수직계열화로 반격 나선...",
-   "url": "https://www.newstopkorea.com/news/articleView.html?idxno=48641",
-   "press": "",
-   "pub_date": "2026-10-31T07:00:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  }
- ],
- "generated_at": "2026-12-31T14:38+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

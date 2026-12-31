@@ -34,6 +34,7 @@ models:
     dedupe: "gemini-flash-latest"
 call_interval_sec: 5
 review_batch_size: 5
+max_candidates: 60          # 한 번에 AI로 판정할 최대 기사 수
 ai_minutes: 12              # AI 판정에 쓸 최대 시간(분)
 max_body_chars: 5000
 summary_len: {news: [180, 230], long: [180, 230]}

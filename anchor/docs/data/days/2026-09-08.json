@@ -1,45 +1,16 @@
 {
  "date": "2026-09-08",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "c92dd5412129",
    "title": "[단독]카카오게임즈, 아키에이지·아키에이지S IP, 392억원에 인수",
    "url": "https://news.mtn.co.kr/news-detail/2026090817551489486",
    "press": "MTN",
-   "press_name": "MTN",
-   "reporter": "",
    "pub_date": "2026-09-08T18:26:00+09:00",
-   "date_label": "26.09.08",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 4,
-   "event": "2026년 9월 8일 엑스엘게임즈가 아키에이지 IP와 관련 자산을 카카오게임즈의 신설 법인에 392억원에 양도함.",
-   "summary": "엑스엘게임즈가 주력 게임 ‘아키에이지’와 신작 ‘아키에이지S’의 IP 및 개발 인력을 모회사 카카오게임즈가 출자해 설립한 얼라인스튜디오에 392억2194만원에 양도한다고 공시했다. **이번 계약으로 엑스엘게임즈는 운영자금을 확보해 ‘아키에이지 크로니클’ 개발에 집중하게 됐으며, 카카오게임즈는 신설 법인을 통해 관련 IP와 배급계약을 직접 품게 됐다.**",
-   "reason": "카카오게임즈의 지분 및 IP 인수 관련 소식",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "조동현 전 라인게임즈 대표, 카카오게임즈 COO로",
-   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202609031611047600106529",
-   "press": "더벨",
-   "pub_date": "2026-09-08T07:02:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "단순 임원 인사 기사"
-  },
-  {
-   "title": "[IB탈탈털기] SK에코플랜트, 1316억에 판 어센드 지분…‘1028억 풋옵션 청구서’ 돌아오나",
-   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=503088",
-   "press": "뉴스워커",
-   "pub_date": "2026-09-08T10:40:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "SK에코플랜트와 SKS PE의 어센드 투자 관련 기사로 대상 아님"
-  }
- ],
- "generated_at": "2026-12-31T14:36+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

@@ -1,64 +1,25 @@
 {
  "date": "2026-11-10",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "f1acb04baf99",
    "title": "카카오게임즈 신작 우려에 키움증권 투자의견 하향",
    "url": "https://www.vegannews.co.kr/news/article.html?no=402714",
    "press": "© 2026 VeganNews Co., Ltd. All rights reserved.",
-   "press_name": "© 2026 VeganNews Co., Ltd. All rights reserved.",
-   "reporter": "이정수",
    "pub_date": "2026-11-10T00:26:00+09:00",
-   "date_label": "26.11.10",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026년 11월 10일 키움증권, 카카오게임즈 투자의견 하향 및 목표주가 1만원 제시",
-   "summary": "키움증권이 카카오게임즈에 대한 투자의견을 기존 ‘Outperform’에서 ‘Underperform’으로 낮추고 목표주가는 1만원으로 제시했다. **보고서는 신작 ‘도깨비의세계’의 매출 지속성을 위험 요인으로 짚었다.** 또한 카카오게임즈가 발표한 3분기 연결 기준 잠정 실적은 매출 약 691억원, 영업손실 약 263억원으로 전년 동기보다 매출이 감소하고 영업손실이 이어졌다.",
-   "reason": "카카오게임즈 실적 및 증권사 투자의견 하향",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "d57235a79c57",
    "title": "카카오게임즈, 실적 반등 노린다…신작 확대·사업 재편 ‘승부수’",
    "url": "https://sports.hankooki.com/news/articleView.html?idxno=6943231",
    "press": "스포츠한국",
-   "press_name": "스포츠한국",
-   "reporter": "조민욱",
    "pub_date": "2026-11-10T14:18:00+09:00",
-   "date_label": "26.11.10",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026-11-10 카카오게임즈, 3분기 실적 및 신작 반등 전략 발표",
-   "summary": "카카오게임즈가 올해 3분기 연결기준 매출 691억원, 영업손실 263억원을 기록해 적자를 지속했다. 신작 출시 공백과 기존 게임 매출 감소가 원인이며 마케팅 비용 선반영이 영향을 미쳤다. **카카오게임즈는 지난달 출시한 ‘도깨비의세계’의 흥행과 12월 ‘패스 오브 엑자일 2’ 등 신작 라인업을 앞세워 4분기 실적 반등과 내년 1분기 흑자 전환을 추진할 계획이다.**",
-   "reason": "카카오게임즈 3분기 실적 및 신작 성과",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "라인게임즈, 오랜 투자 결실맺는다…신작 5종 줄줄이 출격",
-   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=369242",
-   "press": "파이낸셜투데이",
-   "pub_date": "2026-11-10T08:34:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 라인업 소개 기사"
-  },
-  {
-   "title": "어피니티서 독립한 민병철…AI 접목 바이아웃 전략 시동",
-   "url": "https://dealsite.co.kr/articles/172316",
-   "press": "딜사이트",
-   "pub_date": "2026-11-10T07:16:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  }
- ],
- "generated_at": "2026-12-31T14:40+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

@@ -2,27 +2,6 @@
  "date": "2026-10-13",
  "items": [
   {
-   "id": "ab641b1d050b",
-   "title": "‘밀키트 1위’ 프레시지, 소스 제조사 ‘코리아푸드’ 인수",
-   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610070859143160102721",
-   "press": "더벨",
-   "press_name": "더벨",
-   "reporter": "",
-   "pub_date": "2026-10-13T08:08:00+09:00",
-   "date_label": "26.10.13",
-   "section": "ref",
-   "subsection": "기타",
-   "importance": 4,
-   "event": "2026년 10월 앵커PE, 프레시지의 코리아푸드 인수 추진",
-   "summary": "**앵커PE는 프레시지 투자 이후 인수합병을 통한 수익성 개선을 지속적으로 추진해 왔다.** 이번 코리아푸드 인수 역시 핵심 원재료 생산 역량을 확보해 원가 구조를 개선하려는 전략의 일환이다.",
-   "reason": "앵커PE의 프레시지를 통한 인수합병 및 사업 재편 기사",
-   "tags": [
-    "본문 미확보"
-   ],
-   "series": null,
-   "also": []
-  },
-  {
    "id": "80e0ccc8b60f",
    "title": "[Invest]ADR 막힌 카모·기약 없는 카엔터…카카오X가 떠안은 ‘엑시트 ...",
    "url": "https://www.investchosun.com/site/data/html_dir/2026/10/12/2026101280106.html",
@@ -40,36 +19,27 @@
    "tags": [],
    "series": null,
    "also": []
-  }
- ],
- "excluded": [
-  {
-   "title": "[캐리해볼까] 넵튠·라이엇 게임즈·카카오게임즈·라인게임즈",
-   "url": "http://www.newsprime.co.kr/news/article.html?no=750579",
-   "press": "프라임경제",
-   "pub_date": "2026-10-13T17:26:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임사 일반 실적 및 출시 소식으로 대상 아님"
   },
   {
-   "title": "7분기 적자 늪 깬 카카오게임즈, '도깨비의 세계'로 화려한 부활",
-   "url": "https://www.gameshot.net/common/con_view.php?code=GA6acdcc865849b",
-   "press": "게임샷(Gameshot)",
-   "pub_date": "2026-10-13T15:24:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "신작 흥행 위주의 단순 게임 소식"
-  },
-  {
-   "title": "[IB토마토]앵커PE, 더마펌에 522억 넣고 386억 빌려가…자금 지원 실효성 논란",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xRHhMU2lTRmtDWGQ3ay1OZzE3MExHQmJXMm16dE9SSkhnSEtHMEk1U3lGQV9zQXFMOWNESjg2bDlKd2tsUloyOTN5OWRFUGhPZ2x6OVpydVdQSVUwUmp5bg?oc=5",
-   "press": "뉴스토마토",
-   "pub_date": "2026-10-13T16:00:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+   "id": "ab641b1d050b",
+   "title": "‘밀키트 1위’ 프레시지, 소스 제조사 ‘코리아푸드’ 인수",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610070859143160102721",
+   "press": "더벨",
+   "press_name": "더벨",
+   "reporter": "",
+   "pub_date": "2026-10-13T08:08:00+09:00",
+   "date_label": "26.10.13",
+   "section": "anchor",
+   "subsection": "앵커PE",
+   "importance": 4,
+   "event": "2026년 10월 앵커PE, 프레시지의 코리아푸드 인수 추진",
+   "summary": "**앵커PE는 프레시지 투자 이후 인수합병을 통한 수익성 개선을 지속적으로 추진해 왔다.** 이번 코리아푸드 인수 역시 핵심 원재료 생산 역량을 확보해 원가 구조를 개선하려는 전략의 일환이다.",
+   "reason": "앵커PE의 프레시지를 통한 인수합병 및 사업 재편 기사",
+   "tags": [],
+   "series": null,
+   "also": []
   }
  ],
- "generated_at": "2026-12-31T14:37+09:00"
+ "excluded": [],
+ "generated_at": "2026-12-31T14:46+09:00"
 }

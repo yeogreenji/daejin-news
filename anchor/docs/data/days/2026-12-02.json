@@ -1,256 +1,34 @@
 {
  "date": "2026-12-02",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "fd13bc4917e9",
-   "title": "미투온 품은 카카오게임즈…980억 투자로 흑자 전환 노린다",
-   "url": "https://www.newsis.com/view/NISX20261201_0003891329",
-   "press": "뉴시스",
-   "press_name": "뉴시스",
-   "reporter": "",
-   "pub_date": "2026-12-02T08:25:00+09:00",
-   "date_label": "26.12.02",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 5,
-   "event": "2026-12-01 카카오게임즈, 미투온 인수 완료 및 최대주주 등극",
-   "summary": "카카오게임즈는 미투온 주식을 취득해 지분 39.56%를 보유한 최대주주에 올랐다. **인수 자금은 전액 자기자금으로 조달했으며 소셜카지노와 캐주얼 게임으로 수익원을 다변화할 계획이다.** 카카오게임즈의 올해 3분기 누적 영업손실은 확대된 반면 미투온은 흑자를 기록했다. 이시우 대표는 미래를 위한 M&아를 지속해 나갈 것이라고 밝혔다.",
-   "reason": "라인야후 출자 사모펀드가 최대주주인 카카오게임즈 M&A 보도",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "bc09ed539fb0",
    "title": "카카오게임즈, 한국ESG기준원 ‘지배구조 우수기업’…“경영 투명성 인정”",
    "url": "https://biz.heraldcorp.com/article/10956969?ref=naver",
    "press": "헤럴드경제",
-   "press_name": "헤럴드경제",
-   "reporter": "정찬수",
    "pub_date": "2026-12-02T15:44:00+09:00",
-   "date_label": "26.12.02",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026년 12월 2일 카카오게임즈 한국ESG기준원 지배구조 우수기업 선정",
-   "summary": "**신권호 카카오게임즈 최고재무책임자(CFO)는 “앞으로도 주주와 유저를 비롯한 다양한 이해관계자의 신뢰에 부응할 수 있도록 지배구조를 고도화하고 ESG 전 영역에서 지속가능한 성장을 이어가겠다”고 말했다....**",
-   "reason": "카카오게임즈 지배구조 우수기업 선정",
-   "tags": [],
-   "series": null,
-   "also": [
-    {
-     "press": "지디넷코리아",
-     "url": "https://zdnet.co.kr/view/?no=20261202174850",
-     "title": "카카오게임즈, 한국ESG기준원 '지배구조 우수기업' 선정"
-    },
-    {
-     "press": "메가경제",
-     "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594168220438",
-     "title": "카카오게임즈, 한국ESG기준원 '지배구조 우수기업' 선정"
-    },
-    {
-     "press": "핀포인트뉴스",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510427",
-     "title": "카카오게임즈, 한국ESG기준원 '지배구조 우수기업' 선정"
-    },
-    {
-     "press": "이뉴스투데이",
-     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499778",
-     "title": "카카오게임즈, 한국ESG기준원 지배구조 우수기업 선정"
-    },
-    {
-     "press": "게임메카",
-     "url": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1784670",
-     "title": "카카오게임즈, 한국ESG기준원 '지배구조 우수기업' 선정"
-    },
-    {
-     "press": "매일일보",
-     "url": "https://www.m-i.kr/news/articleView.html?idxno=2026448",
-     "title": "카카오게임즈, 한국ESG기준원 '지배구조 우수기업' 선정"
-    }
-   ]
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "d8f10e2ec276",
    "title": "라인게임즈, 창세기전 원스토어 1위...다섯 번째 신규 캐릭터 공개",
    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889614",
    "press": "한스경제",
-   "press_name": "한스경제",
-   "reporter": "이경진",
    "pub_date": "2026-12-02T16:26:00+09:00",
-   "date_label": "26.12.02",
    "section": "ref",
-   "subsection": "라인게임즈",
-   "importance": 3,
-   "event": "라인게임즈의 창세기전 모바일이 원스토어 게임 매출 순위 1위를 기록함",
-   "summary": "라인게임즈는 미어캣게임즈가 개발하고 자사가 서비스하는 모바일 SRPG 창세기전 모바일이 원스토어 게임 매출 순위 1위를 기록했다고 밝혔다. 라인게임즈는 신규 아우터 원 캐릭터 리리스와 전용 무기를 공개하고 이를 기념하는 이벤트를 진행한다. **라인게임즈는 글로벌 메신저 플랫폼 기업 LY주식회사의 관계사로 게임 개발과 퍼블리싱 사업을 전개하고 있다.** 회사는 신규 및 복귀 이용자를 위한 다양한 지원과 이벤트를 마련했다.",
-   "reason": "라인게임즈 신작 성과 및 주주 변동·관계사 정보 포함",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "2d57311e73fc",
    "title": "카카오게임즈, 지배구조 우수기업 선정...ESG 평가 4년 연속 ‘A’",
    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889613",
    "press": "한스경제",
-   "press_name": "한스경제",
-   "reporter": "이경진",
-   "pub_date": "2026-12-02T16:36:00+09:00",
-   "date_label": "26.12.02",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026-12-02 카카오게임즈, 한국ESG기준원 지배구조 우수기업 선정",
-   "summary": "카카오게임즈가 한국ESG기준원 주관 2026년 지배구조 우수기업에 이름을 올렸다. **독립이사 중심으로 이사회를 운영하고 투명성을 강화해 온 노력을 인정받은 결과다.** 카카오게임즈는 한국ESG기준원 평가에서 4년 연속 통합 A등급을 유지하며 지속가능경영 성과를 인정받고 있다고 밝혔다.",
-   "reason": "카카오게임즈 지배구조 우수기업 선정",
-   "tags": [],
-   "series": null,
-   "also": [
-    {
-     "press": "파이낸셜투데이",
-     "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371134",
-     "title": "카카오게임즈, 지배구조 우수기업 선정…4년 연속 ESG 통합 A등급"
-    }
-   ]
-  }
- ],
- "excluded": [
-  {
-   "title": "라인게임즈 '엠버 앤 블레이드', 에픽 스토어 사전판매 시작",
-   "url": "https://www.newsis.com/view/NISX20261202_0003893145",
-   "press": "뉴시스",
-   "pub_date": "2026-12-02T17:43:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 사전 판매 기사는 제외"
-  },
-  {
-   "title": "카카오게임즈, 이사회 독립성·투명성 인정받아 '지배구조 우수기업' 선정",
-   "url": "https://www.newsis.com/view/NISX20261202_0003892962",
-   "press": "뉴시스",
    "pub_date": "2026-12-02T16:36:00+09:00",
    "section": "ref",
-   "stage": "판정",
-   "reason": "지배구조 우수기업 선정 기사로 제외"
-  },
-  {
-   "title": "라인게임즈, 신작 '엠버 앤 블레이드' 사전구매 시작",
-   "url": "https://zdnet.co.kr/view/?no=20261202130655",
-   "press": "지디넷코리아",
-   "pub_date": "2026-12-02T13:15:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 사전구매 및 출시 준비 기사"
-  },
-  {
-   "title": "라인게임즈 '창세기전 모바일', 신규 캐릭터 '리리스' 앞세워 원스토어 매출 1위",
-   "url": "https://zdnet.co.kr/view/?no=20261202175233",
-   "press": "지디넷코리아",
-   "pub_date": "2026-12-02T19:52:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "모바일 게임 매출 순위 1위 소식으로 제외"
-  },
-  {
-   "title": "라인게임즈, 창세기전 '리리스' 공개...\"'잠재력' 개방한다\"",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889661",
-   "press": "한스경제",
-   "pub_date": "2026-12-02T17:56:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 업데이트 및 이벤트 기사"
-  },
-  {
-   "title": "카카오게임즈, 한국ESG기준원 '2026년 지배구조 우수기업' 선정",
-   "url": "https://www.xportsnews.com/article/2225111",
-   "press": "엑스포츠뉴스",
-   "pub_date": "2026-12-02T18:55:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "카카오게임즈 지배구조 우수기업 선정"
-  },
-  {
-   "title": "카카오게임즈, 지배구조 우수기업 선정…책임경영 성과 인정",
-   "url": "https://www.sentv.co.kr/article/view/sentv202612020218",
-   "press": "서울경제TV",
-   "pub_date": "2026-12-02T16:52:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "카카오게임즈 ESG 지배구조 우수기업 선정"
-  },
-  {
-   "title": "라인게임즈, PC 신작 '엠버 앤 블레이드' 에픽게임즈 스토어 사전구매 개시",
-   "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228404",
-   "press": "게임조선",
-   "pub_date": "2026-12-02T15:56:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 신작 사전구매 개시"
-  },
-  {
-   "title": "라인게임즈 '엠버 앤 블레이드', 내년 1월 PC 출시···콘솔로 확대",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499764",
-   "press": "이뉴스투데이",
-   "pub_date": "2026-12-02T15:01:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "신작 게임 출시 일정 안내 기사"
-  },
-  {
-   "title": "MSCI AAA 2년 연속...카카오게임즈, KCGS 지배구조 우수기업도",
-   "url": "https://www.thisisgame.com/articles/433745",
-   "press": "디스이즈게임",
-   "pub_date": "2026-12-02T14:47:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "카카오게임즈 ESG 평가 및 지배구조 우수기업 선정 기사로 소송이나 지분 변동과 무관"
-  },
-  {
-   "title": "라인게임즈 '창세기전 모바일', 원스토어 게임 매출 1위",
-   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93079",
-   "press": "워크투데이",
-   "pub_date": "2026-12-02T18:48:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 업데이트 및 매출 순위 1위 이벤트 기사임"
-  },
-  {
-   "title": "위시리스트 10만 돌파, 라인게임즈 '엠버 앤 블레이드' 에픽게임즈 스토어 사전구매 시작",
-   "url": "https://gamefocus.co.kr/detail.php?number=180918",
-   "press": "게임포커스",
-   "pub_date": "2026-12-02T11:56:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 사전구매 및 출시 관련 기사"
-  },
-  {
-   "title": "라인게임즈 '엠버 앤 블레이드', 사전구매 개시…포트나이트와 협업",
-   "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310939",
-   "press": "경향게임스",
-   "pub_date": "2026-12-02T10:22:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 사전구매 및 협업 관련 기사"
-  },
-  {
-   "title": "카카오게임즈, 2026 지배구조 우수기업 선정…투명성 제고 인정",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431452",
-   "press": "데일리한국",
-   "pub_date": "2026-12-02T16:14:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "카카오게임즈 ESG 및 지배구조 우수기업 선정"
-  },
-  {
-   "title": "라인게임즈 '창세기전 모바일', 신캐 '리리스' 힘입어 원스토어 1위 달성",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090654",
-   "press": "신아일보",
-   "pub_date": "2026-12-02T17:06:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 업데이트 및 매출 순위 관련 단순 소식"
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "generated_at": "2026-12-31T14:41+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

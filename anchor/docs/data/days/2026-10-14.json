@@ -2,44 +2,6 @@
  "date": "2026-10-14",
  "items": [
   {
-   "id": "cfb5907f0310",
-   "title": "네이버 라인 품에 안긴 카카오게임즈…‘도깨비’로 반등 노린다",
-   "url": "https://news.mtn.co.kr/article/2026101416215140463",
-   "press": "MTN",
-   "press_name": "MTN",
-   "reporter": "",
-   "pub_date": "2026-10-14T17:38:00+09:00",
-   "date_label": "26.10.14",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026년 10월 8일 카카오게임즈가 신작 '도깨비의세계'를 출시함.",
-   "summary": "**카카오게임즈가 신작 MMORPG ‘도깨비의세계’를 출시하며 양대 앱마켓 매출 1위에 올랐다.** 새 경영진은 외부 지식재산권을 활용한 신작을 늘리겠다는 구상이다. 라인야후 측도 카카오게임즈 인수로 게임 사업 도전에 다시 나섰다.",
-   "reason": "라인야후가 인수된 카카오게임즈의 신작 출시 및 지배구조 변화 보도",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "36b3854f0581",
-   "title": "나무엑스 출시 1년…SK네트웍스, AI 성과 증명 언제?",
-   "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=50802",
-   "press": "1코노미뉴스",
-   "press_name": "1코노미뉴스",
-   "reporter": "조가영",
-   "pub_date": "2026-10-14T15:06:00+09:00",
-   "date_label": "26.10.14",
-   "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 3,
-   "event": "SK네트웍스 자회사 SK인텔릭스 실적 부진 및 사업 재편 추진",
-   "summary": "**SK네트웍스는 2024년 이후 SK렌터카를 매각하고 SK일렉링크의 최대주주 지위를 앵커에퀴티파트너스에 넘기는 등 사업 포트폴리오 재편에 속도를 내왔다.** 다만 이러한 변화가 아직 전사적인 수익성 개선으로 이어지지는...",
-   "reason": "앵커PE가 인수했던 SK일렉링크 언급 및 SK네트웍스 포편 개편 내용 포함",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
    "id": "18f8cea258a1",
    "title": "대법원 명령 두 달…장형진의 MBK 계약서, ‘콜옵션 가격’ 드러날까",
    "url": "https://www.peoplewatch.co.kr/article/view/ppw202610140009",
@@ -61,32 +23,23 @@
  ],
  "excluded": [
   {
-   "title": "[단독] ‘불닭볶음면’ 식품첨가물 공급하는 내츄럴스푸드 매물로 [시그널]",
-   "url": "https://www.sedaily.com/article/20101525?ref=naver",
-   "press": "서울경제",
-   "pub_date": "2026-10-14T17:31:00+09:00",
-   "section": "anchor",
-   "stage": "판정",
-   "reason": "앵커PE의 현진그린밀 엑시트 언급이나 당사 소송 무관"
-  },
-  {
-   "title": "‘콜옵션’ 가능해진 MBK…당장 행사 안할듯 [시그널]",
-   "url": "https://www.sedaily.com/article/20101494?ref=naver",
-   "press": "서울경제",
-   "pub_date": "2026-10-14T17:22:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "고려아연 경영권 분쟁으로 앵커PE 및 라인야후와 무관함"
-  },
-  {
-   "title": "[라이프 체인저] 세탁기 이후 여성해방 컬리…DSC와 DS가 먼저 알아봤다",
-   "url": "https://dealsite.co.kr/articles/170426",
-   "press": "딜사이트",
-   "pub_date": "2026-10-14T07:02:00+09:00",
+   "title": "네이버 라인 품에 안긴 카카오게임즈…‘도깨비’로 반등 노린다",
+   "url": "https://news.mtn.co.kr/article/2026101416215140463",
+   "press": "MTN",
+   "pub_date": "2026-10-14T17:38:00+09:00",
    "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
+  },
+  {
+   "title": "나무엑스 출시 1년…SK네트웍스, AI 성과 증명 언제?",
+   "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=50802",
+   "press": "1코노미뉴스",
+   "pub_date": "2026-10-14T15:06:00+09:00",
+   "section": "anchor",
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "generated_at": "2026-12-31T14:37+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

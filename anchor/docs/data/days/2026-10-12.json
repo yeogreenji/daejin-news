@@ -1,73 +1,25 @@
 {
  "date": "2026-10-12",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "e9f0d04e07be",
    "title": "980억 M&A에 신작 흥행까지…카카오게임즈, 흑자 전환 노린다",
    "url": "https://www.newswhoplus.com/news/articleView.html?idxno=71402",
    "press": "뉴스후플러스",
-   "press_name": "뉴스후플러스",
-   "reporter": "이지웅",
    "pub_date": "2026-10-12T05:00:00+09:00",
-   "date_label": "26.10.12",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 4,
-   "event": "2026년 6월 카카오게임즈 최대주주 변경 및 미투온 인수 추진",
-   "summary": "카카오게임즈가 최대주주와 경영진 교체에 이어 인수합병과 신작 출시를 통해 실적 반등을 노리고 있다. 지난 6월 최대주주가 라인야후 측이 출자한 투자법인 엘트리플에이인베스트먼트로 변경됐다. **카카오게임즈는 약 980억원을 들여 미투온 지분 39.56%를 인수하기로 결정했으며, 인수가 마무리되면 미투온의 최대주주로 경영권을 확보하게 된다.** 이를 통해 소셜카지노와 캐주얼 게임 등으로 포트폴리오를 넓히고 안정적인 이익 기반을 확보한다는 계획이다.",
-   "reason": "카카오게임즈 최대주주 변경 및 미투온 인수 추진 등 경영 재정비",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "63aee1632992",
    "title": "카카오게임즈 ‘도깨비의세계’ 매출 2위…485억 적자 탈출 첫 카드",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=63568",
    "press": "디일렉(THE ELEC)",
-   "press_name": "디일렉(THE ELEC)",
-   "reporter": "김성진",
    "pub_date": "2026-10-12T14:50:00+09:00",
-   "date_label": "26.10.12",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026년 10월 12일 카카오게임즈 신작 도깨비의세계 흥행 및 미투온 인수 추진",
-   "summary": "카카오게임즈는 인수합병(M&A)을 통한 수익 확대도 추진한다. **회사는 지난달 국내 게임사 미투온 지분 39.56%를 약 980억원에 인수하기로 결정했다.** 오는 11월 거래가 예정대로 마무리되면 소셜카지노 시장과 사업을...",
-   "reason": "카카오게임즈 신작 흥행 및 미투온 인수 관련 실적 반등 기사",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "[게임뉴스] 라인게임즈 및 크래프톤 소식 외",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=61377",
-   "press": "게임뷰",
-   "pub_date": "2026-10-12T18:42:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 신작 출시 및 데모 공개 관련 단순 소식"
-  },
-  {
-   "title": "[실적기대감]카카오게임즈 실적 상향…‘도깨비의세계’ 양대 앱마켓 매출 2위 초기 흥행",
-   "url": "https://www.nspna.com/news/?mode=view&newsid=831189",
-   "press": "NSP통신",
-   "pub_date": "2026-10-12T12:24:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 초기 흥행 단순 보도"
-  },
-  {
-   "title": "유진투자 \"카카오게임즈 '도깨비의세계' 초반 성과 양호, 내년 1분기 흑...",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=449033",
-   "press": "비즈니스포스트",
-   "pub_date": "2026-10-12T10:12:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  }
- ],
- "generated_at": "2026-12-31T14:37+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

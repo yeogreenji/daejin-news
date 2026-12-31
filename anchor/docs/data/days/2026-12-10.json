@@ -1,82 +1,16 @@
 {
  "date": "2026-12-10",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "7bf063b05efc",
-   "title": "[카카오게임즈 리스크] 최대주주 담보계약 확대… 개발 자회사 추가 매수 부담",
-   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086370",
-   "press": "뉴스클레임",
-   "press_name": "뉴스클레임",
-   "reporter": "권혁철",
-   "pub_date": "2026-12-10T17:44:00+09:00",
-   "date_label": "26.12.10",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 5,
-   "event": "2026년 11월 30일 카카오게임즈 최대주주 추가 지분 취득 및 근질권 설정",
-   "summary": "연세대학교 정치외교학과를 졸업했으며 넥슨코리아 부사장과 넥슨재팬 최고사업개발책임자(CBDO), 넥슨아메리카 부사장, 라인게임즈 부사장 등을 역임했다. **지난 6월 카카오게임즈 공동대표로 취임한 이후 중장기...**",
-   "reason": "카카오게임즈 최대주주 담보계약 확대 및 지배구조 리스크",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "2822301e5467",
    "title": "카카오게임즈, 도깨비의세계 딛고 오딘Q로 흑자 전환 노린다",
    "url": "http://www.srtimes.kr/news/articleView.html?idxno=219997",
    "press": "SR타임스",
-   "press_name": "SR타임스",
-   "reporter": "편슬기",
    "pub_date": "2026-12-10T17:56:00+09:00",
-   "date_label": "26.12.10",
    "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026년 12월 10일 카카오게임즈, 신작 흥행 기반 흑자 전환 추진 보도",
-   "summary": "카카오게임즈가 장기간 이어진 실적 부진에서 벗어나기 위해 신작 공세에 나선다. **지난 10월 출시한 ‘도깨비의세계’가 초반 흥행에 성공한 데 이어 내년 1월 대형 신작 ‘오딘Q: 발키리스콜’ 출시를 앞두고 있다.** 회사는 신규 매출원 확보를 통해 내년 1분기 흑자 전환을 목표로 하고 있으며 증권가에서도 실적 회복 가능성에 주목하고 있다.",
-   "reason": "카카오게임즈 신작 출시 및 실적 전망",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "excluded": [
-  {
-   "title": "라인게임즈 ‘대항해시대 오리진’, 투자 시즌 8 개막…나일강 신규 항구 ‘센나르’ 추가",
-   "url": "https://www.metroseoul.co.kr/article/20261210500441",
-   "press": "메트로신문",
-   "pub_date": "2026-12-10T15:36:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈 게임 업데이트 단신"
-  },
-  {
-   "title": "나일강 유역으로 확장되는 모험, 라인게임즈 '대항해시대 오리진' 투자 시즌 8 개막",
-   "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228843",
-   "press": "게임조선",
-   "pub_date": "2026-12-10T19:16:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 업데이트 및 이벤트 안내 기사로 제외"
-  },
-  {
-   "title": "\"뉴진스 해지 종용\" vs \"스스로 결정\" … 하이브·민희진, 255억 풋옵션 2심 '격돌'",
-   "url": "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050106.html",
-   "press": "뉴데일리",
-   "pub_date": "2026-12-10T13:44:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "하이브와 민희진 전 대표 간 어도어 풋옵션 소송"
-  },
-  {
-   "title": "라인게임즈 대항해시대 오리진, 신규 투자 시즌 8 개막",
-   "url": "https://www.lawissue.co.kr/view.php?ud=202612102223389033204ead0791_12",
-   "press": "로이슈",
-   "pub_date": "2026-12-10T22:26:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 업데이트 및 이벤트 소식"
-  }
- ],
- "generated_at": "2026-12-31T14:42+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

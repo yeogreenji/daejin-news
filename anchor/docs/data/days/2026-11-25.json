@@ -2,25 +2,6 @@
  "date": "2026-11-25",
  "items": [
   {
-   "id": "7ee7c71cb288",
-   "title": "[게임경진記③] 3천만 용의 날개짓…라인게임즈, 스팀 판타지에 불 지폈다",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=887081",
-   "press": "한스경제",
-   "press_name": "한스경제",
-   "reporter": "이경진",
-   "pub_date": "2026-11-25T18:00:00+09:00",
-   "date_label": "26.11.25",
-   "section": "ref",
-   "subsection": "라인게임즈",
-   "importance": 3,
-   "event": "2026년 11월 25일 라인게임즈 스팀 신작 성과 발표",
-   "summary": "라인게임즈는 지난해 매출 335억원과 영업손실 149억원을 기록했다. **라인게임즈는 스팀 플랫폼에서 신작 위시리스트 10만 건을 돌파하며 내년 상반기 실적 반등을 노린다.**",
-   "reason": "라인게임즈의 스팀 신작 흥행과 실적 반등 전망",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
    "id": "a29e69a3378a",
    "title": "카카오 ‘투자자 잔혹사’…분할이 불붙인 TPG 갈등, 청구서는 카카오X로?",
    "url": "https://www.hankyung.com/article/202611247196r",
@@ -37,28 +18,25 @@
    "reason": "카카오엔터테인먼트 2대주주인 앵커PE의 투자금 회수 난항 및 인수금융 만기 연장 언급",
    "tags": [],
    "series": null,
-   "also": []
+   "also": [
+    {
+     "press": "MTN",
+     "url": "https://news.mtn.co.kr/article/2026112416202888750",
+     "title": "오너리스크 넘기자 ‘자금회수 청구서’...카카오, 산 넘어 산"
+    }
+   ]
   }
  ],
  "excluded": [
   {
-   "title": "[현장] 라인게임즈 'QUIET' 시연기, 오리 외계인들의 좌충우돌 탈출 작전",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62566",
-   "press": "게임뷰",
-   "pub_date": "2026-11-25T11:02:00+09:00",
+   "title": "[게임경진記③] 3천만 용의 날개짓…라인게임즈, 스팀 판타지에 불 지폈다",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=887081",
+   "press": "한스경제",
+   "pub_date": "2026-11-25T18:00:00+09:00",
    "section": "ref",
-   "stage": "판정",
-   "reason": "게임 시연 및 출시 관련 기사로 제외 대상임"
-  },
-  {
-   "title": "보유 현금 두 배 넘는 497억 풋옵션 … 젬백스, 신약 임상재원 어쩌나 [...",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/25/2026112550071.html",
-   "press": "뉴데일리",
-   "pub_date": "2026-11-25T15:52:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "젬백스의 풋옵션 및 사채 상환 부담 관련 기사로 앵커PE와 무관"
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "generated_at": "2026-12-31T14:41+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

@@ -2,25 +2,6 @@
  "date": "2026-11-09",
  "items": [
   {
-   "id": "a524c14b59ad",
-   "title": "“영업손실 263억 카카오게임즈, 라이온하트 1.1조 영업권 손상차손 ‘시한폭탄’ 되나”",
-   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=304525",
-   "press": "뉴스퀘스트",
-   "press_name": "뉴스퀘스트",
-   "reporter": "장원수",
-   "pub_date": "2026-11-09T11:50:00+09:00",
-   "date_label": "26.11.09",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026-11-09 키움증권, 카카오게임즈 목표주가 하향 및 영업권 손상차손 가능성 제기",
-   "summary": "키움증권은 카카오게임즈에 대해 신작 라이브 성장의 한계와 실적 부진을 이유로 투자의견을 하향 조정했다. **증권가는 차기 신작의 초기 매출 부진 시 라이온하트스튜디오와 관련해 인식한 조 단위 영업권에 대한 대규모 손상차손 여지도 고려해야 한다고 진단했다.**",
-   "reason": "카카오게임즈 실적 부진 및 영업권 손상차손 가능성 분석",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
    "id": "3bec670a4745",
    "title": "번개장터·뮤직카우…한때 인기였던 플랫폼 투자, 회수는 ‘난항’[PE는 지금]",
    "url": "https://view.asiae.co.kr/article/2026110518495233332",
@@ -33,7 +14,7 @@
    "subsection": "앵커PE",
    "importance": 5,
    "event": "2026년 11월 9일 앵커PE 등 대형 PEF의 플랫폼 투자 회수 지연 보도",
-   "summary": "홍콩계 PEF 운용사 앵커에쿼티파트너스(앵커PE) 역시 플랫폼 투자에서 출구를 찾지 못하고 있다. **앵커PE는 2021년 신선식품 배송 플랫폼 컬리에 2500억원을 투자하면서 약 4조원의 기업가치를 인정했다.** 그러나 컬리는...",
+   "summary": "플랫폼 기업에 투자한 사모펀드들이 투자금 회수에 어려움을 겪고 있다. **앵커에쿼티파트너스는 2021년 컬리에 2500억원을 투자하면서 약 4조원의 기업가치를 인정했으나 출구를 찾지 못하고 있다.**",
    "reason": "앵커PE의 컬리 및 카카오엔터 투자금 회수 난항 보도",
    "tags": [],
    "series": null,
@@ -42,77 +23,14 @@
  ],
  "excluded": [
   {
-   "title": "MBK·영풍 '고려아연 콜옵션', 싸게 사기는커녕 매년 5% 비싸진다 [fn마켓워치]",
-   "url": "https://www.fnnews.com/news/202611091702172541",
-   "press": "파이낸셜뉴스",
-   "pub_date": "2026-11-09T17:05:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "고려아연 콜옵션 관련 기사로 앵커PE 및 라인게임즈와 무관"
-  },
-  {
-   "title": "[AFTER 8 SPECIAL] '라인야후' 땐 네이버 탓하더니…\"AI 때문에 해킹\" 비상 걸린 일본",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008834430&plink=ORI&cooper=NAVER",
-   "press": "SBS",
-   "pub_date": "2026-11-09T10:55:00+09:00",
+   "title": "“영업손실 263억 카카오게임즈, 라이온하트 1.1조 영업권 손상차손 ‘시한폭탄’ 되나”",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=304525",
+   "press": "뉴스퀘스트",
+   "pub_date": "2026-11-09T11:50:00+09:00",
    "section": "ref",
-   "stage": "판정",
-   "reason": "라인야후 관련이나 앵커PE 및 핵심 소송과 무관한 일반 해킹 뉴스"
-  },
-  {
-   "title": "달라진 보험주 몸값…교보생명 풋옵션 분쟁에도 '훈풍' 불까",
-   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=285596",
-   "press": "파이낸셜포스트",
-   "pub_date": "2026-11-09T15:50:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "교보생명 풋옵션 관련 기사로 앵커PE와 무관"
-  },
-  {
-   "title": "MBK파트너스, 고려아연 매입단가 인하 의혹 반박…“투자금 회수 전 콜옵션 행사 안 해”",
-   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=446922",
-   "press": "이코노뉴스",
-   "pub_date": "2026-11-09T14:40:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "고려아연 경영권 분쟁 관련으로 앵커PE 및 대상사와 무관"
-  },
-  {
-   "title": "MBK “고려아연 콜옵션으로 매입단가 인하 주장 허위”",
-   "url": "https://www.ilyosisa.co.kr/news/article.html?no=258852",
-   "press": "일요시사",
-   "pub_date": "2026-11-09T14:38:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "고려아연 경영권 분쟁 관련 MBK 파트너스 입장문"
-  },
-  {
-   "title": "MBK, 고려아연 콜옵션 논란 반박…\"엑시트 전 행사 못 해\"",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=881291",
-   "press": "한스경제",
-   "pub_date": "2026-11-09T14:40:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "고려아연 경영권 분쟁 관련 MBK 파트너스 입장문"
-  },
-  {
-   "title": "MBK, 고려아연 콜옵션 매입단가 인하설 일축 \"최윤범 이사 측의 허위 프레임\"",
-   "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=146851",
-   "press": "오피니언뉴스",
-   "pub_date": "2026-11-09T14:10:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "고려아연 경영권 분쟁 관련 콜옵션 의혹 부인"
-  },
-  {
-   "title": "[K유니콘 리포트] 카카오엔터,기업가치 68% 뚝...1조 국부펀드 '회수비상...",
-   "url": "https://www.newstopkorea.com/news/articleView.html?idxno=48845",
-   "press": "",
-   "pub_date": "2026-11-09T06:00:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "generated_at": "2026-12-31T14:38+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

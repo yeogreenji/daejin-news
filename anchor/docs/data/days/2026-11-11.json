@@ -2,44 +2,6 @@
  "date": "2026-11-11",
  "items": [
   {
-   "id": "73785106b88a",
-   "title": "263억 적자 속 980억 썼다... 카카오게임즈 베팅 배경은",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=881569",
-   "press": "한스경제",
-   "press_name": "한스경제",
-   "reporter": "이경진",
-   "pub_date": "2026-11-11T06:00:00+09:00",
-   "date_label": "26.11.11",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 4,
-   "event": "2026년 11월, 카카오게임즈가 모바일 게임 매출 감소와 적자 속에서도 미투온 경영권 인수에 거액을 투입함",
-   "summary": "카카오게임즈의 모바일 게임 매출이 5분기 연속 감소하며 영업손실이 확대된 가운데, 980억원 규모의 미투온 경영권 인수를 단행해 타당성을 두고 비판이 이어지고 있다. **전체 인수대금의 72%가 기존 대주주 구주 매입에 배정되었으며 본업 R&D 투자 배정액은 없어 주주가치 희석용 외형 부풀리기라는 지적이 제기됐다.** 회사는 글로벌 캐주얼 게임으로 사업을 확장하기 위한 결정이라고 설명했다.",
-   "reason": "카카오게임즈 실적 및 인수 관련 내용 포함",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "699259b068fb",
-   "title": "넥슨·엔씨 웃고 크래프톤·넷마블 주춤…카카오게임즈는 적자 확대",
-   "url": "https://www.mydaily.co.kr/page/view/2026111116461766657",
-   "press": "마이데일리",
-   "press_name": "마이데일리",
-   "reporter": "윤진웅",
-   "pub_date": "2026-11-11T17:00:00+09:00",
-   "date_label": "26.11.11",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026년 11월 주요 게임사 3분기 실적 발표",
-   "summary": "카카오게임즈는 지난달 출시한 ‘도깨비의세계’의 성과와 후속 신작 투입으로 반등을 모색하고 있다. 연말에도 실적 방향은 회사별로 갈릴 전망이다. **넥슨은 4분기 매출이 전년동기 대비 4~13% 감소할 것으로...**",
-   "reason": "카카오게임즈 3분기 실적 및 적자 확대 내용 포함",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
    "id": "3c261b294462",
    "title": "‘최대 2천억’이라던 SK시그넷 매각가…막상 열어보니 750억 가능성",
    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4444157",
@@ -61,50 +23,23 @@
  ],
  "excluded": [
   {
-   "title": "라인게임즈 '엠버 앤 블레이드'·'QUIET', 스팀 위시리스트 10만건 돌파",
-   "url": "https://www.etnews.com/20261111000200",
-   "press": "전자신문",
-   "pub_date": "2026-11-11T11:45:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 위시리스트 돌파 및 행사 참가 기사로 제외"
-  },
-  {
-   "title": "라인게임즈 신작 2종, 스팀 위시리스트 각각 10만 돌파",
-   "url": "https://zdnet.co.kr/view/?no=20261111143032",
-   "press": "지디넷코리아",
-   "pub_date": "2026-11-11T16:02:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 이벤트 기사"
-  },
-  {
-   "title": "“모바일 넘어 PC·콘솔로”···라인게임즈 신작 2종, 스팀 관심 목록 10만 돌파",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2491277",
-   "press": "이뉴스투데이",
-   "pub_date": "2026-11-11T17:56:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 신작 출시 및 순위 관련 기사로 제외"
-  },
-  {
-   "title": "라인게임즈, 신작 위시리스트 10만 돌파...내년 '정식 발매' 목표",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=882270",
+   "title": "263억 적자 속 980억 썼다... 카카오게임즈 베팅 배경은",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=881569",
    "press": "한스경제",
-   "pub_date": "2026-11-11T16:50:00+09:00",
+   "pub_date": "2026-11-11T06:00:00+09:00",
    "section": "ref",
-   "stage": "판정",
-   "reason": "신작 위시리스트 달성 기사로 제외"
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "title": "라인게임즈, PC 신작 2종 스팀 위시리스트 10만 건 돌파... 21일 中 중국 '위플레이 엑스포 2026' 출품",
-   "url": "https://gamefocus.co.kr/detail.php?number=180412",
-   "press": "게임포커스",
-   "pub_date": "2026-11-11T15:22:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "게임 출시 및 행사 참가 소식"
+   "title": "넥슨·엔씨 웃고 크래프톤·넷마블 주춤…카카오게임즈는 적자 확대",
+   "url": "https://www.mydaily.co.kr/page/view/2026111116461766657",
+   "press": "마이데일리",
+   "pub_date": "2026-11-11T17:00:00+09:00",
+   "section": "ref",
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "generated_at": "2026-12-31T14:40+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

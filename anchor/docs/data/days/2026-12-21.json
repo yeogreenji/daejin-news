@@ -2,27 +2,6 @@
  "date": "2026-12-21",
  "items": [
   {
-   "id": "f0dd8dcccf6c",
-   "title": "카카오게임즈, 자본잠식 라인게임즈 베팅 이유 ‘내년 신작’",
-   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612170140531190108684",
-   "press": "더벨",
-   "press_name": "더벨",
-   "reporter": "",
-   "pub_date": "2026-12-21T07:02:00+09:00",
-   "date_label": "26.12.21",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 4,
-   "event": "카카오게임즈의 라인게임즈에 대한 269억원 투자 배경 분석",
-   "summary": "**카카오게임즈가 완전자본잠식 상태인 라인게임즈에 269억원을 투자하는 배경에는 신작 확보를 통한 사업적 실익과 경영 정상화에 따른 투자 수익을 기대하는 판단이 깔린 것으로 분석된다.** 라인게임즈는 올해 경영진 교체 등을 겪었다.",
-   "reason": "카카오게임즈의 라인게임즈 투자 배경 및 자본잠식 상태 다룸",
-   "tags": [
-    "본문 미확보"
-   ],
-   "series": null,
-   "also": []
-  },
-  {
    "id": "f3e652747b61",
    "title": "네이버와 시스템 분리한 日 라인야후, 또 정보유출 우려",
    "url": "https://www.ddaily.co.kr/page/view/2026122114415296670",
@@ -39,28 +18,15 @@
    "reason": "라인야후의 위탁업체 정보 유출 및 시스템 분리 관련 ref 기사",
    "tags": [],
    "series": null,
-   "also": []
+   "also": [
+    {
+     "press": "더구루",
+     "url": "https://www.theguru.co.kr/news/article.html?no=111620",
+     "title": "‘탈 네이버’에도 또 뚫렸다…日 라인야후 ‘라인뮤직’ 1만5000명 개인 정보 유출"
+    }
+   ]
   }
  ],
- "excluded": [
-  {
-   "title": "한상우 카카오게임즈 전 대표, AI 게임사 '비트블링크스튜디오' 창업",
-   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734909",
-   "press": "EBN",
-   "pub_date": "2026-12-21T14:18:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "카카오게임즈 전 대표의 신규 AI 게임사 창업 기사로 직접적인 관련성 낮음"
-  },
-  {
-   "title": "네이버와 시스템 분리한 日 라인야후, 또 정보유출 우려",
-   "url": "https://m.ddaily.co.kr/page/view/2026122114415296670",
-   "press": "디지털데일리",
-   "pub_date": "2026-12-21T16:10:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  }
- ],
- "generated_at": "2026-12-31T14:42+09:00"
+ "excluded": [],
+ "generated_at": "2026-12-31T14:46+09:00"
 }

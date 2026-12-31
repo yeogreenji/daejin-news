@@ -2,63 +2,6 @@
  "date": "2026-11-02",
  "items": [
   {
-   "id": "fedb26907908",
-   "title": "주인 바뀐 카카오게임즈 ‘야심만만’ … “내년 1000억 흑자 전환”",
-   "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61156",
-   "press": "디지털포스트(PC사랑 AI 에디션)",
-   "press_name": "디지털포스트(PC사랑 AI 에디션)",
-   "reporter": "이백현",
-   "pub_date": "2026-11-02T11:00:00+09:00",
-   "date_label": "26.11.02",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "2026년 11월 2일 NH투자증권이 카카오게임즈의 내년 흑자 전환 전망과 목표주가 상향 조정",
-   "summary": "**‘ 기대만발 … 5년만의 신작, 레벨업 日 라인야후, 김태환 신임 CEO 선임 … M&A 본격화 사진=카카오게임즈 [디지털포스트(PC사랑)=이백현 기자] 카카오게임즈의 신작 ’도깨비의 세계‘가 흥행에 성공하면서 내년 실적...**",
-   "reason": "카카오게임즈 실적 전망 및 대주주 변경에 따른 사업 개편 언급",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "9aab0c4db15c",
-   "title": "카카오게임즈, ‘도깨비의세계’ 흥행...내년 1분기 흑자전환 기대",
-   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=284056",
-   "press": "파이낸셜포스트",
-   "press_name": "파이낸셜포스트",
-   "reporter": "최정민",
-   "pub_date": "2026-11-02T14:18:00+09:00",
-   "date_label": "26.11.02",
-   "section": "ref",
-   "subsection": "카카오게임즈",
-   "importance": 3,
-   "event": "NH투자증권, 카카오게임즈 신작 흥행으로 내년 1분기 흑자전환 전망",
-   "summary": "**안재민 NH투자증권 연구원은 카카오게임즈가 신작 ‘도깨비의세계’의 흥행에 힘입어 예상보다 빠른 내년... 안 연구원은 신작 외에도 LAAA인베스트먼트가 새 대주주로 올라선 뒤 진행된 미투온 인수와 넥슨에서 다수의...**",
-   "reason": "카카오게임즈 실적 및 신작 관련 참고 기사",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
-   "id": "0bcaf57b6518",
-   "title": "[기업家] SK그룹 ㉕ㅣ 반도체 호황·에너지 실적 개선 속 조직 쇄신…글로벌 AI 경쟁력 강화",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=622054",
-   "press": "CBC뉴스",
-   "press_name": "CBC뉴스",
-   "reporter": "권오성",
-   "pub_date": "2026-11-02T10:48:00+09:00",
-   "date_label": "26.11.02",
-   "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 4,
-   "event": "2026년 10월 29일 SK㈜가 SK시그넷 지분 100%를 SK일렉링크에 매각하는 계약 체결",
-   "summary": "SK일렉링크는 글로벌 사모펀드 앵커에쿼티파트너스(앵커EP)가 지난해 SK네트웍스로부터 인수한 전기차 충전 플랫폼 기업이다. **이번 거래의 대금은 최대 2000억원으로, 거래가 마무리될 때 750억원이 우선 지급된다....**",
-   "reason": "사모펀드 앵커EP가 SK시그넷을 인수한 관련 내용 포함",
-   "tags": [],
-   "series": null,
-   "also": []
-  },
-  {
    "id": "d265ea09a01e",
    "title": "“투자할 땐 동반자, 회수할 땐 분쟁”…PEF 엑시트의 딜레마",
    "url": "https://www.etoday.co.kr/news/view/2642256",
@@ -68,7 +11,7 @@
    "pub_date": "2026-11-02T05:00:00+09:00",
    "date_label": "26.11.02",
    "section": "industry",
-   "subsection": "풋옵션",
+   "subsection": "주주간계약·투자 분쟁",
    "importance": 4,
    "event": "2026년 11월 2일, 사모펀드 운용사와 기업 간 투자금 회수 과정의 딜레마 보도",
    "summary": "사모펀드 운용사와 투자 유치 기업 간 주주 간 계약을 둘러싼 투자금 회수 분쟁이 반복되고 있다. MBK파트너스는 골프존카운티 매각을 위해 동반매도요구권을 행사하려 했으나 골프존홀딩스가 반발하며 법적 대응을 예고했다. **이처럼 소수지분 투자는 IPO 무산 시 풋옵션이나 드래그얼롱 행사를 놓고 기존 주주와 심각한 이해관계 충돌을 겪는다.** 과거 두산인프라코어차이나와 교보생명도 투자금 회수 과정에서 장기간 법적 분쟁을 겪은 바 있다.",
@@ -80,41 +23,23 @@
  ],
  "excluded": [
   {
-   "title": "[IB탈탈털기] MBK 고려아연 콜옵션의 이면…83만원 공개매수에 영풍 지분은 70만원 기준, 왜?",
-   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=511849",
-   "press": "뉴스워커",
-   "pub_date": "2026-11-02T15:50:00+09:00",
+   "title": "주인 바뀐 카카오게임즈 ‘야심만만’ … “내년 1000억 흑자 전환”",
+   "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61156",
+   "press": "디지털포스트(PC사랑 AI 에디션)",
+   "pub_date": "2026-11-02T11:00:00+09:00",
    "section": "ref",
-   "stage": "판정",
-   "reason": "고려아연 및 MBK파트너스 관련 기사로 대상 아님"
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "title": "[금주의쟁점] 카카오게임즈, 4일 3분기 실적발표",
-   "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=407741",
-   "press": "더게임스데일리",
-   "pub_date": "2026-11-02T11:20:00+09:00",
+   "title": "카카오게임즈, ‘도깨비의세계’ 흥행...내년 1분기 흑자전환 기대",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=284056",
+   "press": "파이낸셜포스트",
+   "pub_date": "2026-11-02T14:18:00+09:00",
    "section": "ref",
-   "stage": "판정",
-   "reason": "카카오게임즈 실적발표 프리뷰 및 타사 게임 소식"
-  },
-  {
-   "title": "NH투자 \"카카오게임즈 주식 '매수'로 상향, 내년 1분기 흑자전환 전망\"",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=450874",
-   "press": "비즈니스포스트",
-   "pub_date": "2026-11-02T10:24:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  },
-  {
-   "title": "카카오X 출범 전부터 날아든 '투자금 회수 청구서', 김도영 카카오모빌...",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=450939",
-   "press": "비즈니스포스트",
-   "pub_date": "2026-11-02T18:08:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "generated_at": "2026-12-31T14:38+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }

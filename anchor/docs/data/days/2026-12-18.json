@@ -1,228 +1,52 @@
 {
  "date": "2026-12-18",
- "items": [
+ "items": [],
+ "excluded": [
   {
-   "id": "5b2b3a3592bd",
    "title": "라인게임즈, ‘창세기전 키우기’ 글로벌 서비스 맡는다... “내년 1월 출시”",
    "url": "https://game.donga.com/125657/",
    "press": "동아일보",
-   "press_name": "동아일보",
-   "reporter": "",
    "pub_date": "2026-12-18T11:18:00+09:00",
-   "date_label": "26.12.18",
    "section": "ref",
-   "subsection": "라인게임즈",
-   "importance": 3,
-   "event": "2026년 12월 18일 라인게임즈, 뉴노멀소프트의 창세기전 키우기 글로벌 서비스 담당 발표",
-   "summary": "라인게임즈는 뉴노멀소프트가 개발한 모바일 방치형 RPG 창세기전 키우기 글로벌 버전을 내년 1월 선보인다고 밝혔다. **라인게임즈는 개발사와 협업을 통해 글로벌 서비스를 맡아 정식 서비스에 앞서 주요 지역에서 사전 예약을 실시한다.** 이번 글로벌 서비스를 통해 국내를 대표하는 게임 IP인 창세기전의 매력을 전달한다는 방침이다.",
-   "reason": "라인게임즈의 창세기전 키우기 글로벌 서비스",
-   "tags": [],
-   "series": null,
-   "also": [
-    {
-     "press": "지디넷코리아",
-     "url": "https://zdnet.co.kr/view/?no=20261218135610",
-     "title": "라인게임즈, ‘창세기전 키우기’ 글로벌 서비스…새해 1월 출시 목표"
-    },
-    {
-     "press": "게임포커스",
-     "url": "https://gamefocus.co.kr/detail.php?number=181417",
-     "title": "라인게임즈, '창세기전 키우기' 글로벌 서비스 맡는다... 2027년 1월 출시"
-    },
-    {
-     "press": "바이라인네트워크",
-     "url": "https://byline.network/?p=9004111222632610",
-     "title": "라인게임즈, ‘창세기전 키우기’ 글로벌 서비스 맡는다"
-    },
-    {
-     "press": "데일리한국",
-     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437112",
-     "title": "라인게임즈, '창세기전 키우기' 글로벌 서비스…다음달 출시"
-    },
-    {
-     "press": "더게임스데일리",
-     "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408653",
-     "title": "라인게임즈 '창세기전 키우기' 내년 1월 글로벌 서비스"
-    }
-   ]
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "765062c7bfe6",
    "title": "뉴노멀의 창세기전 키우기, 라인게임즈가 글로벌 서비스",
    "url": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785941",
    "press": "게임메카",
-   "press_name": "게임메카",
-   "reporter": "",
    "pub_date": "2026-12-18T11:35:00+09:00",
-   "date_label": "26.12.18",
    "section": "ref",
-   "subsection": "라인게임즈",
-   "importance": 3,
-   "event": "2026년 12월 18일 라인게임즈가 '창세기전 키우기' 글로벌 버전을 내년 1월 선보인다고 밝힘.",
-   "summary": "라인게임즈가 뉴노멀소프트가 개발한 모바일 방치형 RPG ‘창세기전 키우기’의 글로벌 버전을 내년 1월 선보인다. 이번 글로벌 출시는 미국과 일본, 대만을 포함한 전 세계 주요 지역에서 진행될 예정이다. **라인게임즈는 IP 보유사로서 글로벌 이용자들에게 안정적이고 책임감 있는 운영을 제공하고 국내 대표 IP의 가치를 널리 알릴 계획이다.** 창세기전 키우기는 지난 3월 국내 정식 출시된 바 있다.",
-   "reason": "라인게임즈의 글로벌 서비스 계획 보도",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "8206131ff00d",
    "title": "닥터애그, 자체 생산·유통 역량 결합해 버섯 수출 확대",
    "url": "https://www.dt.co.kr/article/12101255?ref=naver",
    "press": "디지털타임스",
-   "press_name": "디지털타임스",
-   "reporter": "",
    "pub_date": "2026-12-18T09:55:00+09:00",
-   "date_label": "26.12.18",
    "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 3,
-   "event": "2026년 12월 닥터애그의 버섯 수출 확대 및 앵커PE 인수 후 경영 정비 소식",
-   "summary": "스마트팜 농업회사법인 닥터애그가 탄탄한 자체 생산 및 유통 역량을 앞세워 국산 버섯의 해외 시장 진출을 가속화하고 있다. 닥터애그는 호주와 베트남, 캐나다 등 글로벌 시장을 확장해 연간 5,000톤 수출을 이루겠다는 구상이다. **스마트팜 농업회사법인 닥터애그는 앵커에쿼티파트너스의 인수 이후 기술 고도화와 자동화, 영업 및 유통 인프라 보강을 중심으로 경영 전반을 정비해왔다.** 앞으로도 신규 거래선 개척과 기존 공급량 확대를 병행해 해외 판로를 지속적으로 넓힐 계획이다.",
-   "reason": "앵커에쿼티파트너스 인수 언급 포함",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "ff81c39a150b",
    "title": "스마트팜 기업 닥터애그, 국산 버섯 해외 판로 확대…1년간 2,400톤 수출",
    "url": "https://www.donga.com/news/Economy/article/all/20261217/135220191/1",
    "press": "동아일보",
-   "press_name": "동아일보",
-   "reporter": "",
    "pub_date": "2026-12-18T10:01:00+09:00",
-   "date_label": "26.12.18",
    "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 3,
-   "event": "2026년 12월 18일, 스마트팜 기업 닥터애그가 국산 버섯 수출 확대 소식을 전하며 앵커PE 피인수 이후 변화를 전함",
-   "summary": "스마트팜 기업 닥터애그가 최근 1년간 국산 버섯 2,400톤을 수출하며 해외 판로를 넓히고 있다. 회사는 미국 FDA 팽이버섯 그린리스트 등재를 계기로 연간 수출 5,000톤을 목표로 하고 있다. **닥터애그는 앵커에쿼티파트너스에 인수된 이후 기술 고도화와 자동화, 영업 및 유통망 확충을 추진하고 있다.** 김진석 대표는 기술력과 유통 역량을 바탕으로 국산 버섯의 해외 판로를 더욱 키우겠다고 밝혔다.",
-   "reason": "앵커PE의 닥터애그 인수 및 후속 경영 개선 활동 언급",
-   "tags": [],
-   "series": null,
-   "also": []
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   },
   {
-   "id": "9ab545563982",
    "title": "닥터애그, 자체 생산과 지역 농가 협력 통해 해외 시장 공략 박차",
    "url": "https://www.etnews.com/20261217000461",
    "press": "전자신문",
-   "press_name": "전자신문",
-   "reporter": "",
-   "pub_date": "2026-12-18T10:01:00+09:00",
-   "date_label": "26.12.18",
-   "section": "anchor",
-   "subsection": "앵커PE",
-   "importance": 3,
-   "event": "스마트팜 기업 닥터애그가 해외 수출 판로 확대에 박차를 가함",
-   "summary": "**한편, 스마트팜 농업회사법인 닥터애그는 앵커에쿼티파트너스 인수 이후 기술 고도화와 자동화, 영업·유통 인프라 확충에 초점을 맞춰 사업 운영 전반을 정비하며 중장기 성장 기반을 마련하고 있다.**",
-   "reason": "앵커에쿼티파트너스 인수 이후 닥터애그 사업 운영 정비 언급",
-   "tags": [],
-   "series": null,
-   "also": []
-  }
- ],
- "excluded": [
-  {
-   "title": "라인게임즈, 2027년 PC & 콘솔 시장 본격 공략 나선다",
-   "url": "https://game.donga.com/125655/",
-   "press": "동아일보",
-   "pub_date": "2026-12-18T11:10:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 소개 기사로 제외"
-  },
-  {
-   "title": "닥터애그, 국산 버섯 해외 판로 확대…연간 5000톤 수출 목표",
-   "url": "https://www.hankyung.com/article/202612176670O",
-   "press": "한국경제",
    "pub_date": "2026-12-18T10:01:00+09:00",
    "section": "anchor",
-   "stage": "판정",
-   "reason": "닥터애그의 버섯 수출 확대 기사로 앵커PE 활동은 지나가는 언급임"
-  },
-  {
-   "title": "닥터애그, 스마트팜·유통 역량 앞세워 수출 시장 공략",
-   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333964",
-   "press": "농수축산신문",
-   "pub_date": "2026-12-18T10:00:00+09:00",
-   "section": "industry",
-   "stage": "판정",
-   "reason": "닥터애그의 수출 소식으로 모니터링 기준에 부합하지 않음"
-  },
-  {
-   "title": "흑태자와 시라노, 이제 세계 무대로! 라인게임즈 '창세기전 키우기' 글로벌 진출",
-   "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229251",
-   "press": "게임조선",
-   "pub_date": "2026-12-18T16:20:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "라인게임즈의 게임 글로벌 출시 소식으로 대상 아님"
-  },
-  {
-   "title": "라인게임즈, 뉴노멀소프트 '창세기전 키우기' 글로벌 서비스 맡는다",
-   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029303",
-   "press": "CNB뉴스",
-   "pub_date": "2026-12-18T16:30:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 퍼블리싱 관련 기사로 제외 기준에 해당함"
-  },
-  {
-   "title": "[비버롹스 26] 라인게임즈 '코드 엑시트' 인디 축제서 각광, 협동 SF 공포 존재감 뽐내",
-   "url": "https://www.techm.kr/news/articleView.html?idxno=158503",
-   "press": "테크M",
-   "pub_date": "2026-12-18T15:36:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 행사 소개 기사"
-  },
-  {
-   "title": "라인게임즈, 내년 1월 '창세기전 키우기' 글로벌 출시",
-   "url": "http://www.inews24.com/view/2039108",
-   "press": "아이뉴스24",
-   "pub_date": "2026-12-18T15:01:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 퍼블리싱 관련 단순 소식"
-  },
-  {
-   "title": "라인게임즈, 방치형 RPG ‘창세기전 키우기’ 글로벌 출시",
-   "url": "https://www.thebigdata.co.kr/view.php?ud=2026121815295920450a47484cf8_23",
-   "press": "빅데이터뉴스",
-   "pub_date": "2026-12-18T16:12:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 글로벌 출시 소식으로 제외"
-  },
-  {
-   "title": "라인게임즈 '창세기전 키우기', 내년 1월 글로벌 시장 진출",
-   "url": "https://www.cnbizm.com/news/articleView.html?idxno=325339",
-   "press": "문화경제 CNB저널",
-   "pub_date": "2026-12-18T16:34:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "게임 출시 및 사전예약 관련 기사"
-  },
-  {
-   "title": "[현장] 4인 협동 호러, 라인게임즈 '코드 엑시트' 혼자 즐겨도 색다른 재미",
-   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63329",
-   "press": "게임뷰",
-   "pub_date": "2026-12-18T15:44:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
-  },
-  {
-   "title": "라인게임즈, 창세기전 키우기 글로벌 버전 2027년 1월 출시 예정",
-   "url": "https://www.betanews.net/article/view/beta202612180107",
-   "press": "베타뉴스",
-   "pub_date": "2026-12-18T13:46:00+09:00",
-   "section": "ref",
-   "stage": "판정",
-   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+   "stage": "담당자",
+   "reason": "소송과 관련이 적거나 같은 내용"
   }
  ],
- "generated_at": "2026-12-31T14:42+09:00"
+ "generated_at": "2026-12-31T14:46+09:00"
 }
