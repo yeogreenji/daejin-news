@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "id": "7bf063b05efc",
+   "title": "[카카오게임즈 리스크] 최대주주 담보계약 확대… 개발 자회사 추가 매수 부담",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086370",
+   "press": "뉴스클레임",
+   "press_name": "뉴스클레임",
+   "reporter": "권혁철",
+   "pub_date": "2026-12-10T17:44:00+09:00",
+   "date_label": "26.12.10",
+   "section": "kakao",
+   "subsection": "kakao",
+   "importance": 5,
+   "event": "카카오게임즈 최대주주 엘트리플에이인베스트먼트 주식 담보계약 확대",
+   "summary": "부사장, 라인게임즈 부사장 등을 역임했다. **지난 6월 카카오게임즈 공동대표로 취임한 이후 중장기... 카카오게임즈는 미투온 기존 주주들의 구주 701만1390주와 제3자배정 유상증자로 발행한 신주 981만7118주를 확보했다....**",
+   "reason": "카카오게임즈 최대주주 담보계약 및 지배구조 관련 기사",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 라이엇 게임즈 및 브이파이브 게임즈 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63052",
+   "press": "게임뷰",
+   "pub_date": "2026-12-10T18:46:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "일반 게임 신작 및 업데이트 단신"
+  },
+  {
+   "title": "[G-MEGA 패치] 컴투스홀딩스 소울 스트라이크 겨울 미니게임 外",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601912903130",
+   "press": "메가경제",
+   "pub_date": "2026-12-10T17:34:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "게임업계 겨울 이벤트 및 업데이트 단신 모음"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

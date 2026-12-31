@@ -1,0 +1,16 @@
+{
+ "date": "2026-05-26",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[더벨]페트리코, 카카오게임즈 주가 약세에 LP 모집 막판 '변수'",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202605220755204060107337",
+   "press": "더벨",
+   "pub_date": "2026-05-26T07:58:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "카카오게임즈 주가 약세 및 LP 모집 관련 기사로 제외"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-04-20",
+ "items": [
+  {
+   "id": "8c09e867846a",
+   "title": "자본잠식 속 돌아온 재무통…배영진 소환한 라인게임즈",
+   "url": "https://www.dailian.co.kr/news/view/1635516/?sc=Naver",
+   "press": "데일리안",
+   "press_name": "데일리안",
+   "reporter": "이주은",
+   "pub_date": "2026-04-20T13:58:00+09:00",
+   "date_label": "26.04.20",
+   "section": "lungo",
+   "subsection": "lungo",
+   "importance": 5,
+   "event": "라인게임즈 배영진 공동대표 선임 및 재무 현황 공개",
+   "summary": "자본 위기에 처한 라인게임즈가 배영진 전 CSO를 신임 공동대표로 선임하며 재무 건전성 회복에 나섰다. **라인게임즈는 2025년 말 기준 자본총계가 마이너스 2139억 원으로 완전자본잠식 상태에 빠진 것으로 나타났다.** 모회사인 라인야후의 자회사 Z 인터미디어트 글로벌이 유상증자에 참여해 지분율을 83.83%로 늘렸다.",
+   "reason": "라인게임즈 완전자본잠식 및 라인야후 유동성 공급",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "배영진 신임대표, 라인게임즈 복귀…투자·재무 전문가 재배치",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589991350291",
+   "press": "메가경제",
+   "pub_date": "2026-04-20T14:26:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "라인게임즈 대표 선임 및 재무 현황 단독 보도"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

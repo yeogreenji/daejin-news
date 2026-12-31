@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-18",
+ "items": [],
+ "excluded": [
+  {
+   "title": "게임사 수장 2027년 대거 교체 \"관리의 시간 끝, 이제 게임으로 승부\"",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=761457",
+   "press": "ER 이코노믹리뷰",
+   "pub_date": "2026-12-18T11:02:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "게임사 전반의 리더십 교체 및 2027년 전망 기사로 제외"
+  },
+  {
+   "title": "[주간 게임주 동향] 숨 고르기 나선 대형주, ‘내실 다지기’로 승부수",
+   "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311537",
+   "press": "경향게임스",
+   "pub_date": "2026-12-18T11:34:00+09:00",
+   "section": "kakao",
+   "stage": "중복",
+   "reason": "같은 내용: 라인게임즈, 한배 탄 카카오게임즈서 270억원 투자받아"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

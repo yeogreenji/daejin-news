@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-03",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 드림에이지 및 웹젠 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=61968",
+   "press": "게임뷰",
+   "pub_date": "2026-11-03T18:16:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "일반 게임사 업데이트 및 단신 모음"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

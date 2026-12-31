@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "f1e6c4e09986",
+   "title": "카카오게임즈, 라인게임즈에 269억 투입···지배구조는 라인야후에",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=646005",
+   "press": "서울파이낸스",
+   "press_name": "서울파이낸스",
+   "reporter": "이도경",
+   "pub_date": "2026-12-16T16:32:00+09:00",
+   "date_label": "26.12.16",
+   "section": "kakao",
+   "subsection": "kakao",
+   "importance": 5,
+   "event": "2026년 12월 16일 카카오게임즈가 자본잠식 상태인 라인게임즈에 269억 원 규모의 제3자 배정 유상증자에 참여함",
+   "summary": "재무 상황이 악화하면서 라인게임즈는 유상증자를 통해 운영자금을 확보해 왔다. **지난 3월에는 주당 500원에 신주를 발행해 약 118억원을 조달했으며, 8월에도 같은 가격에 300억6000만원 규모의 유상증자를 추진했으나...**",
+   "reason": "카카오게임즈의 라인게임즈 유상증자 참여 및 지배구조 다룸",
+   "tags": [],
+   "series": null,
+   "also": []
+  },
+  {
+   "id": "4dcbc4173c0b",
+   "title": "이 기사는 2026년 12월 17일 07:00에 무료로 공개된 기사입니다.",
+   "url": "https://www.thebell.co.kr/front/newsview.asp?key=202612161502332160108830",
+   "press": "더벨",
+   "press_name": "더벨",
+   "reporter": "",
+   "pub_date": "2026-12-16T17:38:00+09:00",
+   "date_label": "26.12.16",
+   "section": "kakao",
+   "subsection": "kakao",
+   "importance": 5,
+   "event": "라인게임즈, 카카오게임즈 대상 제3자배정 유상증자 결의",
+   "summary": "라인게임즈가 카카오게임즈를 상대로 신주를 발행하기로 결정하면서 앵커PE와 라인야후 간 항소심 소송의 새로운 변수로 떠올랐다. **룽고는 기존 증자가 계약상 권리를 침해했다고 주장했다.**",
+   "reason": "라인게임즈 카카오게임즈 대상 증자와 소송 영향 분석",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "네이버제트·크림에만 2300억원... 네이버의 '밑 빠진' 계열사 돈 붓기",
+   "url": "https://www.meconomynews.com/news/articleView.html?idxno=204765",
+   "press": "시장경제신문",
+   "pub_date": "2026-12-16T21:22:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "네이버 계열사 재무 지원 및 네이버제트 관련 기사"
+  },
+  {
+   "title": "게임사들, 외부 개발사와 맞손…신작 라인업 확충",
+   "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945422",
+   "press": "스포츠한국",
+   "pub_date": "2026-12-16T15:10:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "게임사들의 퍼블리싱 계약 및 라인게임즈의 단순 유상증자 언급 기사"
+  },
+  {
+   "title": "김태환 카카오게임즈 대표, 자본잠식 ‘라인게임즈’에 왜 베팅하나",
+   "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261515",
+   "press": "인사이트코리아",
+   "pub_date": "2026-12-16T15:38:00+09:00",
+   "section": "kakao",
+   "stage": "중복",
+   "reason": "같은 내용: 라인게임즈, 한배 탄 카카오게임즈서 270억원 투자받아"
+  },
+  {
+   "title": "[디지털포스트 모닝픽] 아이폰 20 프로, 물리 유심 없애나... eSIM 전용 출시설",
+   "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61696",
+   "press": "디지털포스트(PC사랑 AI 에디션)",
+   "pub_date": "2026-12-16T11:18:00+09:00",
+   "section": "kakao",
+   "stage": "중복",
+   "reason": "같은 내용: 라인게임즈, 한배 탄 카카오게임즈서 270억원 투자받아"
+  },
+  {
+   "title": "[마켓H] 카카오게임즈, 라인게임즈에 269억 투자…주주 우려 확산",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895050",
+   "press": "한스경제",
+   "pub_date": "2026-12-16T16:58:00+09:00",
+   "section": "kakao",
+   "stage": "중복",
+   "reason": "같은 내용: 라인게임즈, 한배 탄 카카오게임즈서 270억원 투자받아"
+  },
+  {
+   "title": "카카오게임즈 주가 16% 급락 이유는? 라인게임즈 269억 투자에 주주 반발",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16302309",
+   "press": "톱스타뉴스",
+   "pub_date": "2026-12-16T17:24:00+09:00",
+   "section": "kakao",
+   "stage": "중복",
+   "reason": "같은 내용: 라인게임즈, 한배 탄 카카오게임즈서 270억원 투자받아"
+  },
+  {
+   "title": "“카카오게임즈 주가급락, 경영진 자본 배분정책 불신”",
+   "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38928",
+   "press": "중기이코노미",
+   "pub_date": "2026-12-16T14:36:00+09:00",
+   "section": "kakao",
+   "stage": "중복",
+   "reason": "같은 내용: 라인게임즈, 한배 탄 카카오게임즈서 270억원 투자받아"
+  },
+  {
+   "title": "방치형으로 돌아온 ‘드래곤 플라이트’…카카오게임즈 손잡았다",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894289",
+   "press": "한스경제",
+   "pub_date": "2026-12-16T07:30:00+09:00",
+   "section": "kakao",
+   "stage": "중복",
+   "reason": "같은 내용: 라인게임즈, 한배 탄 카카오게임즈서 270억원 투자받아"
+  },
+  {
+   "title": "[게임스토커] ‘경영권 변경 기대’ 위메이드맥스↑, ‘주가 조정’ 카카오게임즈↓",
+   "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311463",
+   "press": "경향게임스",
+   "pub_date": "2026-12-16T16:22:00+09:00",
+   "section": "kakao",
+   "stage": "중복",
+   "reason": "같은 내용: 라인게임즈, 한배 탄 카카오게임즈서 270억원 투자받아"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

@@ -1,0 +1,16 @@
+{
+ "date": "2026-10-02",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 웹젠 및 위메이드커넥트 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=61171",
+   "press": "게임뷰",
+   "pub_date": "2026-10-02T18:14:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "일반 게임 신작 및 업데이트 단신"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

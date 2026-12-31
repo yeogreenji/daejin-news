@@ -1,0 +1,55 @@
+{
+ "date": "2026-04-02",
+ "items": [
+  {
+   "id": "a99bd5d04bc3",
+   "title": "라인게임즈 ‘물타기’ 거부한 FI들... 카겜 인수에도 엑시트 기회 못찾을 듯",
+   "url": "https://biz.chosun.com/stock/market_trend/2026/04/02/ODU3QP3R2JGABBWUCYMYUBOV2E/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "press": "조선비즈",
+   "press_name": "조선비즈",
+   "reporter": "",
+   "pub_date": "2026-04-02T06:01:00+09:00",
+   "date_label": "26.04.02",
+   "section": "lungo",
+   "subsection": "lungo",
+   "importance": 5,
+   "event": "2026년 4월 2일 앵커PE 등 라인게임즈 FI 유상증자 불참 및 지분 희석",
+   "summary": "앵커에쿼티파트너스 등 라인게임즈 재무적 투자자들의 지분율이 대폭 하락했다. **라인게임즈가 단행한 대규모 주주 배정 유상증자를 FI들이 외면하면서 앵커PE 등의 지분율이 급감했다.** 앵커PE는 라인야후를 상대로 투자금 반환 소송을 진행 중이며 1심에선 패소했다.",
+   "reason": "앵커PE 등 FI의 라인게임즈 지분 대거 희석",
+   "tags": [],
+   "series": null,
+   "also": []
+  },
+  {
+   "id": "67123059ae13",
+   "title": "‘절치부심’ 라인게임즈, 신작 드라이브와 中 진출로 재도약 노려",
+   "url": "http://www.inews24.com/view/1956124",
+   "press": "아이뉴스24",
+   "press_name": "아이뉴스24",
+   "reporter": "",
+   "pub_date": "2026-04-02T09:03:00+09:00",
+   "date_label": "26.04.02",
+   "section": "lungo",
+   "subsection": "lungo",
+   "importance": 4,
+   "event": "2026년 4월 라인게임즈 신작 출시 및 라인야후 지분율 공시",
+   "summary": "만성 적자에 시달리던 라인게임즈가 신작 드라이브와 중국 진출을 통해 재도약을 노린다. **라인야후가 최근 카카오게임즈의 경영권을 인수하기로 하면서 같은 정점을 두게 된 라인게임즈와 카카오게임즈의 관계 설정이 업계의 관심사로 부상했다.** 공시에 따르면 라인야후는 유상증자를 통해 라인게임즈의 지분율을 35.6%에서 83.8%로 늘렸다.",
+   "reason": "라인야후의 카카오게임즈 인수와 라인게임즈 관계 조명",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[더벨]라인야후, 라인게임즈 지배력 '35%→83%'",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202603311537537800101442",
+   "press": "더벨",
+   "pub_date": "2026-04-02T07:02:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "지분 변화 언급이나 본문 내용이 지나치게 짧음"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

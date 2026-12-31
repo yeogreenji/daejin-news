@@ -1,0 +1,16 @@
+{
+ "date": "2026-10-06",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 카카오게임즈 및 크래프톤 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=61238",
+   "press": "게임뷰",
+   "pub_date": "2026-10-06T18:46:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "게임 사전예약 및 업데이트 단신"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

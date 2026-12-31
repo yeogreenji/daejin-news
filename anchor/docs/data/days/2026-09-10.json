@@ -1,0 +1,52 @@
+{
+ "date": "2026-09-10",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 스마일게이트 및 시프트업 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=60709",
+   "press": "게임뷰",
+   "pub_date": "2026-09-10T18:34:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "신작 게임 출시와 테스트 일정을 나열한 단신 기사"
+  },
+  {
+   "title": "룽고-라인야후, 경업금지 조항 해석 놓고 법정 공방 재점화",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56RW52anZKMjB6dWU5RVFJSWlweUF0dlA2OFlMa01DU2ZWUDNwd0Z4S2hDblpuekJxLVM4MEtBb1lfbWh0MmU5MmdTeGFielYtQ3RUMnBYQlVFaklxc2hXN3ZGNVducm1hQUJXTzFqRGpFalU?oc=5",
+   "press": "Google 뉴스",
+   "pub_date": "2026-09-10T16:00:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "본문 내용이 없어 요약 및 분석 불가."
+  },
+  {
+   "title": "‘경업금지 조항’이 뭐길래… 룽고-라인야후 수천억대 법정 공방",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=300665",
+   "press": "뉴스퀘스트",
+   "pub_date": "2026-09-10T11:16:00+09:00",
+   "section": "lungo",
+   "stage": "중복",
+   "reason": "같은 내용: ‘2000억대 주식대금’ 소송전 2R…룽고 “중대 위반 없어도 풋옵션 행사 가능”[시그널]"
+  },
+  {
+   "title": "룽고-라인야후, 2235억 주식매매대금 소송 항소심 재개",
+   "url": "https://sports.khan.co.kr/article/202609100142003?pt=nv",
+   "press": "스포츠경향",
+   "pub_date": "2026-09-10T01:43:00+09:00",
+   "section": "lungo",
+   "stage": "중복",
+   "reason": "같은 내용: ‘2000억대 주식대금’ 소송전 2R…룽고 “중대 위반 없어도 풋옵션 행사 가능”[시그널]"
+  },
+  {
+   "title": "룽고·라인야후, 경업금지 조항 위반 놓고 항소심 공방",
+   "url": "https://www.mydaily.co.kr/page/view/2026091009562566108",
+   "press": "마이데일리",
+   "pub_date": "2026-09-10T10:44:00+09:00",
+   "section": "lungo",
+   "stage": "중복",
+   "reason": "같은 내용: ‘2000억대 주식대금’ 소송전 2R…룽고 “중대 위반 없어도 풋옵션 행사 가능”[시그널]"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

@@ -1,0 +1,25 @@
+{
+ "date": "2026-07-22",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 컴투스홀딩스 및 메이저나인 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=59485",
+   "press": "게임뷰",
+   "pub_date": "2026-07-22T18:38:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "일반 게임 신작 및 업데이트 단신"
+  },
+  {
+   "title": "[#게임스테이션] '히트2'-'아레스'-'아이온'-'리니지 클래'-'리니지2' 업뎃·'유나이트 서울' 성료·​​​​​​​'FC 모바일' 대표 선발전·'어비스디아' OCI로 이전",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=847862",
+   "press": "뉴스웍스",
+   "pub_date": "2026-07-22T14:00:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "게임 업데이트 및 행사 모음 기사로 무관함"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

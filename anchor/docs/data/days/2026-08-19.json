@@ -1,0 +1,38 @@
+{
+ "date": "2026-08-19",
+ "items": [
+  {
+   "id": "c964cb047f5c",
+   "title": "‘경영난’ 라인게임즈 올해만 두 번째 유상증자, ‘저가 증자’ 반복에 9월...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=445115",
+   "press": "비즈니스포스트",
+   "press_name": "비즈니스포스트",
+   "reporter": "",
+   "pub_date": "2026-08-19T17:24:00+09:00",
+   "date_label": "26.08.19",
+   "section": "lungo",
+   "subsection": "lungo",
+   "importance": 5,
+   "event": "2026-08-19 라인게임즈 유상증자 및 룽고엔터테인먼트 투자금 비교",
+   "summary": "**이는 과거 2대 주주였던 룽고엔터테인먼트가 2018년 당시 1250억 원을 투자할 때 책정됐던 가격과 비교하면 크게 낮은 수준이다.** 룽고엔터테인먼트는 사모펀드 앵커에쿼티파트너스가 설립한 특수목적법인이다.",
+   "reason": "라인게임즈 유상증자와 룽고엔터테인먼트 언급",
+   "tags": [
+    "본문 미확보"
+   ],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[8월20일자] 비즈니스포스트 아침의 주요기사",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=445133",
+   "press": "비즈니스포스트",
+   "pub_date": "2026-08-19T20:44:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "주요기사 모음 단신"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

@@ -1,0 +1,16 @@
+{
+ "date": "2026-07-23",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 라인게임즈 및 호요버스 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=59505",
+   "press": "게임뷰",
+   "pub_date": "2026-07-23T18:22:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "게임 신작 및 행사 참가 단신으로 앵커PE 및 관련사 무관"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

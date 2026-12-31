@@ -1,0 +1,36 @@
+{
+ "date": "2026-07-28",
+ "items": [
+  {
+   "id": "8552b475f82a",
+   "title": "[마켓인]달라지는 M&A 구조…함께 사고 역할 나눈다",
+   "url": "https://www.edaily.co.kr/news/newspath.asp?newsid=05802326645519112",
+   "press": "이데일리",
+   "press_name": "이데일리",
+   "reporter": "박소영",
+   "pub_date": "2026-07-28T19:37:00+09:00",
+   "date_label": "26.07.28",
+   "section": "kakao",
+   "subsection": "kakao",
+   "importance": 4,
+   "event": "2026년 7월 28일 FI와 SI가 역할 나누는 M&A 구조 변화 보도",
+   "summary": "최근 인수합병 시장에서 재무적 투자자와 전략적 투자자가 함께 거래에 참여해 역할을 나누는 구조가 늘고 있다. **지난달 클로징된 카카오게임즈 딜도 라인야후 계열이 최대주주에 오르는 유사한 성격을 띠었다.** 이번 거래로 라인게임즈 출신 핵심 인사들이 카카오게임즈 경영진으로 합류해 엑시트 환경 변화에 대응하고 있다.",
+   "reason": "라인야후 계열의 카카오게임즈 인수와 FI·SI 협력 구조",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 카카오게임즈 및 판스튜디오 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=59608",
+   "press": "게임뷰",
+   "pub_date": "2026-07-28T18:14:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "게임 신작 및 업데이트 소식"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

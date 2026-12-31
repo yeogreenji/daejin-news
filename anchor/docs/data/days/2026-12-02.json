@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-02",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 스마일게이트 및 몬스터 헌터 나우 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62763",
+   "press": "게임뷰",
+   "pub_date": "2026-12-02T18:02:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "일반 게임 신작 및 업데이트 단신"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

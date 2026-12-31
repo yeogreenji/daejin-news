@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-05",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 호요버스 및 넥스쳐 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62034",
+   "press": "게임뷰",
+   "pub_date": "2026-11-05T18:08:00+09:00",
+   "section": "lungo",
+   "stage": "판정",
+   "reason": "게임 출시 및 업데이트 관련 일반 게임 뉴스"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

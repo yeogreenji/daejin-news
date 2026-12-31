@@ -1,0 +1,52 @@
+{
+ "date": "2026-11-18",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[카카오게임즈 인사 전망] 김태환·이시우 체제 첫 연말… 본사·자회사 후속 인선 주목",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3083203",
+   "press": "뉴스클레임",
+   "pub_date": "2026-11-18T13:56:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "카카오게임즈 임원진 인선 전망 기사로 제외"
+  },
+  {
+   "title": "앵커EP-라인야후 2235억 소송 항소심 2차 변론 열려",
+   "url": "https://view.asiae.co.kr/article/2026111810282748940",
+   "press": "아시아경제",
+   "pub_date": "2026-11-18T10:28:00+09:00",
+   "section": "lungo",
+   "stage": "중복",
+   "reason": "같은 내용: ‘2000억대 주식대금’ 소송전 2R…룽고 “중대 위반 없어도 풋옵션 행사 가능”[시그널]"
+  },
+  {
+   "title": "룽고·라인야후, 2235억 소송 항소심 공방…‘코어게임 결정권’ 쟁점",
+   "url": "https://www.etoday.co.kr/news/view/2649622",
+   "press": "이투데이",
+   "pub_date": "2026-11-18T09:34:00+09:00",
+   "section": "lungo",
+   "stage": "중복",
+   "reason": "같은 내용: ‘2000억대 주식대금’ 소송전 2R…룽고 “중대 위반 없어도 풋옵션 행사 가능”[시그널]"
+  },
+  {
+   "title": "룽고∙라인야후 측 2235억 소송, 항소심서 ‘코어게임 판단권’ 공방",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=191089",
+   "press": "한국면세뉴스",
+   "pub_date": "2026-11-18T13:14:00+09:00",
+   "section": "lungo",
+   "stage": "중복",
+   "reason": "같은 내용: ‘2000억대 주식대금’ 소송전 2R…룽고 “중대 위반 없어도 풋옵션 행사 가능”[시그널]"
+  },
+  {
+   "title": "룽고엔터 vs 라인야후, 2235억 소송 항소심서 ‘배타적 결정권’ 공방",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=884514",
+   "press": "한스경제",
+   "pub_date": "2026-11-18T16:14:00+09:00",
+   "section": "lungo",
+   "stage": "중복",
+   "reason": "같은 내용: ‘2000억대 주식대금’ 소송전 2R…룽고 “중대 위반 없어도 풋옵션 행사 가능”[시그널]"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

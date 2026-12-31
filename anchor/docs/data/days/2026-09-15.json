@@ -1,0 +1,66 @@
+{
+ "date": "2026-09-15",
+ "items": [
+  {
+   "id": "f5dc1fd2e189",
+   "title": "라인게임즈, 300억원 규모 유상증자 철회…“라인야후-룽고 소송과는 무관”",
+   "url": "https://www.newsis.com/view/NISX20260915_0003790867",
+   "press": "뉴시스",
+   "press_name": "뉴시스",
+   "reporter": "이주영",
+   "pub_date": "2026-09-15T18:02:00+09:00",
+   "date_label": "26.09.15",
+   "section": "lungo",
+   "subsection": "lungo",
+   "importance": 5,
+   "event": "2026년 9월 15일, 라인게임즈가 300억 원 규모의 유상증자 계획을 철회하고 라인야후-룽고 소송과는 무관하다고 밝혔다.",
+   "summary": "라인게임즈는 약 300억 원 규모의 주주배정 유상증자 계획을 철회하며 내외부 시장 상황을 고려한 결정으로 현재 진행 중인 라인야후와 룽고엔터테인먼트 간 소송과는 무관하다고 선을 그었다. 라인게임즈는 당초 오는 18일 구주주 청약과 납입을 진행할 예정이었으나 이를 사흘 앞두고 계획을 전면 철회했다. **라인게임즈 관계자는 이번 유상증자 철회가 라인야후와 룽고 간 소송과 전혀 무관하다고 밝혔다.**",
+   "reason": "라인게임즈 유상증자 철회 및 룽고 소송 관련 입장",
+   "tags": [],
+   "series": null,
+   "also": [
+    {
+     "press": "전자신문",
+     "url": "https://www.etnews.com/20260915000452",
+     "title": "라인게임즈, 300억원 유상증자 철회... “라인야후·룽고 소송과 무관”"
+    },
+    {
+     "press": "Google 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DX0tabEpYNXUzT2w4bTNNYWo5SGhKRy1tWFVsUTF2TlNDQzNPbXJGMkxpTzlnQ1dKTTBRWlpsamZybXBMV2t4VHR1Wjhadw?oc=5",
+     "title": "라인게임즈, 300억원 유상증자 철회... “라인야후·룽고 소송과 무관”"
+    }
+   ]
+  },
+  {
+   "id": "75fa692ce8c2",
+   "title": "라인게임즈, 주주배정 유상증자 철회…“시장 상황 종합 고려”",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=700817",
+   "press": "디지털투데이",
+   "press_name": "디지털투데이",
+   "reporter": "이호정",
+   "pub_date": "2026-09-15T17:58:00+09:00",
+   "date_label": "26.09.15",
+   "section": "lungo",
+   "subsection": "lungo",
+   "importance": 4,
+   "event": "2026-09-15 라인게임즈, 주주배정 유상증자 철회",
+   "summary": "라인게임즈가 추진하던 주주배정 방식의 유상증자 결정을 철회했다. 회사는 내외부 시장 상황을 종합적으로 검토한 결과라고 설명하며 라인야후와 룽고엔터테인먼트 간 소송과는 무관하다고 선을 그었다. **라인게임즈는 유상증자 철회 이후에도 기존 타이틀 운영과 신작 준비에 집중한다는 방침이다.** 회사는 어려운 상황 속에서도 주력 타이틀 성과 극대화와 신작 준비에 차질이 없도록 최선을 다할 것이라고 밝혔다.",
+   "reason": "라인게임즈 유상증자 철회 및 소송 무관 입장",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "'딜 메이커' 대표 앉힌 카카오게임즈, 소셜카지노 미투온 인수",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4435038",
+   "press": "연합인포맥스",
+   "pub_date": "2026-09-15T20:32:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "카카오게임즈의 미투온 인수 기사로 무관함"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}

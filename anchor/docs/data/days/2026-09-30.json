@@ -1,0 +1,54 @@
+{
+ "date": "2026-09-30",
+ "items": [
+  {
+   "id": "95df4683b57d",
+   "title": "메타보라 두바이, 루디코바 홀딩스 품으로...게임사 연합체로 웹3 생태계 확장",
+   "url": "https://www.techm.kr/news/articleView.html?idxno=155735",
+   "press": "테크M",
+   "press_name": "테크M",
+   "reporter": "조성준",
+   "pub_date": "2026-09-30T16:38:00+09:00",
+   "date_label": "26.09.30",
+   "section": "kakao",
+   "subsection": "kakao",
+   "importance": 4,
+   "event": "카카오게임즈, 메타보라 두바이를 루디코바 홀딩스에 매각 및 카카오·라인게임즈 참여",
+   "summary": "**루디코바 홀딩스에는 카카오게임즈와 라인게임즈를 비롯해 4~6개 기업들이 멤버로 참여할 예정이다.** 보라는 생태계와 시너지를 낼 수 있는 게임·콘텐츠 기업으로 참여 범위를 확대할 방침이다. 이번 주주 변경의 핵심은...",
+   "reason": "카카오게임즈와 라인게임즈가 참여하는 메타보라 두바이 지배구조 개편",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "메타보라게임즈, '루디코바' 품으로…카카오게임즈·라인게임즈 참여 예정",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=704009",
+   "press": "디지털투데이",
+   "pub_date": "2026-09-30T17:06:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "보라 생태계 운영권 변경 기사로 앵커PE 및 관련 분쟁과 무관"
+  },
+  {
+   "title": "카겜 메타보라, 웹3 사업부 루디코바에 매각… 라인게임즈 등과 연합전선",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=2023092171152",
+   "press": "IT조선",
+   "pub_date": "2026-09-30T17:14:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "카카오게임즈 메타보라 지배구조 개편 및 단신 언급"
+  },
+  {
+   "title": "카겜 메타보라 웹3 사업부, 루디코바에 매각…\"공동 협의체 방식 도입\"",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026093017450905390",
+   "press": "뉴스웨이",
+   "pub_date": "2026-09-30T17:48:00+09:00",
+   "section": "kakao",
+   "stage": "판정",
+   "reason": "메타보라게임즈 매각 및 웹3 사업부 관련 내용으로 앵커와 무관"
+  }
+ ],
+ "generated_at": "2026-12-31T12:57+09:00"
+}
