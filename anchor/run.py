@@ -334,7 +334,7 @@ def save_day(data: dict) -> None:
 def update_index(cfg: dict) -> None:
     files = sorted((p for p in DAYS.glob("*.json") if re.fullmatch(r"\d{4}-\d\d-\d\d", p.stem)), reverse=True)
     recent = (now_kst() - timedelta(days=14)).strftime("%Y-%m-%d")     # 기사 없는 옛날 날짜는 목록에서 뺀다
-    files = [p for p in files if p.stem >= recent or read_json(p, {}).get("items")]
+    files = [p for p in files if read_json(p, {}).get("items") or (p.stem >= recent and read_json(p, {}).get("window"))]
     write_json(DATA / "index.json", {"dates": [p.stem for p in files], "counts": {p.stem: len(read_json(p, {}).get("items", [])) for p in files},
                                      "updated": now_kst().isoformat(timespec="minutes"), "sections": SECTIONS, "keywords": cfg["keywords"]})
 
