@@ -176,7 +176,8 @@ def collect(cfg: dict, since: datetime, until: datetime, backfill: bool) -> list
     items = list(found.values())
     if backfill:   # 기간이 길면 양이 많아, 검색 요약문에 회사 이름이 보이는 기사만 본문을 읽는다
         items = [it for it in items if re.search(FUND.pattern + "|" + LINEGAMES.pattern, it["title"] + " " + it.get("description", ""), re.I)
-                 or PEER.search(it["title"] + " " + it.get("description", "")) or ((LY.search(it["title"]) or KAKAO.search(it["title"])) and EVENT.search(it["title"]))]
+                 or (PEER.search(it["title"] + " " + it.get("description", "")) and PEER_CASE.search(it["title"] + " " + it.get("description", ""))
+                     and not NOT_MUST.search(it["title"])) or ((LY.search(it["title"]) or KAKAO.search(it["title"])) and EVENT.search(it["title"]))]
     for it in items:
         it["id"] = url_id(it["url"])
     return items
@@ -404,35 +405,15 @@ def update_index(cfg: dict) -> None:
                                      "updated": now_kst().isoformat(timespec="minutes"), "sections": SECTIONS, "keywords": cfg["keywords"]})
 
 
-def main(argv=None) -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--since", help="YYYY-MM-DD부터 지난 기사 채우기")
-    a = ap.parse_args(argv)
-    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S")
-    cfg, state, now = settings(), read_json(STATE, {"seen": {}}), now_kst()
-    h, m = map(int, cfg["cutoff_time"].split(":"))
-    if a.since:
-        since, until = datetime.fromisoformat(a.since).replace(tzinfo=KST), now
-    else:
-        until = now.replace(hour=h, minute=m, second=0, microsecond=0)
-        if until > now:
-            until -= timedelta(days=1)
-        last = state.get("last_window_end")
-        if last and datetime.fromisoformat(last) >= until:
-            log.info("오늘 분은 이미 처리됨 — 건너뜀")
-            return
-        since = datetime.fromisoformat(last) if last else until - timedelta(days=1)
-    day = until.strftime("%Y-%m-%d")
-    log.info("수집 범위 %s ~ %s", since, until)
-
+def process(cfg: dict, state: dict, items: list[dict], since: datetime, until: datetime, day: str, backfill: bool) -> None:
+    now = now_kst()
     files = sorted(DAYS.glob("????-??-??.json"))
     published = [r for p in files for r in read_json(p, {}).get("items", [])]
     known = {r["url"] for r in published} | {x["url"] for r in published for x in r.get("also", [])}
     known |= {e["url"] for p in files for e in read_json(p, {}).get("excluded", []) if e.get("stage") == "담당자"}
-    items = collect(cfg, since - timedelta(hours=0 if a.since else cfg["lookback_hours"]), until, bool(a.since))
     n_all = len(items)
-    items = [it for it in items if it["url"] not in known and (a.since or it["url"] not in state["seen"])]
-    with ThreadPoolExecutor(max_workers=8) as pool:
+    items = [it for it in items if it["url"] not in known and (backfill or it["url"] not in state["seen"])]
+    with ThreadPoolExecutor(max_workers=16) as pool:
         list(pool.map(fetch, items))
     for it in items:
         it["press_name"] = press_name(it)
@@ -461,15 +442,15 @@ def main(argv=None) -> None:
     log.info("게재 %d건, 중복 %d건, 제외 %d건, 판정 실패 %d건", len(records), len(dups), len(excluded) - len(dups), len(failed))
 
     def slot(x: dict) -> str:
-        return x["pub_date"][:10] if a.since else day
+        return x["pub_date"][:10] if backfill else day
 
-    touched = {slot(x) for x in records + excluded} | (set() if a.since else {day})
+    touched = {slot(x) for x in records + excluded} | (set() if backfill else {day})
     for d in sorted(touched):
         data = day_file(d)
         data["items"] += [r for r in records if slot(r) == d]
         have = {e["url"] for e in data["excluded"]}
         data["excluded"] += [e for e in excluded if slot(e) == d and e["url"] not in have]
-        if not a.since:
+        if not backfill:
             data["window"] = {"from": since.isoformat(timespec="minutes"), "to": until.isoformat(timespec="minutes")}
             data["stats"] = {"collected": n_all, "new": len(items), "candidates": len(cands), "ai": dict(llm.STATS)}
         save_day(data)
@@ -487,11 +468,48 @@ def main(argv=None) -> None:
     keep_from = (now - timedelta(days=cfg["seen_retention_days"])).strftime("%Y-%m-%d")
     state["seen"] = {u: d for u, d in state["seen"].items() if d >= keep_from}
     state["last_run"] = now.isoformat(timespec="seconds")
-    if not a.since:
+    if not backfill:
         state["last_window_end"] = until.isoformat(timespec="minutes")
     write_json(STATE, state)
     update_index(cfg)
 
+
+
+def main(argv=None) -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--since", help="YYYY-MM-DD부터 지난 기사 채우기")
+    a = ap.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S")
+    cfg, state, now = settings(), read_json(STATE, {"seen": {}}), now_kst()
+    h, m = map(int, cfg["cutoff_time"].split(":"))
+    if a.since:
+        since, until = datetime.fromisoformat(a.since).replace(tzinfo=KST), now
+    else:
+        until = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        if until > now:
+            until -= timedelta(days=1)
+        last = state.get("last_window_end")
+        if last and datetime.fromisoformat(last) >= until:
+            log.info("오늘 분은 이미 처리됨 — 건너뜀")
+            return
+        since = datetime.fromisoformat(last) if last else until - timedelta(days=1)
+    day = until.strftime("%Y-%m-%d")
+    log.info("수집 범위 %s ~ %s", since, until)
+
+    items = collect(cfg, since - timedelta(hours=0 if a.since else cfg["lookback_hours"]), until, bool(a.since))
+    if not a.since:
+        process(cfg, state, items, since, until, day, False)
+        return
+    # 지난 기사 채우기: 2주씩 나눠 처리하고 그때마다 저장한다(중간에 멈춰도 앞부분은 남음)
+    items.sort(key=lambda it: it["pub_date"])
+    start = since
+    while start < until:
+        end = start + timedelta(days=14)
+        part = [it for it in items if start.isoformat() <= it["pub_date"] < end.isoformat()]
+        log.info("── %s부터 2주: 후보 %d건", start.strftime("%m-%d"), len(part))
+        if part:
+            process(cfg, state, part, start, min(end, until), day, True)
+        start = end
 
 if __name__ == "__main__":
     main()
