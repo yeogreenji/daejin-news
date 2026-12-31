@@ -1,0 +1,34 @@
+{
+ "date": "2026-11-21",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[현장] 라인게임즈 'QUIET' 최병량 PD \"게임의 성공, 만드는 사람들이 행복해야 의미 있다\"",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62479",
+   "press": "게임뷰",
+   "pub_date": "2026-11-21T21:02:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "라인게임즈 개발자 인터뷰 및 신작 소개 내용"
+  },
+  {
+   "title": "[현장] 라인게임즈 '엠버 앤 블레이드' 김주복 PD, \"이용자 피드백에 게임의 근본까지 바꿨다\"",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62483",
+   "press": "게임뷰",
+   "pub_date": "2026-11-21T22:40:00+09:00",
+   "section": "industry",
+   "stage": "판정",
+   "reason": "게임 개발 인터뷰 및 업데이트 관련 기사로 제외"
+  },
+  {
+   "title": "[현장] 라인게임즈 '코드 엑시트', 지스타서 '데모 2.0' 선보여",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62481",
+   "press": "게임뷰",
+   "pub_date": "2026-11-21T21:34:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "라인게임즈 단순 게임 데모 전시 기사"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}

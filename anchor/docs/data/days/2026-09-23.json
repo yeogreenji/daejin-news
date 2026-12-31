@@ -1,0 +1,64 @@
+{
+ "date": "2026-09-23",
+ "items": [
+  {
+   "id": "79e8b44ce427",
+   "title": "정리에서 확장으로…카카오게임즈, 미투온 인수로 M&A 재가동",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=702453",
+   "press": "디지털투데이",
+   "press_name": "디지털투데이",
+   "reporter": "이호정",
+   "pub_date": "2026-09-23T07:30:00+09:00",
+   "date_label": "26.09.23",
+   "section": "ref",
+   "subsection": "카카오게임즈",
+   "importance": 3,
+   "event": "2026년 9월 카카오게임즈 미투온 인수 결정",
+   "summary": "**23일 업계에 따르면 카카오게임즈는 지난 15일 약 980억원을 투입해 미투온 지분 39.56%를 확보하기로 결정했다.** 거래가 마무리되면 미투온 최대주주에 올라 경영권을 확보한다. 인수는 기존 주주 지분을 사들이는 구주...",
+   "reason": "카카오게임즈의 미투온 인수 등 M&A 전략 보도",
+   "tags": [],
+   "series": null,
+   "also": []
+  },
+  {
+   "id": "89c4df337ad3",
+   "title": "카카오, 카카오모빌리티 美 ADR 상장 제동...인적분할 앞두고 주주가치 방어 나서나",
+   "url": "https://www.techm.kr/news/articleView.html?idxno=155525",
+   "press": "테크M",
+   "press_name": "테크M",
+   "reporter": "배수현",
+   "pub_date": "2026-09-23T12:50:00+09:00",
+   "date_label": "26.09.23",
+   "section": "anchor",
+   "subsection": "앵커PE",
+   "importance": 3,
+   "event": "카카오, 카카오모빌리티 미국 ADR 상장 반대 결정",
+   "summary": "**실제로 GIC와 앵커에쿼티파트너스(앵커PE)는 카카오엔터테인먼트 지분을 담보로 자금을 재조달하는 등 투자금 회수 시점 장기화에 대응하기도 했다.** 이처럼 카카오모빌리티와 카카오엔터테인먼트 모두 외부 투자자들의...",
+   "reason": "카카오엔터테인먼트 투자 및 앵커PE 지분 담보 자금 조달 언급 포함",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "방산 수출 훈풍·자금 유입…부품사 실적 양극화",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=743963",
+   "press": "폴리뉴스 Polinews",
+   "pub_date": "2026-09-23T21:46:00+09:00",
+   "section": "industry",
+   "stage": "판정",
+   "reason": "방산 부품사 M&A 및 실적 관련 기사로 제외"
+  },
+  {
+   "title": "[카겜 턴어라운드] 미투온 인수 '980억 베팅'… 7분기 연속 적자속 실익...",
+   "url": "https://news.dealsitetv.com/articles/176238",
+   "press": "",
+   "pub_date": "2026-09-23T08:02:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}

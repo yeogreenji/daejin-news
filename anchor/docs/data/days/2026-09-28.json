@@ -1,0 +1,55 @@
+{
+ "date": "2026-09-28",
+ "items": [
+  {
+   "id": "94099dedbf27",
+   "title": "[단독] 카카오게임즈, 메타보라 웹3 게임 사업 매각 추진…협상 ‘막바지’",
+   "url": "http://www.inews24.com/view/2009478",
+   "press": "아이뉴스24",
+   "press_name": "아이뉴스24",
+   "reporter": "",
+   "pub_date": "2026-09-28T14:01:00+09:00",
+   "date_label": "26.09.28",
+   "section": "ref",
+   "subsection": "카카오게임즈",
+   "importance": 3,
+   "event": "카카오게임즈, 메타보라 웹3 게임 사업 매각 추진 (2026-09-28)",
+   "summary": "메타보라는 ‘카카오프렌즈’ IP 기반 게임을 선보이던 프렌즈게임즈를 전신으로 하는 게임사다. **이 회사는 2021년 블록체인 콘텐츠 플랫폼 ‘보라’ 운영사인 웨이투빗을 인수합병하며 웹3 게임 생태계 구축에 나섰으나...**",
+   "reason": "카카오게임즈 자회사 사업 매각 추진",
+   "tags": [],
+   "series": null,
+   "also": []
+  },
+  {
+   "id": "2003b3ca90de",
+   "title": "[Game & Now] ‘도깨비의세계’ 캐릭터명 선점 흥행…라인게임즈 신작 공개 검증",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1725897",
+   "press": "EBN",
+   "press_name": "EBN",
+   "reporter": "김채린",
+   "pub_date": "2026-09-28T17:12:00+09:00",
+   "date_label": "26.09.28",
+   "section": "ref",
+   "subsection": "라인게임즈",
+   "importance": 3,
+   "event": "2026년 9월, 카카오게임즈 '도깨비의세계' 캐릭터명 선점 조기 마감 및 라인게임즈 신작 테스트 진행",
+   "summary": "**카카오게임즈의 신작 MMORPG ‘도깨비의세계’가 정식 출시를 앞두고 진행한 캐릭터명 선점 이벤트를 잇달아 조기 마감했다.** 라인게임즈는 협동 호러 신작 ‘CODE EXIT’의 게임 시스템을 개편하고 스팀 플레이테스트를 통한...",
+   "reason": "라인게임즈 신작 테스트 및 카카오게임즈 신작 소식",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[게임뉴스] 라인게임즈 및 액토즈소프트 소식 외",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=61080",
+   "press": "게임뷰",
+   "pub_date": "2026-09-28T19:08:00+09:00",
+   "section": "industry",
+   "stage": "판정",
+   "reason": "게임 신작 테스트 및 업데이트 기사로 제외"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}

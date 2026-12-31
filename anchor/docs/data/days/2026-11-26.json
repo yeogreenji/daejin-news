@@ -1,0 +1,63 @@
+{
+ "date": "2026-11-26",
+ "items": [
+  {
+   "id": "63d3e8ce0124",
+   "title": "[Invest]에너지머티리얼즈 결국 파산 수순…채권자 된 GS건설, 소송 나선...",
+   "url": "https://www.investchosun.com/site/data/html_dir/2026/11/26/2026112680137.html",
+   "press": "인베스트조선",
+   "press_name": "인베스트조선",
+   "reporter": "한설희·이지윤",
+   "pub_date": "2026-11-26T14:06:00+09:00",
+   "date_label": "26.11.26",
+   "section": "ref",
+   "subsection": "앵커PE",
+   "importance": 4,
+   "event": "2026년 11월 에너지머티리얼즈 파산 신청과 FI의 가처분 신청",
+   "summary": "GS건설이 폐배터리 자회사 에너지머티리얼즈의 파산 절차를 추진하는 가운데 재무적투자자 제네시스PE가 이사회 결의 효력정지 가처분 신청을 준비하고 있다. **경영권을 확보하지 못한 FI는 대주주의 사업 재편 방향에 따라 투자 성과와 회수 시점이 달라질 수밖에 없다.**",
+   "reason": "대기업과 FI 간 투자금 회수 및 주주간계약 분쟁",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[인사이드 헤지펀드] 얼라인, JB금융 300만주 매각…'15% 한도' 관...",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611241426209800106455",
+   "press": "더벨",
+   "pub_date": "2026-11-26T14:42:00+09:00",
+   "section": "anchor",
+   "stage": "판정",
+   "reason": "얼라인의 JB금융 지분 매각 기사로 앵커PE 핵심 무관"
+  },
+  {
+   "title": "[게임史전②] 세운상가·용산 누비던 플로피 디스켓 10장···라인게임즈 ‘창세기전’의 추억",
+   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1025429",
+   "press": "CNB뉴스",
+   "pub_date": "2026-11-26T12:42:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "게임 역사 및 창세기전 개발자 회고 기사로 무관"
+  },
+  {
+   "title": "라인게임즈 대항해시대 오리진 원스토어행...'30% 포인트백' 마련",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=887038",
+   "press": "한스경제",
+   "pub_date": "2026-11-26T08:30:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "게임 출시 및 이벤트 기사로 제외 대상"
+  },
+  {
+   "title": "[다올투자증권 M&A] 이병철의 금융 도전 8년…1500억 풋옵션 부메랑에 좌...",
+   "url": "https://dealsite.co.kr/articles/173441",
+   "press": "딜사이트",
+   "pub_date": "2026-11-26T08:16:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}

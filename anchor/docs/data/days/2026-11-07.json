@@ -1,0 +1,92 @@
+{
+ "date": "2026-11-07",
+ "items": [
+  {
+   "id": "7c2b5eba01ef",
+   "title": "MBK, 고려아연 고가 매입 부담 영풍 콜옵션으로 낮추나…주주 이익 훼손 의혹",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=562024",
+   "press": "중앙이코노미뉴스",
+   "press_name": "중앙이코노미뉴스",
+   "reporter": "윤남웅",
+   "pub_date": "2026-11-07T07:10:00+09:00",
+   "date_label": "26.11.07",
+   "section": "industry",
+   "subsection": "주주간계약·투자 분쟁",
+   "importance": 5,
+   "event": "KZ정밀, 고려아연 영풍 이사진 상대로 주주대표소송 제기",
+   "summary": "주주대표소송을 제기한 상태다. **KZ정밀은 공개매수가격 인상을 앞두고 콜옵션 가격 산정 방식을 변경한... 영풍 역시 같은 가격 조건으로 MBK에 주식 매입을 요구할 수 있는 풋옵션을 보유하고 있으며, 콜옵션 행사...**",
+   "reason": "고려아연 콜옵션 계약 변경과 주주대표소송 관련 내용",
+   "tags": [],
+   "series": null,
+   "also": []
+  },
+  {
+   "id": "e1de3bd64c83",
+   "title": "MBK, 고가 매입 부담…‘영풍 지분 콜옵션’ 카드 꺼내나",
+   "url": "https://www.sentv.co.kr/article/view/sentv202611070003",
+   "press": "서울경제TV",
+   "press_name": "서울경제TV",
+   "reporter": "김혜영",
+   "pub_date": "2026-11-07T08:38:00+09:00",
+   "date_label": "26.11.07",
+   "section": "industry",
+   "subsection": "풋옵션",
+   "importance": 5,
+   "event": "2026년 11월 7일, MBK의 고려아연 영풍 지분 콜옵션 행사 관련 쟁점 부각",
+   "summary": "2024년 9월 체결된 계약에 따르면 MBK는 영풍 보유 지분을 주당 약 77만원에 매입할 수 있는 콜옵션을 확보했다. 영풍 주주인 KZ정밀은 해당 계약이 영풍과 주주들에게 손해를 끼칠 수 있다는 취지로 주주대표소송을 제기했다. **영풍과 MBK 측은 동일한 가격 조건의 풋옵션도 존재하며 옵션 행사 전 배당금은 영풍에 귀속된다고 설명했다.**",
+   "reason": "고려아연 영풍 지분 콜옵션 관련 주주대표소송 및 계약 쟁점 보도",
+   "tags": [],
+   "series": null,
+   "also": []
+  },
+  {
+   "id": "3d3e9c5b03fb",
+   "title": "MBK-영풍, 고려아연 지분 콜옵션 행사가격 공방 격화",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=730903",
+   "press": "THE Biz(더비즈)",
+   "press_name": "THE Biz(더비즈)",
+   "reporter": "홍광의",
+   "pub_date": "2026-11-07T09:16:00+09:00",
+   "date_label": "26.11.07",
+   "section": "industry",
+   "subsection": "풋옵션",
+   "importance": 5,
+   "event": "2026년 11월 7일, MBK와 영풍의 고려아연 주주간 계약 콜옵션 행사 가격 공방 지속",
+   "summary": "사모펀드 운용사 MBK파트너스와 영풍이 체결한 주주간 계약의 콜옵션 행사 가격을 둘러싸고 논란이 이어진다. 영풍 주주 측은 MBK가 기존 매입단가보다 낮은 가격에 고려아연 지분을 추가 확보할 수 있다는 점을 문제 삼는다. 반면 영풍과 MBK 측은 풋옵션과 배당금 귀속 조건 등을 함께 고려해야 한다고 주장한다. **영풍 주주인 KZ정밀은 영풍 경영진이 고려아연 지분을 낮은 가격에 매각할 수 있는 권리를 MBK에 부여해 회사에 손해를 끼쳤다는 취지로 주주대표소송을 제기했다.**",
+   "reason": "고려아연 풋옵션 및 콜옵션 계약 소송 관련 기사",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "94만원에 산 고려아연, 영풍 지분은 77만원…MBK 콜옵션의 셈법",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026110718255108773",
+   "press": "뉴스웨이",
+   "pub_date": "2026-11-07T19:00:00+09:00",
+   "section": "industry",
+   "stage": "판정",
+   "reason": "고려아연 및 MBK파트너스 관련 기사로 앵커PE와 무관"
+  },
+  {
+   "title": "MBK, 영풍 콜옵션으로 고려아연 평균 매입단가 18% 낮추나",
+   "url": "https://www.kyeonggi.com/article/20261107580120",
+   "press": "경기일보",
+   "pub_date": "2026-11-07T19:39:00+09:00",
+   "section": "industry",
+   "stage": "판정",
+   "reason": "고려아연 및 MBK 관련 기사로 앵커PE 및 관련사와 무관함"
+  },
+  {
+   "title": "MBK에 유리한 콜옵션 논란…영풍은 무엇을 얻나?",
+   "url": "http://www.queen.co.kr/news/articleView.html?idxno=465947",
+   "press": "",
+   "pub_date": "2026-11-07T11:30:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}

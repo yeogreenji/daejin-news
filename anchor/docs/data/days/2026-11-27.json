@@ -1,0 +1,72 @@
+{
+ "date": "2026-11-27",
+ "items": [
+  {
+   "id": "b7f273684f50",
+   "title": "카카오게임즈, 미투온 최대주주로…지분 39.56% 확보",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=412295",
+   "press": "© 2026 VeganNews Co., Ltd. All rights reserved.",
+   "press_name": "© 2026 VeganNews Co., Ltd. All rights reserved.",
+   "reporter": "이정수",
+   "pub_date": "2026-11-27T20:42:00+09:00",
+   "date_label": "26.11.27",
+   "section": "ref",
+   "subsection": "카카오게임즈",
+   "importance": 5,
+   "event": "2026-11-27 카카오게임즈, 미투온 최대주주 등극 및 지분 39.56% 확보",
+   "summary": "**카카오게임즈가 미투온의 주식 1682만8508주를 확보하며 최대주주로 변경됐다.** 카카오게임즈는 기존 주주로부터 구주 701만1390주를 매입하고 제3자배정 유상증자로 신주 981만7118주를 취득했다. 총 거래 자금은 980억1414만9356원이며 구주 양수대금과 신주 인수대금이 포함되었다. 미투온은 지난 27일 제출한 최대주주 변경 공시에서 변경일을 이날로 기재했다.",
+   "reason": "카카오게임즈의 미투온 인수 및 지분 확보",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[인사이드 헤지펀드] 얼라인, JB금융서 '3배 잭팟'…4년 반 행동주...",
+   "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611250924154240103131",
+   "press": "더벨",
+   "pub_date": "2026-11-27T14:02:00+09:00",
+   "section": "anchor",
+   "stage": "판정",
+   "reason": "얼라인의 JB금융 투자 회수 관련 과거 언급 기사"
+  },
+  {
+   "title": "[THE CEO] 김슬아 컬리 대표",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=730701",
+   "press": "THE Biz(더비즈)",
+   "pub_date": "2026-11-27T06:30:00+09:00",
+   "section": "industry",
+   "stage": "판정",
+   "reason": "컬리 대표 인터뷰 및 실적 기사로 앵커PE 핵심 내용 없음"
+  },
+  {
+   "title": "라인게임즈 '창세기전 모바일', 로드맵 공개 \"얼터너티브 재검토\"",
+   "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62633",
+   "press": "게임뷰",
+   "pub_date": "2026-11-27T10:42:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "게임 개발 및 업데이트 로드맵 관련 기사"
+  },
+  {
+   "title": "IBK투자증권 \"카카오게임즈, 오딘으로 실적 반등 노린다…엔씨소프트·넷마블 게임주도 관심\"",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508696",
+   "press": "핀포인트뉴스",
+   "pub_date": "2026-11-27T08:34:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "앵커PE와 무관한 증권가 카카오게임즈 게임주 분석 기사"
+  },
+  {
+   "title": "[K-유니콘 리포트] ‘역대급 흑자’ 컬리, ‘자체 평가 3.2조’ IPO로 증...",
+   "url": "https://www.newstopkorea.com/ko-kr/articles/49337",
+   "press": "",
+   "pub_date": "2026-11-27T06:02:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}

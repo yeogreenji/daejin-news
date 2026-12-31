@@ -1,0 +1,117 @@
+{
+ "date": "2026-11-13",
+ "items": [
+  {
+   "id": "29fcdb6a33e4",
+   "title": "라인게임즈 ‘신규 게임 결정권’ 어디까지…2235억 풋옵션 두고 ‘코어 게임’ 공방",
+   "url": "https://bizhankook.com/articles/line-games-put-option-dispute.html",
+   "press": "비즈한국",
+   "press_name": "비즈한국",
+   "reporter": "강은경",
+   "pub_date": "2026-11-13T13:46:00+09:00",
+   "date_label": "26.11.13",
+   "section": "own",
+   "subsection": "룽고-라인야후",
+   "importance": 5,
+   "event": "2026-11-12 룽고와 ZIG 간 주식매매대금 청구 소송 항소심 2차 변론 열림",
+   "summary": "라인게임즈에 1250억 원을 투자한 사모펀드 룽고와 라인야후 자회사 ZIG 간 2235억 원대 소송 항소심에서 ‘코어 게임’ 판단 권한 범위가 쟁점이 됐다. **서울고법은 12일 룽고가 ZIG를 상대로 낸 주식매매대금 청구 소송의 2차 변론을 열고 계약 체결에 관여한 증인 채택 여부를 결정하기로 했다.** 라인야후 측은 캐주얼 게임을 제외한 계약 취지를 강조했고, 룽고 측은 모든 신규 게임에 권리 보장이 적용된다고 맞섰다.",
+   "reason": "앵커PE 룽고와 라인야후 간 풋옵션 소송 항소심 쟁점",
+   "tags": [],
+   "series": null,
+   "also": [
+    {
+     "press": "비즈한국",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oYnJIdGhsNUJ4RUtXT0NmN09WdzJZMk92TVlPTU1oUk03T0FLeXZoX2pPM2wzOUFScFdBWXFWRG1sckNKY1pqdlNFQjB1VmFUUF85Vm9qYTg0Z2dkQlA5dVhlMWF2cUU2LVFCdURtbi1HOU5W?oc=5",
+     "title": "라인게임즈 ‘신규 게임 결정권’ 어디까지…2235억 풋옵션 두고 ‘코어 게임’ 공방"
+    }
+   ]
+  },
+  {
+   "id": "8fc2c5845730",
+   "title": "앵커EP vs 라인야후 2235억 소송…라인야후 “게임업계가 보면 코미디”",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WdDJqblR1cmdzd2hnbC02NkZMWGVsdmVYYTV5TXhnTWpYMV96RFlOZUlCVlFVekJuLUtUSUZhZjl5TmdUZVk1U2lzVGp1SG9BMEhHYjI4a09HY2NyemdjWXVvZlh4cFAzQ19J?oc=5",
+   "press": "넘버스",
+   "press_name": "넘버스",
+   "reporter": "",
+   "pub_date": "2026-11-13T17:00:00+09:00",
+   "date_label": "26.11.13",
+   "section": "own",
+   "subsection": "룽고-라인야후",
+   "importance": 4,
+   "event": "앵커EP vs 라인야후 2235억 소송…라인야후 \"게임업계가 보면 코미디\"",
+   "summary": "",
+   "reason": "AI 미판정(규칙으로 포함)",
+   "tags": [
+    "AI 미판정"
+   ],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "라인게임즈, '위플레이 엑스포 2026' 부스 공개…\"특별한 플레이 경험 선사\"",
+   "url": "https://zdnet.co.kr/view/?no=20261113162348",
+   "press": "지디넷코리아",
+   "pub_date": "2026-11-13T16:40:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "게임 부스 및 신작 소개 기사로 제외"
+  },
+  {
+   "title": "[게임 Pick] 라인게임즈, '위플레이 엑스포 2026' 현장 프로그램 공개 등",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1425072",
+   "press": "데일리한국",
+   "pub_date": "2026-11-13T16:56:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "라인게임즈 신작 행사 참가 소식으로 요건에 해당하지 않음"
+  },
+  {
+   "title": "라인게임즈, 中 위플레이 엑스포 출격…PC 신작 5종 공개",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597903158334",
+   "press": "메가경제",
+   "pub_date": "2026-11-13T16:26:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "게임 출시 및 전시회 참가 기사로 관련 기준 없음"
+  },
+  {
+   "title": "'엠버 앤 블레이드'·'콰이어트' 앞세운다…라인게임즈, 위플레이 엑스포 신작 5종 출품",
+   "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=227596",
+   "press": "게임조선",
+   "pub_date": "2026-11-13T16:24:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "라인게임즈의 게임 신작 출품 소식"
+  },
+  {
+   "title": "라인게임즈 中 '위플레이 엑스포 2026' 참가... '엠버 앤 블레이드' 등 신작 5종 출품",
+   "url": "https://gamefocus.co.kr/detail.php?number=180506",
+   "press": "게임포커스",
+   "pub_date": "2026-11-13T18:26:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "게임 출시 및 전시 행사 소개 기사"
+  },
+  {
+   "title": "라인게임즈, 중국 '위플레이 엑스포'서 신작 5종 선보인다",
+   "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310307",
+   "press": "경향게임스",
+   "pub_date": "2026-11-13T11:22:00+09:00",
+   "section": "industry",
+   "stage": "판정",
+   "reason": "게임 출시 및 이벤트 기사"
+  },
+  {
+   "title": "라인게임즈, 위플레이 부스 공개",
+   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=668065",
+   "press": "한국금융경제신문",
+   "pub_date": "2026-11-13T16:50:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "게임 부스 공개 및 신작 소개 기사로 제외"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}

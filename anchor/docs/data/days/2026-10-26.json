@@ -1,0 +1,61 @@
+{
+ "date": "2026-10-26",
+ "items": [
+  {
+   "id": "3ff21bbc2700",
+   "title": "문서 없다더니 제출로 선회…룽고·라인야후 풋옵션 공방[시그널]",
+   "url": "https://www.sedaily.com/article/20105431?ref=naver",
+   "press": "서울경제",
+   "press_name": "서울경제",
+   "reporter": "",
+   "pub_date": "2026-10-26T06:00:00+09:00",
+   "date_label": "26.10.26",
+   "section": "own",
+   "subsection": "룽고-라인야후",
+   "importance": 5,
+   "event": "2026년 10월 룽고·라인야후 풋옵션 소송 문서제출 공방",
+   "summary": "룽고엔터테인먼트와 라인야후 간 주식매매대금 청구 소송에서 경업금지 및 사업기회 보장의무 위반을 입증할 내부조사서 제출 여부가 핵심 쟁점으로 떠올랐다. 1심은 중대한 위반이 없다는 이유로 룽고의 청구를 기각했으나, 항소심 재판부의 압박으로 라인야후 측이 관련 문서를 제출하기로 했다. **양측은 계약 위반 시 풋옵션 행사 요건의 해석을 두고 치열한 법적 공방을 이어가고 있다.** 룽고는 위반 자체를 행사 사유로 보아야 한다고 주장한 반면, 라인야후는 구체적 이익이 특정되어야 한다고 맞섰다.",
+   "reason": "룽고와 라인야후 간 주식매매대금 청구 소송 쟁점",
+   "tags": [],
+   "series": null,
+   "also": [
+    {
+     "press": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NdTFzdXU2Y0ZscFo0cl9nOWpsVXo2d2ZoMWdNNVVJc2NNX2FJV0pJbDZTcFJCZGNTejBTVDBZVmlhSFJCXzk4dG5ya2dINmltTmtSQmln?oc=5",
+     "title": "문서 없다더니 제출로 선회…룽고·라인야후 풋옵션 공방[시그널]"
+    }
+   ]
+  },
+  {
+   "id": "4d36ff385f98",
+   "title": "‘전기차 충전이 돈 되네’…사모펀드, 대기업과 ‘몸집’ 경쟁[PE는 지금]",
+   "url": "https://view.asiae.co.kr/article/2026102215463827210",
+   "press": "아시아경제",
+   "press_name": "아시아경제",
+   "reporter": "",
+   "pub_date": "2026-10-26T07:59:00+09:00",
+   "date_label": "26.10.26",
+   "section": "anchor",
+   "subsection": "앵커PE",
+   "importance": 5,
+   "event": "2026년 10월 26일 앵커EP의 SK이노베이션 E&S 계열 아이파킹 인수 추진",
+   "summary": "**SK일렉링크 소유한 앵커EP 등 완속충전 사업 ‘규모의 경제’ 노려 “GS차지비 등 대기업 계열사와 경쟁” 전기차... 26일 투자금융(IB) 업계에 따르면 홍콩계 사모펀드(PEF) 운용사 앵커에쿼티파트너스(앵커EP)는 무인주차장...**",
+   "reason": "앵커EP의 전기차 충전 사업 인수 추진 보도",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[공시셀렉트] 엔켐, 2500억원 전환사채 풋옵션 삭제…해외법인 주식 담보·750억원 단계적 소각 外",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=709596",
+   "press": "디지털투데이",
+   "pub_date": "2026-10-26T09:12:00+09:00",
+   "section": "industry",
+   "stage": "판정",
+   "reason": "앵커PE나 관련 게임사 소식과 무관한 일반 기업 공시 기사"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}

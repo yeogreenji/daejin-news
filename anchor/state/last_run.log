@@ -1,0 +1,43 @@
+05:31:03 수집 범위 2026-12-30 08:30:00+09:00 ~ 2026-12-31 08:30:00+09:00
+05:31:06   네이버 앵커PE                2건
+05:31:07   네이버 앵커에쿼티파트너스           0건
+05:31:08   네이버 앵커에퀴티파트너스           0건
+05:31:10   네이버 룽고엔터테인먼트            0건
+05:31:11   네이버 룽고                  0건
+05:31:12   네이버 라인게임즈              66건
+05:31:13   네이버 룽고 라인야후             0건
+05:31:15   네이버 앵커 카카오게임즈           1건
+05:31:16   네이버 앵커 라인게임즈            0건
+05:31:17   네이버 앵커 라인야후             0건
+05:31:18   네이버 라인야후               23건
+05:31:21   네이버 카카오게임즈            200건
+05:31:23   네이버 풋옵션 소송              5건
+05:31:24   네이버 풋옵션 분쟁              4건
+05:31:25   네이버 주주간계약 소송           57건
+05:31:26   네이버 주주간계약 분쟁           31건
+05:31:28   네이버 재무적투자자 풋옵션         11건
+05:31:29   네이버 사모펀드 풋옵션            6건
+05:31:30   네이버 주식매수청구권 소송 투자자      3건
+05:31:32   네이버 경업금지 주주간계약          0건
+05:31:32   google 앵커PE                0건
+05:31:32   google 룽고엔터테인먼트            0건
+05:31:33   google 룽고 라인야후             0건
+05:31:33   google 앵커PE 카카오게임즈         0건
+05:31:33   google 앵커에쿼티파트너스 라인게임즈     0건
+05:31:33   bing 앵커PE                0건
+05:31:33   bing 룽고엔터테인먼트            0건
+05:31:33   bing 룽고 라인야후             0건
+05:31:34   bing 앵커PE 카카오게임즈         1건
+05:31:34   bing 앵커에쿼티파트너스 라인게임즈     0건
+05:31:35 parsed tree length: 1, wrong data type or not valid HTML
+05:31:35 empty HTML tree: None
+05:31:35 discarding data: None
+05:31:35 parsed tree length: 1, wrong data type or not valid HTML
+05:31:35 empty HTML tree: None
+05:31:35 discarding data: None
+05:31:35 parsed tree length: 1, wrong data type or not valid HTML
+05:31:35 본문 미확보(0자): https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231608274400106269
+05:31:50 본문 요청 오류 https://n.news.naver.com/mnews/article/015/0005371257?sid=101: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)
+05:31:52 본문 요청 오류 https://n.news.naver.com/mnews/article/031/0001087921?sid=105: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)
+05:31:52 본문 요청 오류 https://n.news.naver.com/mnews/article/092/0002451223?sid=105: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)
+05:31:52 본문 요청 오류 https://n.news.naver.com/mnews/article/014/0005625779?sid=101: HTTPSConnectionPool(host='n.news.naver.com', port=443): Read timed out. (read timeout=15)

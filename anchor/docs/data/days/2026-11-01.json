@@ -1,0 +1,45 @@
+{
+ "date": "2026-11-01",
+ "items": [
+  {
+   "id": "21fa89a47e5d",
+   "title": "중복상장 규제 후폭풍…카카오모빌리티 놓고 카카오·PEF 국제 분쟁",
+   "url": "https://www.hankyung.com/article/2026110185621",
+   "press": "한국경제",
+   "press_name": "한국경제",
+   "reporter": "",
+   "pub_date": "2026-11-01T17:38:00+09:00",
+   "date_label": "26.11.01",
+   "section": "industry",
+   "subsection": "주주간계약·투자 분쟁",
+   "importance": 4,
+   "event": "2026-11-01 카카오모빌리티 2대주주 TPG, 카카오 상대로 홍콩국제중재센터에 국제중재 신청",
+   "summary": "카카오모빌리티 2대주주인 텍사스퍼시픽그룹이 카카오를 상대로 홍콩국제중재센터에 국제중재를 신청했다. **카카오 이사회가 TPG 보유 지분을 기초로 한 미국주식예탁증서 상장안에 반대 결의하면서 갈등이 불거졌다.** TPG는 지분을 팔 때 먼저 투자금을 회수하기로 한 약정을 카카오가 어겼다고 주장하며, 중복상장 규제 후폭풍으로 이어지고 있다.",
+   "reason": "카카오모빌리티 TPG 지분 관련 국제 분쟁 및 풋옵션·주주간계약 이슈",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[뉴겜] 라인게임즈, '어메이징 슬롯 서바이버' 11월 13일 스팀 출시 外",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=91292",
+   "press": "워크투데이",
+   "pub_date": "2026-11-01T12:24:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "게임사 신작 출시 및 테스트 일정 안내 기사"
+  },
+  {
+   "title": "KZ정밀, 영풍·MBK 콜옵션 계약 변경 의혹 제기…영풍 \"문제없다\"",
+   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=622208",
+   "press": "메디컬투데이",
+   "pub_date": "2026-11-01T15:12:00+09:00",
+   "section": "industry",
+   "stage": "판정",
+   "reason": "고려아연 경영권 분쟁 관련으로 앵커PE 및 대상사와 무관"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}

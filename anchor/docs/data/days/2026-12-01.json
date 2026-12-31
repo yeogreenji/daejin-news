@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-01",
+ "items": [
+  {
+   "id": "4b3ff568a35c",
+   "title": "카카오게임즈 최대주주, 빚으로 지분 확대…보유주식 전량 담보계약",
+   "url": "http://sateconomy.co.kr/news/view/1065580337550993",
+   "press": "토요경제",
+   "press_name": "토요경제",
+   "reporter": "조민규",
+   "pub_date": "2026-12-01T11:36:00+09:00",
+   "date_label": "26.12.01",
+   "section": "ref",
+   "subsection": "카카오게임즈",
+   "importance": 5,
+   "event": "카카오게임즈 최대주주 지분 확대 및 전량 주식담보계약 체결",
+   "summary": "카카오게임즈 최대주주가 차입금을 통해 지분을 추가로 취득하며 지분율이 상승했으나 보유주식 전량이 담보계약에 묶였다. **최대주주인 엘트리플에이인베스트먼트는 장외 매수로 지분율을 36.92%로 높였으나 인수대금 차입으로 인해 채무불이행 시 경영권 변동 가능성이 제기된다.** 질권이 설정된 주식은 전체 보유주식의 55.6%에 달하며 담보제공 종료일은 2029년 6월 19일이다. 이번 담보 확대는 기존 계약에 따른 절차이나 주주들에게는 지배구조상 잠재적 위험으로 작용할 수 있다.",
+   "reason": "카카오게임즈 최대주주 지분 인수 및 담보계약 관련",
+   "tags": [],
+   "series": null,
+   "also": []
+  },
+  {
+   "id": "174cf480e24f",
+   "title": "팔아도 끝이 아니다…SK㈜ 5조원 매각에 담긴 ‘언아웃’",
+   "url": "https://www.dailian.co.kr/news/view/1721781/?sc=Naver",
+   "press": "데일리안",
+   "press_name": "데일리안",
+   "reporter": "백서원",
+   "pub_date": "2026-12-01T10:48:00+09:00",
+   "date_label": "26.12.01",
+   "section": "anchor",
+   "subsection": "앵커PE",
+   "importance": 3,
+   "event": "2026년 12월 1일 SK㈜의 SK시그넷 등 계열사 매각 계약 체결",
+   "summary": "SK㈜가 추진한 계열사 매각 계약에 ‘언아웃’ 조항이 포함됐다. **SK시그넷은 SK일렉링크에 매각되며 2028~2029년 실적에 따라 추가 대금이 지급된다.**",
+   "reason": "SK일렉링크의 SK시그넷 인수 및 앵커PE 연관",
+   "tags": [],
+   "series": null,
+   "also": []
+  },
+  {
+   "id": "160350a456b1",
+   "title": "현대차그룹 충전 ‘원팀’ 출범, 채비·볼트업과 진검승부 막 올라",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722256",
+   "press": "뉴스프리존",
+   "press_name": "뉴스프리존",
+   "reporter": "최용구",
+   "pub_date": "2026-12-01T13:44:00+09:00",
+   "date_label": "26.12.01",
+   "section": "anchor",
+   "subsection": "앵커PE",
+   "importance": 3,
+   "event": "2026년 12월 현대엔지니어링 E-pit 통합 및 충전 CPO 경쟁 심화",
+   "summary": "**현대엔지니어링이 현대차그룹 전기차 충전 브랜드 E-pit 운영을 통합하며 민간 충전사업자들과의 경쟁이 본격화됐다.** 지난 5월 사모펀드 앵커에쿼티파트너스로 최대주주가 바뀐 SK일렉링크를 비롯한 주요 사업자들이 요금 인하와 구독 모델로 대응하고 있다.",
+   "reason": "앵커PE가 인수한 SK일렉링크의 시장 경쟁 상황 다룸",
+   "tags": [],
+   "series": null,
+   "also": []
+  }
+ ],
+ "excluded": [
+  {
+   "title": "카카오게임즈, ‘오딘’으로 다시 부활하나…“2년간 적자구조, 끊어낼까”",
+   "url": "https://www.ceoscoredaily.com/page/view/2026113010061241750",
+   "press": "CEOSCOREDAILY",
+   "pub_date": "2026-12-01T07:00:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "앵커PE나 관련 당사자 언급 없는 카카오게임즈 일반 실적 및 신작 기사"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}

@@ -1,0 +1,16 @@
+{
+ "date": "2026-10-06",
+ "items": [],
+ "excluded": [
+  {
+   "title": "[Who Is ?] 김태환 카카오게임즈 대표이사",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=446889",
+   "press": "비즈니스포스트",
+   "pub_date": "2026-10-06T07:00:00+09:00",
+   "section": "ref",
+   "stage": "판정",
+   "reason": "AI 응답 없음 — 다음 실행 때 다시 판정"
+  }
+ ],
+ "generated_at": "2026-12-31T14:31+09:00"
+}
