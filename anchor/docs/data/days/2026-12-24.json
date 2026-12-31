@@ -37,16 +37,6 @@
    ]
   }
  ],
- "excluded": [
-  {
-   "title": "카카오게임즈, 미투온·라인게임즈와 협력 확대…반등 모색",
-   "url": "https://www.news1.kr/it-science/game-review/6397946",
-   "press": "뉴스1",
-   "pub_date": "2026-12-24T14:02:00+09:00",
-   "section": "kakao",
-   "stage": "판정",
-   "reason": "카카오게임즈 협력 관련 내용으로 대상 아님"
-  }
- ],
+ "excluded": [],
  "generated_at": "2026-12-31T13:14+09:00"
 }

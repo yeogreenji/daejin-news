@@ -32,16 +32,6 @@
    ]
   }
  ],
- "excluded": [
-  {
-   "title": "라인게임즈, 주주배정 유상증자 철회…\"시장 상황 종합 고려\"",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=700817",
-   "press": "디지털투데이",
-   "pub_date": "2026-09-15T17:58:00+09:00",
-   "section": "lungo",
-   "stage": "판정",
-   "reason": "라인게임즈의 단순 유상증자 철회 기사로 관련성 낮음"
-  }
- ],
+ "excluded": [],
  "generated_at": "2026-12-31T13:14+09:00"
 }

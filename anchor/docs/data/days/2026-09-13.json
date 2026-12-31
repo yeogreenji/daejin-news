@@ -1,16 +1,6 @@
 {
  "date": "2026-09-13",
  "items": [],
- "excluded": [
-  {
-   "title": "법원 향한 게임업계…창업주 이혼소송부터 IP·계약 분쟁까지",
-   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7183727",
-   "press": "주간한국",
-   "pub_date": "2026-09-13T09:00:00+09:00",
-   "section": "lungo",
-   "stage": "판정",
-   "reason": "게임업계 법정 다툼 모음 기사로 룽고 소송은 간략히 언급됨"
-  }
- ],
+ "excluded": [],
  "generated_at": "2026-12-31T13:14+09:00"
 }

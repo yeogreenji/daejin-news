@@ -31,7 +31,7 @@ log = logging.getLogger("anchor")
 DATA = HERE / "docs" / "data"
 DAYS = DATA / "days"
 STATE = HERE / "state" / "state.json"
-SECTIONS = {"lungo": "룽고-라인야후", "kakao": "앵커-카카오게임즈"}
+SECTIONS = {"lungo": "룽고-라인야후", "kakao": "앵커-카카오게임즈", "issue": "관련 이슈"}
 
 # ── 관련성 규칙 ─────────────────────────────────
 FUND = re.compile(r"앵커\s?(?:PE|EP|PEF|프라이빗|에쿼티|에퀴티|이쿼티|파트너스)|Anchor\s+Equity|룽고|Lungo\s+Ent", re.I)
@@ -63,11 +63,39 @@ def must(it: dict) -> bool:
     return bool((FUND.search(t) and (LINE.search(t) or KAKAO.search(t))) or (LINEGAMES.search(t) and MUST.search(t)))
 
 
+# 개별 검색어(앵커PE·라인게임즈·라인야후·카카오게임즈) 기사: 소송에 영향을 줄 만한 사건이면 AI 판정으로 보낸다
+FUND_NAME = re.compile(r"앵커\s?(?:PE|EP|PEF|프라이빗|에쿼티|에퀴티|이쿼티|파트너스)|Anchor\s+Equity|룽고\s?엔터|Lungo\s+Ent", re.I)
+LY = re.compile(r"라인야후|LY\s?(?:주식회사|코퍼레이션|Corp)", re.I)
+EVENT = re.compile(DEAL.pattern + r"|제재|과징금|규제|행정지도|수사|검찰|공정위|금감원|네이버|소프트뱅크|지배구조|주주|이사회|주총|대표|경영|실적|적자|흑자|"
+                   r"영업손실|투자|자금|증자|유증|전환사채|희망퇴직|감원|철수|청산|분쟁|판결|법원")
+
+
+def solo(it: dict) -> bool:
+    t = it["title"]
+    if FUND_NAME.search(" ".join([t, it.get("description", ""), it.get("body", "")])):
+        return True
+    if NOT_MUST.search(t):
+        return False
+    return bool(LINEGAMES.search(t) or ((LY.search(t) or KAKAO.search(t)) and EVENT.search(t)))
+
+
+def topic(it: dict) -> str:
+    """[관련 이슈] 안에서 나눠 보여 줄 회사 이름."""
+    for text in (it["title"], it.get("summary") or it.get("body") or ""):
+        hits = [(m.start(), n) for n, rx in (("앵커PE", FUND_NAME), ("라인게임즈", LINEGAMES), ("라인야후", LY), ("카카오게임즈", KAKAO)) if (m := rx.search(text))]
+        if hits:
+            return "앵커PE" if any(n == "앵커PE" for _, n in hits) else min(hits)[1]
+    return "기타"
+
+
 def on_topic(it: dict) -> bool:
     """앵커·룽고가 안 나오는 기사는 라인게임즈 이야기가 제목에 드러난 것만 본다(실적·신작 기사의 한 줄 언급 제외)."""
-    if it["scope"] == "strong":
+    if it["scope"] == "strong" or (it["scope"] == "weak" and LINEGAMES.search(it["title"])):
         return True
-    return it["scope"] == "weak" and bool(LINEGAMES.search(it["title"]))
+    if solo(it):
+        it["scope"] = "solo"
+        return True
+    return False
 
 
 def fetch(it: dict) -> None:
@@ -116,7 +144,8 @@ def collect(cfg: dict, since: datetime, until: datetime, backfill: bool) -> list
             log.info("  %s %-16s %4d건", name, q, len(res))
     items = list(found.values())
     if backfill:   # 기간이 길면 양이 많아, 검색 요약문에 회사 이름이 보이는 기사만 본문을 읽는다
-        items = [it for it in items if re.search(FUND.pattern + "|" + LINEGAMES.pattern, it["title"] + " " + it.get("description", ""), re.I)]
+        items = [it for it in items if re.search(FUND.pattern + "|" + LINEGAMES.pattern, it["title"] + " " + it.get("description", ""), re.I)
+                 or ((LY.search(it["title"]) or KAKAO.search(it["title"])) and EVENT.search(it["title"]))]
     for it in items:
         it["id"] = url_id(it["url"])
     return items
@@ -174,6 +203,7 @@ REVIEW_SCHEMA = {"type": "object", "properties": {"results": {"type": "array", "
     },
     "required": ["id", "keep", "reason", "section", "importance", "event"]}}}, "required": ["results"]}
 REVIEW_GUIDE = """[작업] 기사마다 본문을 읽고 기준 2·3장에 따라 넣을지(keep) 정하고, 넣으면 기준 4장대로 요약한다.
+- 섹션은 lungo, kakao를 먼저 보고, 둘 다 아니지만 소송이나 양측 상황에 영향을 줄 사건이면 issue로 넣는다.
 - 요약의 모든 문장은 본문에 근거가 있어야 한다. 시스템이 본문과 대조해 근거 없는 문장은 지운다.
 - 이름만 나오거나 지나가는 한 줄 언급이면 keep=false.
 - 입력된 모든 id에 대해 답한다."""
@@ -213,7 +243,7 @@ def review(items: list[dict], cfg: dict) -> None:
         if must(it) or (it["scope"] == "strong" and FUND.search(it["title"])):
             lead = re.split(r"(?<=다\.)\s+", (it.get("body") or it.get("description") or "").strip())
             it["review"] = {"keep": True, "reason": "AI 미판정(규칙으로 포함)", "importance": 4, "event": it["title"], "no_ai": True,
-                            "section": "kakao" if KAKAO.search(it["title"]) else "lungo", "summary": " ".join(lead[:3])[:260]}
+                            "section": "lungo" if FUND.search(it["title"]) and LINE.search(it["title"]) else "kakao" if LINEGAMES.search(it["title"]) and KAKAO.search(it["title"]) else "lungo" if must(it) else "issue", "summary": " ".join(lead[:3])[:260]}
 
 
 # ── 같은 사안은 1건만 ───────────────────────────
@@ -229,6 +259,7 @@ DUP_GUIDE = """[작업] 같은 내용을 다룬 기사끼리 묶는다. 묶음�
 - 변론 차수가 다른 기사(1차 변론과 2차 변론, 2차와 3차).
 - 재판에서 새로 정해진 일(증인 채택, 문서 제출, 다음 기일 지정, 판결)을 전하는 기사와 이전 변론 기사.
 - 증자 공시 기사와, 그 증자가 앵커PE·룽고 소송에 미치는 영향이나 주주 반발처럼 별개의 쟁점이 중심인 기사.
+- 회사나 거래가 다른 기사(앵커PE의 A사 매각과 B사 투자, 라인야후 제재와 실적).
 - 유상증자 결정과 유상증자 철회처럼 다른 결정. 소송 기사와 회사 실적·구조조정 기사.
 배경 설명(소송 경위, 지분율)이 겹치는 것만으로는 묶지 않는다. 기사마다 ‘사건’에 적힌 날짜와 내용을 비교한다.
 2건 이상인 묶음만 적는다. 한 id는 한 묶음에만 넣는다."""
@@ -310,7 +341,7 @@ def to_record(it: dict) -> dict:
     tags = ["AI 미판정"] if r.get("no_ai") else ([] if it.get("body_ok") else ["본문 미확보"])
     return {"id": it["id"], "title": to_curly_quotes(it["title"]), "url": it["url"], "press": it["press_name"], "press_name": it["press_name"],
             "reporter": it.get("reporter", ""), "pub_date": it["pub_date"], "date_label": date_label(datetime.fromisoformat(it["pub_date"])),
-            "section": r["section"], "subsection": r["section"], "importance": r.get("importance", 3), "event": r.get("event", ""),
+            "section": r["section"], "subsection": topic(it) if r["section"] == "issue" else r["section"], "importance": r.get("importance", 3), "event": r.get("event", ""),
             "summary": to_curly_quotes(ensure_one_bold(plain_style((r.get("summary") or it.get("description") or "").strip()))),
             "reason": r.get("reason", ""), "tags": tags, "series": None, "also": it.get("also", [])}
 

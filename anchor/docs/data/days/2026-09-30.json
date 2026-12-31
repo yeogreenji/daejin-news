@@ -1,25 +1,6 @@
 {
  "date": "2026-09-30",
  "items": [],
- "excluded": [
-  {
-   "title": "메타보라게임즈, '루디코바' 품으로…카카오게임즈·라인게임즈 참여 예정",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=704009",
-   "press": "디지털투데이",
-   "pub_date": "2026-09-30T17:06:00+09:00",
-   "section": "kakao",
-   "stage": "판정",
-   "reason": "웹3 보라 생태계 개편 관련 단순 언급"
-  },
-  {
-   "title": "카겜 메타보라, 웹3 사업부 루디코바에 매각… 라인게임즈 등과 연합전선",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=2023092171152",
-   "press": "IT조선",
-   "pub_date": "2026-09-30T17:14:00+09:00",
-   "section": "kakao",
-   "stage": "판정",
-   "reason": "카카오게임즈 메타보라 매각 관련 기사"
-  }
- ],
+ "excluded": [],
  "generated_at": "2026-12-31T13:14+09:00"
 }
