@@ -3,9 +3,10 @@
   "use strict";
 
   const SECTIONS = [
-    ["lungo", "룽고-라인야후", "풋옵션 소송·라인게임즈 지분과 증자"],
-    ["kakao", "앵커-카카오게임즈", "카카오게임즈 인수·재편과 투자금 회수"],
-    ["issue", "관련 이슈", "소송에 영향을 줄 수 있는 각 회사 소식"],
+    ["own", "자사", "룽고-라인야후 · 앵커-카카오게임즈(매체별 전체)"],
+    ["ref", "참고", "소송에 영향을 줄 수 있는 각 회사 소식"],
+    ["anchor", "앵커 참고", "소송과 별개인 앵커PE 소식"],
+    ["industry", "업계", "풋옵션·주주간계약 등 비슷한 사건"],
   ];
   const SAMPLE = window.__SAMPLE__ || null;
   const REVIEW = location.hash.replace("#", "") === "review";
@@ -43,7 +44,7 @@
     if (!box || !groups.length) return;
     document.getElementById("kwBody").innerHTML =
       groups.map(g => `<div class="row"><span class="lab">${esc(g.section)}</span>${g.words.map(w => `<span class="chip">${esc(w)}</span>`).join("")}</div>`).join("") +
-      `<div class="row src">검색 범위: 네이버 뉴스, 구글 뉴스, 빙 뉴스 · 소송과 관련 있거나 영향을 줄 수 있는 기사만, 같은 내용은 1건만 싣습니다</div>`;
+      `<div class="row src">검색 범위: 네이버 뉴스, 구글 뉴스, 빙 뉴스 · [자사]는 같은 내용이어도 매체별로 모두, 나머지는 같은 내용이면 1건만 싣습니다</div>`;
     box.hidden = false;
   }
   async function loadDay(d) {
@@ -72,8 +73,8 @@
   const shortDow = d => "일월화수목금토"[new Date(d + "T00:00:00+09:00").getDay()];
 
   function sortItems(items) {
-    const T = ["앵커PE", "라인게임즈", "라인야후", "카카오게임즈", "기타"], t = i => i.section === "issue" ? T.indexOf(i.subsection) : 0;
-    return items.slice().sort((a, b) => (t(a) - t(b)) || ((b.importance || 3) - (a.importance || 3)) || String(b.pub_date).localeCompare(String(a.pub_date)));
+    const T = ["룽고-라인야후", "앵커-카카오게임즈", "앵커PE", "라인게임즈", "라인야후", "카카오게임즈", "풋옵션", "주주간계약·투자 분쟁", "기타"], t = i => T.indexOf(i.subsection);
+    return items.slice().sort((a, b) => (t(a) - t(b)) || String(b.pub_date).localeCompare(String(a.pub_date)));
   }
 
   function matchQ(it) {
@@ -129,7 +130,7 @@
       if (!list.length) sec.insertAdjacentHTML("beforeend", `<p class="empty">해당 기간에 클리핑된 기사가 없습니다.</p>`);
       let cur = null;
       for (const it of list) {
-        if (key === "issue" && it.subsection !== cur) {   // 관련 이슈는 회사별로 나눠 보여 준다
+        if (key !== "anchor" && it.subsection !== cur) {   // 키워드별로 나눠 보여 준다
           cur = it.subsection;
           sec.insertAdjacentHTML("beforeend", `<h3 class="subhead">${esc(cur)}</h3>`);
         }
@@ -252,7 +253,7 @@
   function renderRail() {
     const ul = $("#days");
     ul.innerHTML = "";
-    for (const d of state.index.dates.slice(0, 30)) {
+    for (const d of state.index.dates.slice(0, 90)) {
       const li = document.createElement("li");
       const n = (state.index.counts || {})[d] ?? "";
       const cur = state.mode === "day" ? d === state.day : (d >= state.from && d <= state.to);
@@ -341,7 +342,7 @@
     for (const s of p.series) out.push(...s.items);
     return out;
   }
-  const SEC_TAG = { lungo: "룽고-라인야후", kakao: "앵커-카카오게임즈", issue: "관련 이슈" };
+  const SEC_TAG = { own: "자사", ref: "참고", anchor: "앵커 참고", industry: "업계" };
   const mdBold = t => esc(t || "").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n+/g, "<br>");
   function buildTitleMail() {
     const list = pickedOrdered();
@@ -444,7 +445,7 @@
   function xlsxDoc() {
     const day = state.view.dates[0], dt = new Date(day + "T00:00:00");
     const title = `${day.slice(5, 7)}/${day.slice(8, 10)}(${"일월화수목금토"[dt.getDay()]}) 앵커PE 데일리 모니터링`;
-    const rows = pickedOrdered().map(it => ({ sec: SEC_TAG[it.section] || "", date: mdDate(it), press: it.press || "", reporter: it.reporter || "", title: it.title || "", url: /^https?:/.test(it.url || "") ? it.url : "", note: it.section === "issue" ? it.subsection : "" }));
+    const rows = pickedOrdered().map(it => ({ sec: SEC_TAG[it.section] || "", date: mdDate(it), press: it.press || "", reporter: it.reporter || "", title: it.title || "", url: /^https?:/.test(it.url || "") ? it.url : "", note: it.subsection || "" }));
     return { name: `앵커PE 데일리 모니터링_${day.slice(2).replace(/-/g, "")}.xlsx`, bytes: buildXlsx(title, rows) };
   }
   function exportXlsx() {

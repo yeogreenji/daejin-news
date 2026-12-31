@@ -31,7 +31,7 @@ log = logging.getLogger("anchor")
 DATA = HERE / "docs" / "data"
 DAYS = DATA / "days"
 STATE = HERE / "state" / "state.json"
-SECTIONS = {"lungo": "룽고-라인야후", "kakao": "앵커-카카오게임즈", "issue": "관련 이슈"}
+SECTIONS = {"own": "자사", "ref": "참고", "anchor": "앵커 참고", "industry": "업계"}
 
 # ── 관련성 규칙 ─────────────────────────────────
 FUND = re.compile(r"앵커\s?(?:PE|EP|PEF|프라이빗|에쿼티|에퀴티|이쿼티|파트너스)|Anchor\s+Equity|룽고|Lungo\s+Ent", re.I)
@@ -70,6 +70,29 @@ EVENT = re.compile(DEAL.pattern + r"|제재|과징금|규제|행정지도|수사
                    r"영업손실|투자|자금|증자|유증|전환사채|희망퇴직|감원|철수|청산|분쟁|판결|법원")
 
 
+# [업계] 비슷한 사건: 풋옵션·주주간계약을 둘러싼 투자자와 대주주의 분쟁
+PEER = re.compile(r"풋옵션|주주\s?간\s?계약|주식매수청구|동반매도|드래그얼롱|경업\s?금지|콜옵션")
+PEER_CASE = re.compile(r"소송|분쟁|판결|중재|법원|항소|상고|승소|패소|대법|선고|변론")
+
+
+def peer(it: dict) -> bool:
+    t, full = it["title"], " ".join([it["title"], it.get("description", ""), it.get("body", "")])
+    return bool(PEER.search(full) and PEER_CASE.search(full) and not NOT_MUST.search(t)
+                and (PEER.search(t) or re.search(r"재무적\s?투자자|사모펀드|FI|PEF?|투자금|주주", t)) and (PEER_CASE.search(t) or PEER.search(t)))
+
+
+def resolve_section(it: dict) -> str:
+    """AI가 고른 섹션을 규칙으로 바로잡는다. 자사 = 앵커·룽고와 라인야후·라인게임즈·카카오게임즈가 함께 나오는 기사."""
+    s, t = it["review"].get("section"), it["title"]
+    if it["scope"] == "strong":
+        if s in ("own", "ref") or FUND.search(t) and (LINE.search(t) or KAKAO.search(t)) or must(it):
+            return "own"
+        return "anchor" if s == "anchor" else "own"
+    if it["scope"] == "peer":
+        return "industry"
+    return "anchor" if topic(it) == "앵커PE" else "ref"
+
+
 def solo(it: dict) -> bool:
     t = it["title"]
     if FUND_NAME.search(" ".join([t, it.get("description", ""), it.get("body", "")])):
@@ -80,7 +103,12 @@ def solo(it: dict) -> bool:
 
 
 def topic(it: dict) -> str:
-    """[관련 이슈] 안에서 나눠 보여 줄 회사 이름."""
+    """섹션 안에서 나눠 보여 줄 키워드."""
+    if (it.get("review") or {}).get("section") == "own":
+        head, full = it["title"], it["title"] + " " + (it["review"].get("summary") or "")
+        return "앵커-카카오게임즈" if KAKAO.search(head) or (KAKAO.search(full) and not re.search("소송|풋옵션|변론|항소", head)) else "룽고-라인야후"
+    if (it.get("review") or {}).get("section") == "industry":
+        return "풋옵션" if "풋옵션" in it["title"] + (it["review"].get("summary") or "") else "주주간계약·투자 분쟁"
     for text in (it["title"], it.get("summary") or it.get("body") or ""):
         hits = [(m.start(), n) for n, rx in (("앵커PE", FUND_NAME), ("라인게임즈", LINEGAMES), ("라인야후", LY), ("카카오게임즈", KAKAO)) if (m := rx.search(text))]
         if hits:
@@ -94,6 +122,9 @@ def on_topic(it: dict) -> bool:
         return True
     if solo(it):
         it["scope"] = "solo"
+        return True
+    if peer(it):
+        it["scope"] = "peer"
         return True
     return False
 
@@ -120,7 +151,7 @@ def collect(cfg: dict, since: datetime, until: datetime, backfill: bool) -> list
         cur.setdefault("queries", []).append(q)
 
     ok = 0
-    for q in cfg["backfill_queries" if backfill else "queries"]:
+    for q in cfg["backfill_queries" if backfill else "queries"] + cfg["industry_queries"]:
         try:
             res = sources.naver_search(q, since, 1000 if backfill else cfg["per_query_limit"])
             ok += 1
@@ -145,7 +176,7 @@ def collect(cfg: dict, since: datetime, until: datetime, backfill: bool) -> list
     items = list(found.values())
     if backfill:   # 기간이 길면 양이 많아, 검색 요약문에 회사 이름이 보이는 기사만 본문을 읽는다
         items = [it for it in items if re.search(FUND.pattern + "|" + LINEGAMES.pattern, it["title"] + " " + it.get("description", ""), re.I)
-                 or ((LY.search(it["title"]) or KAKAO.search(it["title"])) and EVENT.search(it["title"]))]
+                 or PEER.search(it["title"] + " " + it.get("description", "")) or ((LY.search(it["title"]) or KAKAO.search(it["title"])) and EVENT.search(it["title"]))]
     for it in items:
         it["id"] = url_id(it["url"])
     return items
@@ -158,6 +189,8 @@ def merge_same_title(items: list[dict], cfg: dict) -> list[dict]:
     for it in items:
         sig, day = _bigrams(_norm_title(it["title"])), datetime.fromisoformat(it["pub_date"])
         for k in kept:
+            if "strong" in (it["scope"], k["scope"]) and it["press_name"] != k["press_name"]:
+                continue          # 자사 기사는 매체가 다르면 제목이 같아도 모두 싣는다
             if abs((datetime.fromisoformat(k["pub_date"]) - day).days) <= 3 and _sim(sig, _bigrams(_norm_title(k["title"]))) >= 0.6:
                 k["also"].append(ref(it))
                 break
@@ -203,7 +236,7 @@ REVIEW_SCHEMA = {"type": "object", "properties": {"results": {"type": "array", "
     },
     "required": ["id", "keep", "reason", "section", "importance", "event"]}}}, "required": ["results"]}
 REVIEW_GUIDE = """[작업] 기사마다 본문을 읽고 기준 2·3장에 따라 넣을지(keep) 정하고, 넣으면 기준 4장대로 요약한다.
-- 섹션은 lungo, kakao를 먼저 보고, 둘 다 아니지만 소송이나 양측 상황에 영향을 줄 사건이면 issue로 넣는다.
+- 섹션은 기준 2장에 따라 own, ref, anchor, industry 가운데 고른다.
 - 요약의 모든 문장은 본문에 근거가 있어야 한다. 시스템이 본문과 대조해 근거 없는 문장은 지운다.
 - 이름만 나오거나 지나가는 한 줄 언급이면 keep=false.
 - 입력된 모든 id에 대해 답한다."""
@@ -243,7 +276,7 @@ def review(items: list[dict], cfg: dict) -> None:
         if must(it) or (it["scope"] == "strong" and FUND.search(it["title"])):
             lead = re.split(r"(?<=다\.)\s+", (it.get("body") or it.get("description") or "").strip())
             it["review"] = {"keep": True, "reason": "AI 미판정(규칙으로 포함)", "importance": 4, "event": it["title"], "no_ai": True,
-                            "section": "lungo" if FUND.search(it["title"]) and LINE.search(it["title"]) else "kakao" if LINEGAMES.search(it["title"]) and KAKAO.search(it["title"]) else "lungo" if must(it) else "issue", "summary": " ".join(lead[:3])[:260]}
+                            "section": "own" if it["scope"] == "strong" else "ref", "summary": " ".join(lead[:3])[:260]}
 
 
 # ── 같은 사안은 1건만 ───────────────────────────
@@ -338,17 +371,18 @@ def lengthen(records: list[dict], src: dict, cfg: dict) -> None:
 # ── 저장 ────────────────────────────────────────
 def to_record(it: dict) -> dict:
     r = it["review"]
+    r["section"] = resolve_section(it)
     tags = ["AI 미판정"] if r.get("no_ai") else ([] if it.get("body_ok") else ["본문 미확보"])
     return {"id": it["id"], "title": to_curly_quotes(it["title"]), "url": it["url"], "press": it["press_name"], "press_name": it["press_name"],
             "reporter": it.get("reporter", ""), "pub_date": it["pub_date"], "date_label": date_label(datetime.fromisoformat(it["pub_date"])),
-            "section": r["section"], "subsection": topic(it) if r["section"] == "issue" else r["section"], "importance": r.get("importance", 3), "event": r.get("event", ""),
+            "section": r["section"], "subsection": topic(it), "importance": r.get("importance", 3), "event": r.get("event", ""),
             "summary": to_curly_quotes(ensure_one_bold(plain_style((r.get("summary") or it.get("description") or "").strip()))),
             "reason": r.get("reason", ""), "tags": tags, "series": None, "also": it.get("also", [])}
 
 
 def ex(it: dict, stage: str, reason: str) -> dict:
     return {"title": it["title"], "url": it["url"], "press": it.get("press_name") or press_name(it), "pub_date": it["pub_date"],
-            "section": (it.get("review") or {}).get("section") or it.get("section") or "lungo", "stage": stage, "reason": reason}
+            "section": (it.get("review") or {}).get("section") or it.get("section") or "ref", "stage": stage, "reason": reason}
 
 
 def day_file(day: str) -> dict:
@@ -418,7 +452,9 @@ def main(argv=None) -> None:
     old = [r for r in published if r["pub_date"][:10] >= cut]
     before = {r["id"]: len(r.get("also", [])) for r in old}
     llm.DEADLINE[0] = time.time() + 480
-    records, dups = dedupe_by_week(records, old, cfg)
+    own = [r for r in records if r["section"] == "own"]          # 자사는 같은 내용이어도 모두 싣는다
+    rest, dups = dedupe_by_week([r for r in records if r["section"] != "own"], [r for r in old if r["section"] != "own"], cfg)
+    records = own + rest
     lengthen(records, {it["id"]: it for it in cands}, cfg)
     excluded += [ex(r, "중복", "같은 내용: " + t[:60]) for r, t in dups]
     log.info("AI 호출 %s", {k: v for k, v in llm.STATS.items() if k != "errors"})
