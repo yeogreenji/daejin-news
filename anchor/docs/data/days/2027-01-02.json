@@ -1,0 +1,23 @@
+{
+ "date": "2027-01-02",
+ "items": [],
+ "excluded": [],
+ "window": {
+  "from": "2027-01-01T08:30+09:00",
+  "to": "2027-01-02T08:30+09:00"
+ },
+ "stats": {
+  "collected": 152,
+  "new": 30,
+  "candidates": 0,
+  "ai": {
+   "calls": 0,
+   "ok": 0,
+   "parse_fail": 0,
+   "rate_wait": 0,
+   "quota_day": 0,
+   "errors": []
+  }
+ },
+ "generated_at": "2027-01-02T08:37+09:00"
+}
