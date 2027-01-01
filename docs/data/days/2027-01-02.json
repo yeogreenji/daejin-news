@@ -1,0 +1,216 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T08:30+09:00",
+ "window": {
+  "from": "2027-01-01T08:30+09:00",
+  "to": "2027-01-02T08:30+09:00"
+ },
+ "cap": 25,
+ "stats": {
+  "raw": 238,
+  "rule_dropped": 3,
+  "snippet_dropped": 67,
+  "web": 0,
+  "collect_sec": 78,
+  "unique": 122,
+  "new": 122,
+  "clusters": 118,
+  "triage_candidates": 118,
+  "own_protected": 0,
+  "triage_sec": 14,
+  "own_rescued": 0,
+  "watch_rescued": 0,
+  "own_promoted": 0,
+  "summary_fixed": 0,
+  "summary_trimmed": 0,
+  "unsupported_removed": 0,
+  "summary_thin_dropped": 0,
+  "ai_sec": 125,
+  "repeat_suspects": 0,
+  "repeat_dropped": 0,
+  "group_dropped": 2,
+  "same_day_dropped": 0,
+  "kept": 1
+ },
+ "ai": {
+  "calls": 19,
+  "ok": 8,
+  "parse_fail": 0,
+  "rate_wait": 0,
+  "quota_day": 0,
+  "errors": [
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류",
+   "503 서버 오류"
+  ],
+  "seconds": 179
+ },
+ "items": [
+  {
+   "id": "25d105dc19a0",
+   "title": "‘시총 미달’ 상폐 유예 종목들, 4일부터 거래 재개…주의할 점은 [코주부]",
+   "url": "https://www.sedaily.com/article/20133371?ref=naver",
+   "press": "서울경제",
+   "reporter": "",
+   "pub_date": "2027-01-01T13:00:00+09:00",
+   "date_label": "27.01.01",
+   "section": "industry",
+   "subsection": "listing",
+   "importance": 3,
+   "kind": "news",
+   "must_include": false,
+   "summary": "시가총액 미달로 상장폐지 절차가 유예되었던 상장사 7개사가 오는 4일부터 다시 증시에서 거래를 재개한다. 한국거래소는 지난해 11월 시총 미달에 따른 상장폐지 요건 완화 방안을 발표했으며 개정된 상장규정에 따라 이익 요건을 충족하면 시총 미달에 따른 상장폐지 대상에서 제외된다. **거래 재개 대상 기업 상당수가 완화된 상장 유지 기준마저 충족하기 쉽지 않아 투자자들의 주의가 필요하다.**",
+   "reason": "시총 미달 코스닥 상장사 거래 재개 및 제도 관련 기사",
+   "tags": [],
+   "series": null,
+   "lang": "ko",
+   "cluster_size": 1
+  }
+ ],
+ "excluded": [
+  {
+   "title": "콜린 환수·GMP 취소·균주 전쟁…제약사 명운 달린 대형 소송 분수령",
+   "url": "https://www.pharmstoday.com/news/articleView.html?idxno=541527",
+   "press": "메디팜스투데이",
+   "pub_date": "2027-01-02T06:00:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 및 관련 현안과 무관한 제약사 소송",
+   "section": "industry"
+  },
+  {
+   "title": "[기업법무를 만나다] ② 태평양 김지현·정수봉 “3월 영업비밀 유인죄 시행… 경쟁사 핵심인재 영입도 형사 리스크”",
+   "url": "https://biz.chosun.com/topics/law_firm/2027/01/02/S6VAYYWWKZGUROBCUUMTTWHRSA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "press": "조선비즈",
+   "pub_date": "2027-01-02T06:01:00+09:00",
+   "stage": "2차",
+   "reason": "일반적인 법무법인 인터뷰 및 제도 해설",
+   "section": "industry"
+  },
+  {
+   "title": "[베스트&워스트] 태양광·희토류 급등…범양건영 정리매매에 폭락",
+   "url": "https://www.etoday.co.kr/news/view/2667450",
+   "press": "이투데이",
+   "pub_date": "2027-01-02T07:02:00+09:00",
+   "stage": "2차",
+   "reason": "일반 증시 마감 및 개별 종목 등락 기사",
+   "section": "industry"
+  },
+  {
+   "title": "정부, 새해 지분 투자·회수로 R&D 재투자…업계선 “M&A·구주 시장 확대해야”",
+   "url": "https://www.chosun.com/economy/tech_it/2027/01/01/2GBZFQQONJHY5EJKHSAGJZSOKE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "press": "조선일보",
+   "pub_date": "2027-01-01T15:07:00+09:00",
+   "stage": "2차",
+   "reason": "정부 R&D 지원 및 벤처투자 회수 관련 일반 기사",
+   "section": "industry"
+  },
+  {
+   "title": "더블유게임즈, 더블다운 지분 94.89% 확보···완전자회사화로 사업 통합 추진",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=752163",
+   "press": "폴리뉴스 Polinews",
+   "pub_date": "2027-01-01T15:33:00+09:00",
+   "stage": "2차",
+   "reason": "대진첨단소재 및 관련사 무관",
+   "section": "industry"
+  },
+  {
+   "title": "[단독] 주주 편에 서겠다더니…주총 안건 10건 중 9건꼴 찬성",
+   "url": "https://www.hankyung.com/article/202612224642r",
+   "press": "한국경제",
+   "pub_date": "2027-01-01T16:50:00+09:00",
+   "stage": "2차",
+   "reason": "행동주의 펀드 의결권 조사 기사",
+   "section": "industry"
+  },
+  {
+   "title": "YTN 최대주주 승인 취소…경향 \"만시지탄\" 조선 \"민주당이 만든 '2인 체제'\"",
+   "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339503",
+   "press": "미디어오늘",
+   "pub_date": "2027-01-01T19:37:00+09:00",
+   "stage": "2차",
+   "reason": "YTN 최대주주 승인 취소 관련 기사",
+   "section": "industry"
+  },
+  {
+   "title": "['27 공소청·중수청] 수사·기소 분리 안착 시험대…'공소취소' 파란 예고",
+   "url": "https://news.tf.co.kr/read/life/2407924.htm",
+   "press": "더팩트",
+   "pub_date": "2027-01-02T00:01:00+09:00",
+   "stage": "2차",
+   "reason": "공소청 및 중수청 조직 개편 기사",
+   "section": "industry"
+  },
+  {
+   "title": "[현장의 시각] K바이오, 다시 신뢰를 쌓을 시간",
+   "url": "https://biz.chosun.com/opinion/leader_column/2027/01/02/VITAI5OARZEM7FKRPGGKZS6E5Y/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "press": "조선비즈",
+   "pub_date": "2027-01-02T06:02:00+09:00",
+   "stage": "2차",
+   "reason": "제약 바이오 업계 신뢰 회복 칼럼",
+   "section": "industry"
+  },
+  {
+   "title": "디플러스 기아 '월급 체불' 후폭풍... LCK가 칼 빼들었다, 스포츠ESG 책임론 부상",
+   "url": "https://www.stnsports.co.kr/news/articleView.html?idxno=327155",
+   "press": "STN NEWS",
+   "pub_date": "2027-01-01T15:54:00+09:00",
+   "stage": "2차",
+   "reason": "e스포츠 구단 관련 기사로 대진첨단소재와 무관",
+   "section": "industry"
+  },
+  {
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일)",
+   "url": "https://www.hankyung.com/article/202701015116i",
+   "press": "한국경제",
+   "pub_date": "2027-01-01T16:41:00+09:00",
+   "stage": "2차",
+   "reason": "증시 전망 및 주식 제도 종합 기사",
+   "section": "industry"
+  },
+  {
+   "title": "중세교회법까지 찾아 절차 허점 파고들었죠",
+   "url": "https://www.mk.co.kr/article/12247792",
+   "press": "매일경제",
+   "pub_date": "2027-01-01T17:16:00+09:00",
+   "stage": "2차",
+   "reason": "재판소원 관련 법조계 인터뷰 기사",
+   "section": "industry"
+  },
+  {
+   "title": "행동주의 펀드 주총 반대율, 국민연금보다 낮았다",
+   "url": "https://www.hankyung.com/article/2027010152221",
+   "press": "한국경제",
+   "pub_date": "2027-01-01T17:57:00+09:00",
+   "stage": "2차",
+   "reason": "행동주의 펀드 의결권 행사 내역 분석 기사",
+   "section": "industry"
+  },
+  {
+   "title": "[증시 2027 ③] 동전주 숨통, 대주주는 압박… 자본시장 변화는?",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004383",
+   "press": "IT조선",
+   "pub_date": "2027-01-02T06:40:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안(대표 기사만 게재): ‘시총 미달’ 상폐 유예 종목들, 4일부터 거래 재개…주의할 점은 [코주부]"
+  },
+  {
+   "title": "'만년 저평가' 코스닥 체질 개선…부실 털고 기업가치 제고 가속 페달",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035111",
+   "press": "매일일보",
+   "pub_date": "2027-01-01T10:00:00+09:00",
+   "section": "industry",
+   "stage": "중복",
+   "reason": "같은 사안(대표 기사만 게재): ‘시총 미달’ 상폐 유예 종목들, 4일부터 거래 재개…주의할 점은 [코주부]"
+  }
+ ],
+ "removed": []
+}
